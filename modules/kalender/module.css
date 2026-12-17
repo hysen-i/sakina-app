@@ -1,0 +1,42 @@
+/* Modul kalender */
+.kalender-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.kalender-nav{font-size:30px;color:var(--brand)}
+.kalender-title{flex:1;text-align:center}
+.kalender-month{font-size:22px;font-weight:800;color:var(--brand)}
+.kalender-sub{font-size:14px;color:var(--muted)}
+.kalender-center{text-align:center;margin:0 0 8px}
+.kalender-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:14px}
+.kalender-wd{text-align:center;font-size:12px;font-weight:700;color:var(--muted);padding:4px 0}
+.kalender-day{position:relative;min-height:54px;border:1px solid var(--line);background:var(--card);border-radius:12px;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:4px 2px;color:inherit}
+.kalender-h{font-size:18px;font-weight:700;line-height:1.1}
+.kalender-g{font-size:11px;color:var(--muted);line-height:1.2;white-space:nowrap}
+.kalender-day.is-fri .kalender-h{color:var(--brand)}
+.kalender-day.has-ev{border-color:color-mix(in srgb,var(--accent) 60%,var(--line))}
+.kalender-day.is-night{background:color-mix(in srgb,#3b4a8c 14%,var(--card))}
+.kalender-day.is-eid{background:color-mix(in srgb,var(--accent) 18%,var(--card))}
+.kalender-day.is-today{box-shadow:0 0 0 2px var(--brand) inset;border-color:var(--brand)}
+.kalender-day.has-ev::after{content:'';position:absolute;top:5px;inset-inline-end:5px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.kalender-fast{position:absolute;bottom:4px;width:18px;height:4px;border-radius:2px;background:var(--muted)}
+.kalender-fast-f,.kalender-fast-q,.kalender-fast-v{background:var(--brand)}
+.kalender-fast-m{background:var(--accent)}
+.kalender-h2{font-size:18px;margin:18px 0 8px}
+.kalender-evlist{margin-bottom:10px}
+.kalender-ev{cursor:default}
+.kalender-ev .num{font-size:18px}
+.kalender-ev-eid .num{background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}
+.kalender-ev-night .num,.kalender-ev-fast .num{background:color-mix(in srgb,#3b4a8c 16%,transparent);color:light-dark(#3b4a8c,#aab6f0)}
+.kalender-rel{flex:none;font-size:13px;font-weight:700;color:var(--brand);text-align:end}
+.kalender-fastbox b{color:var(--ink)}
+.kalender-sheet-h{margin:0 0 2px;color:var(--brand)}
+.kalender-sheet-ev{margin:8px 0}
+.kalender-opts{display:grid;gap:2px}
+.kalender-w{display:grid;gap:6px;color:inherit;text-decoration:none}
+.kalender-w-hijri{font-size:22px;font-weight:800;color:var(--brand);line-height:1.2}
+.kalender-w-ar{font-family:'Noto Naskh Arabic',serif;font-size:18px;color:var(--muted);text-align:start}
+.kalender-w-ev{font-size:15px}
+.kalender-w-tonight{background:color-mix(in srgb,#3b4a8c 14%,transparent);border-radius:10px;padding:6px 10px}
+.kalender-w-check{font-size:17px;font-weight:600}
+.kalender-w .btn{justify-self:start}
+.kalender-bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.kalender-bar span{display:block;height:100%;background:var(--brand);border-radius:4px}

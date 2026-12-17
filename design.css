@@ -1,0 +1,218 @@
+/* =====================================================================
+   Sakina – einheitliches Design (wird NACH styles.css und allen module.css geladen)
+   Nur Gestaltung: Farben, Rundungen, Abstände, Schatten. Keine Inhalte.
+   ===================================================================== */
+
+/* ---------- 1. Design-Tokens ---------- */
+:root{
+  --bg:light-dark(#f6f3ec,#0c1412);
+  --card:light-dark(#ffffff,#14211e);
+  --card-2:light-dark(#f0ece2,#1a2a26);
+  --ink:light-dark(#17211d,#e7eee9);
+  --muted:light-dark(#5a6761,#9cafa6);
+  --line:light-dark(#e6e0d3,#243530);
+  --brand:light-dark(#0b5d4b,#5cc6a5);
+  --brand-ink:light-dark(#ffffff,#06201a);
+  --brand-soft:color-mix(in srgb,var(--brand) 11%,transparent);
+  --accent:light-dark(#8a5d10,#dbb560);
+  --accent-ink:light-dark(#ffffff,#1d1505);
+  --accent-soft:color-mix(in srgb,var(--accent) 13%,transparent);
+  /* tiefe Flächen: Kopfzeile, Hero, Player (in beiden Modi weisse Schrift) */
+  --deep:light-dark(#0b5d4b,#123a30);
+  --deep-2:light-dark(#083f33,#0d2b24);
+  --on-deep:#ffffff;
+  --r-s:12px;--r:16px;--r-l:22px;
+  --sh-c:light-dark(rgb(23 33 29 / .06),rgb(0 0 0 / 0));
+  --sh:0 1px 2px var(--sh-c),0 4px 14px var(--sh-c);
+  --sh-up:0 8px 28px rgb(0 0 0 / .18);
+}
+body{font-feature-settings:"tnum" 0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+
+/* Tiefe Flächen: schlicht, einfarbig, ohne Muster */
+.hero,.start-next,.player,.duas-dhikr-tap{--brand-ink:#fff;color:var(--on-deep);background:var(--deep)}
+
+/* ---------- 2. Kopfzeile und Tab-Leiste ---------- */
+.top{background:color-mix(in srgb,var(--bg) 94%,transparent);color:var(--ink);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  padding:calc(env(safe-area-inset-top) + 10px) 12px 10px;border-bottom:1px solid var(--line);box-shadow:none}
+.top h1{font-size:20px;font-weight:700;color:var(--ink)}
+.top .icon-btn{color:var(--brand)}
+.tabs{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);
+  border-top:1px solid var(--line)}
+.tabs a{gap:3px;font-size:11.5px;font-weight:600;letter-spacing:.01em}
+.tabs a svg{box-sizing:content-box;padding:3px 14px;border-radius:999px;transition:background .2s}
+.tabs a.on{color:var(--brand)}
+.tabs a.on svg{background:var(--brand-soft)}
+
+/* ---------- 3. Typografie ---------- */
+h2,.kalender-h2,.lernen h3,.namen-allahs-h{font-size:18px;font-weight:700;color:var(--ink);margin:22px 2px 10px;letter-spacing:.005em}
+.lernen h4,.start-sub{font-size:14px;font-weight:700;color:var(--muted);margin:14px 2px 8px}
+/* kleine Überschriften (Eyebrow) – überall gleich */
+.start-h,.hadith-wlabel,.duas-dhikr-h,.namen-allahs-gzh,.namen-allahs-wh,.grp,.lernen-khlabel{
+  font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--muted);margin:16px 2px 8px}
+.start-card .start-h,.hadith-widget .hadith-wlabel{margin:0 0 8px}
+.muted,.row .s,.hadith-ref,.namen-allahs-src,.lernen-src,.duas-dhikr-dk-src{color:var(--muted)}
+a{color:var(--brand)}
+
+/* Arabische Zierbeschriftungen (Namen, Titel in Listen) einheitlich */
+.row .ar,.srow .sar,.namen-allahs-rowar,.lernen-lvar,.lernen-arn,.kalender-w-ar{
+  font-family:'Amiri','Amiri Quran','Noto Naskh Arabic',serif;font-weight:700;color:var(--brand)}
+.lernen-lvar{font-size:28px}
+
+/* ---------- 4. Karten: gleiche Fläche, Linie, Rundung, Schatten ---------- */
+.row,.srow,.tile,.dua,.time,fieldset,.start-card,.hadith-card,.duas-dhikr-det,.duas-dhikr-today,.duas-dhikr-dk,
+.namen-allahs-verse,.namen-allahs-had,.namen-allahs-gz,.lernen-level,.lernen-row,.lernen-text,.lernen-aya,.lernen-page,
+.lernen-khatm,.lernen-khline,.dl-sum,.dl-row,.start-stats div,.surah-head,#verses.mushaf,.settings-box,.hadith-widget{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.surah-head{border-radius:var(--r-l)}
+.start-card{padding:16px}
+.settings-box{padding:2px 14px}
+.settings-box[open]{padding-bottom:10px}
+.lernen-tile,.lernen-form,.lernen-sylbox,.lernen-w,.lernen-unit,.kalender-day,.start-wk-c,.star{
+  border-width:1px;border-color:var(--line);border-radius:var(--r-s);box-shadow:var(--sh)}
+.lernen-tile,.lernen-form,.lernen-sylbox,.lernen-w{border-radius:var(--r)}
+/* Karte in Karte vermeiden (Startseite) */
+.start-card .hadith-widget,.start-card .dua,.start-card .duas-dhikr-w .dua,.start-card .hadith-card{
+  border:0;box-shadow:none;background:none;padding:0;margin:0;border-radius:0}
+/* Auswahl/Interaktion */
+.row,.srow,.tile,.lernen-level,.lernen-row,.lernen-khline{transition:border-color .15s,box-shadow .15s,transform .1s}
+@media (hover:hover){.row:hover,.srow:hover,.tile:hover,.lernen-level:hover,.lernen-row:hover,.lernen-khline:hover{
+  border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}}
+.row:active,.srow:active,.tile:active,.lernen-level:active,.lernen-row:active{transform:scale(.99)}
+.row.sel,.time.next,.kalender-day.is-today{border-color:var(--brand);box-shadow:0 0 0 1.5px var(--brand) inset}
+.list,.slist,.lernen-list,.dl-list{gap:8px}
+
+/* ---------- 5. Nummern: schlicht als Zahl ---------- */
+.row .num:not(:has(svg)),.snum,.lernen-lvnum{flex:none;width:34px;height:auto;min-height:0;border:0;border-radius:0;background:none;
+  display:block;text-align:center;color:var(--muted);font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.snum::before,.snum::after,.lernen-lvnum::before,.lernen-lvnum::after{content:none;display:none}
+.snum b{font-size:15px;font-weight:600}
+.lernen-lvnum{width:40px;font-size:28px;font-weight:700;color:var(--brand)}
+/* Icon-Kästchen (Kacheln, Ereignisse, Downloads) */
+.tile .ti,.row .num:has(svg),.qibla-w-arrow{border-radius:var(--r-s);background:var(--brand-soft);color:var(--brand)}
+.tile{gap:12px;padding:16px;font-weight:600}
+.vno{border:0;background:none;color:var(--muted);font-weight:600}
+
+/* ---------- 6. Hero-Flächen ---------- */
+.hero,.start-next{border-radius:var(--r-l);box-shadow:var(--sh)}
+.hero .big,.start-next-big{letter-spacing:-.01em}
+.hero .btn.ghost,.namen-allahs-hero .btn.ghost{color:#fff;border-color:rgb(255 255 255 / .7)}
+.start-next{padding:16px 18px}
+.start-hero .start-check-box{border-color:rgb(255 255 255 / .55)}
+.duas-dhikr-tap{background:var(--deep);box-shadow:0 8px 24px color-mix(in srgb,var(--deep) 25%,transparent)}
+
+/* ---------- 7. Schaltflächen, Chips, Felder ---------- */
+.btn{min-height:46px;border-radius:14px;padding:0 18px;font-weight:600;box-shadow:0 1px 2px rgb(0 0 0 / .08)}
+.btn.ghost{box-shadow:none;border-width:1.5px}
+.lernen-big{border-radius:var(--r);border-width:0;box-shadow:0 2px 8px color-mix(in srgb,var(--brand) 25%,transparent)}
+.lernen-btn,.lernen-pgread{border-width:1.5px;border-radius:14px}
+.lernen-nav,.lernen-ctl button{border-width:1.5px;border-color:var(--line);background:var(--card);color:var(--brand);box-shadow:var(--sh)}
+.chip{min-height:38px;border-radius:999px;border-color:var(--line);font-weight:600;font-size:15px}
+.chip.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.seg{border-radius:14px;border-width:1.5px}
+.search,label.f input,label.f select,.lernen-sel select{border:1px solid var(--line);background:var(--card);border-radius:var(--r-s);box-shadow:var(--sh)}
+.search{border-radius:14px;padding:12px 16px}
+.search:focus,label.f input:focus,label.f select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+label.f input,label.f select{background:var(--bg)}
+fieldset{padding:12px 16px 14px}
+legend{font-size:15px}
+.check input,.lernen-toggles input{accent-color:var(--brand)}
+.icon-btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline-color:var(--accent)}
+
+/* ---------- 8. Hinweise: ein Stil ---------- */
+.note,.lernen-tip,.lernen-note,.namen-allahs-missing,.namen-allahs-mt{
+  background:var(--card-2);color:var(--ink);border:0;
+  border-radius:var(--r-s);padding:10px 14px;font-size:14px;font-weight:400;line-height:1.5}
+.note{margin:10px 0}
+.namen-allahs-hero .namen-allahs-missing{background:rgb(0 0 0 / .16);color:#fff}
+
+/* ---------- 9. Fortschritt, Abzeichen, Markierungen ---------- */
+.lernen-progress,.kalender-bar,.start-tasbih-bar,.dl-bar{height:6px;border-radius:999px;background:color-mix(in srgb,var(--line) 80%,transparent);overflow:hidden}
+.lernen-progress i,.kalender-bar span,.start-tasbih-bar span,.dl-bar span{border-radius:999px;background:var(--accent)}
+.hadith-grade,.lernen-badge{background:var(--accent-soft);color:var(--accent);font-weight:700;border-radius:999px;opacity:1;padding:2px 10px;font-size:12px}
+.lernen-badge.alt{background:var(--card-2);color:var(--muted)}
+.duas-dhikr-tag{border-color:var(--line);border-radius:6px}
+.star.on{color:var(--accent);border-color:var(--accent)}
+.hadith-hit mark{background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}
+
+/* Live-Hervorhebung (Wort, Übersetzung) */
+.w.live,.tr .tx span.said{background:var(--accent);color:var(--accent-ink)}
+.w.live small{color:var(--accent-ink)}
+.verse.playing{background:color-mix(in srgb,var(--brand) 7%,var(--card));box-shadow:0 0 0 1.5px var(--brand) inset;border-radius:var(--r)}
+.lernen-row.done .lernen-check,.lernen-done.on,.lernen-btn.on,.lernen-pgread.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.lernen-w.on,.lernen-rw.on{border-color:var(--accent);background:var(--accent-soft)}
+.lernen-fw.on{background:color-mix(in srgb,var(--accent) 30%,transparent)}
+.lernen-tile.done{border-color:color-mix(in srgb,var(--accent) 70%,var(--line))}
+.lernen-unit.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.lernen-huge,.lernen-mid{color:var(--brand)}
+
+/* Leser: Versende-Zeichen sauber auf die Zeile setzen */
+.arabic .w.end{align-self:center;margin-top:0;border-width:1.5px}
+
+/* ---------- 10. Kalender: Farben aus der Palette ---------- */
+.kalender-day{min-height:56px}
+.kalender-day.is-night{background:color-mix(in srgb,var(--accent) 9%,var(--card))}
+.kalender-day.is-eid{background:color-mix(in srgb,var(--accent) 20%,var(--card))}
+.kalender-day.has-ev{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.kalender-ev-night .num,.kalender-ev-fast .num{background:var(--brand-soft);color:var(--brand)}
+.kalender-ev-eid .num{background:var(--accent-soft);color:var(--accent)}
+.kalender-w-tonight{background:var(--accent-soft);border-radius:var(--r-s)}
+.kalender-month{font-size:22px}
+.kalender-rel{color:var(--accent)}
+
+/* ---------- 11. Qibla ---------- */
+.qibla-ring{fill:var(--card);stroke:var(--line)}
+.qibla-n,.qibla-top{fill:var(--accent);color:var(--accent)}
+.qibla-kaaba-band{fill:light-dark(#b88a2e,#dbb560)}
+
+/* ---------- 12. Player und Sheet ---------- */
+.player{border-radius:var(--r-l);padding:6px 10px;box-shadow:var(--sh-up)}
+.player .icon-btn{color:#fff}
+#pSeek{accent-color:light-dark(#f2d48a,#dbb560)}
+.sheet{background:rgb(8 16 13 / .45);backdrop-filter:blur(2px)}
+.sheet-card{border-radius:26px 26px 0 0;padding-top:26px;box-shadow:var(--sh-up)}
+.sheet-card::before{content:"";position:absolute;top:9px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--line)}
+.big-ar{color:var(--brand)}
+
+/* ---------- 13. Downloads-Hinweis ---------- */
+.dl-toast{border-radius:var(--r);border-color:var(--line);box-shadow:var(--sh-up)}
+
+/* ---------- 14. Grössere Bildschirme (iPad) ---------- */
+@media (min-width:700px){
+  main{padding:20px 20px 28px}
+  .tiles{grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+input[type=range]{accent-color:var(--brand)}
+
+/* Lernmodul: arabische Zeichen und Beschriftung dürfen sich nicht überlappen */
+.lernen-tile{gap:6px;padding:10px 4px;min-height:118px}
+.lernen-tile span{line-height:1.55}
+.lernen-tile small{line-height:1.25;position:relative}
+.lernen-rw{gap:4px}
+.lernen-rw small{line-height:1.3;margin-top:2px}
+.lernen-w{gap:4px}
+.lernen-w .lernen-tr,.lernen-form small,.lernen-sylbox small{line-height:1.3}
+.lernen-tile span{font-size:46px;line-height:1.6;display:block;padding-bottom:.3em}
+.lernen-tile small{margin-top:8px}
+/* Lektionszeilen im Buchstaben-Raster über die ganze Breite */
+.lernen-grid > .lernen-row{grid-column:1 / -1;direction:ltr}
+[dir=rtl] .lernen-grid > .lernen-row{direction:rtl}
+
+/* «Zuletzt gelesen» und alle Hero-Karten: eine ruhige Fläche, kein Verlauf */
+.hero.cont{background:var(--deep)}
+.hero .hero-ar{opacity:.18}
+
+/* Gebetszeiten: Häkchen direkt in der Zeile */
+.with-checks .time{gap:12px;padding:8px 10px 8px 16px;min-height:60px}
+.with-checks .time b{margin-inline-start:auto}
+.with-checks .time .start-check{flex:none;min-height:44px;width:44px;padding:0}
+.with-checks .time .start-check-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.with-checks .time .start-check-box{width:30px;height:30px;border-width:1.5px}
+.with-checks .time.sun::after{content:"";flex:none;width:44px}
+#prTracker:not(:has(.start-check)){display:none}
+
+/* Kacheln «Mehr»: Symbol frei, ohne Kästchen */
+.tile .ti{width:auto;height:auto;background:none;border-radius:0;justify-content:start;place-items:start}
+.tile .ti svg{width:30px;height:30px}
+.with-checks .time .start-check-box{border-color:color-mix(in srgb,var(--muted) 55%,transparent)}
+.with-checks .time .start-check.on .start-check-box{border-color:var(--brand)}

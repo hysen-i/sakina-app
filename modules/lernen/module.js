@@ -1,0 +1,1383 @@
+// Sakina-Modul «lernen»: Koran lesen lernen für erwachsene Anfänger (Albanisch zuerst, dazu Deutsch, Englisch, Arabisch).
+// Stufen: 1 Buchstaben, 2 Zeichen (Harakat, Tanwin, Sukun, Schadda, Hamza, Madd), 3 Wörter verbinden,
+//         4 Wort für Wort, 5 Aya für Aya. Audio mit Tempo 0,5–1,5, Wiederholen, Pause, Mitlesen, Fortschritt.
+// Lehrtexte unverändert aus dem Lehrbuch «Abetarja kuranore» / «Das quranische Alphabet» (siehe QUELLEN.md),
+// Englisch als gekennzeichnete KI-Übersetzung der deutschen Ausgabe. Alle Hörbeispiele sind echte Koran-Aufnahmen
+// (Quran.com Wort-Audio und Rezitationen mit Wort-Zeitmarken). Nichts wird synthetisch erzeugt.
+(function () {
+  'use strict';
+  const ID = 'lernen';
+  // ---------- Lehrinhalte ----------
+  // Erklärtexte wörtlich aus dem Lehrbuch von Osman Abazi & Jusuf Kastrati (siehe QUELLEN.md):
+  //   sq: «Abetarja kuranore» (Originalausgabe, Albanisch)   de: «Das quranische Alphabet» (2. Ausgabe 2025)
+  //   en: KI-Übersetzung der deutschen Ausgabe, in der App als solche gekennzeichnet (Original aufklappbar).
+  // Arabische Beispielwörter und Audio kommen nicht aus dem Buch, sondern aus dem Koran (Quran.com), siehe unten.
+  const BOOK = {
+    sq: { t: 'Abetarja kuranore', a: 'Osman Abazi & Jusuf Kastrati', u: 'https://d1.islamhouse.com/data/sq/ih_books/single/sq-abetarja-kuranore.pdf' },
+    de: { t: 'Das quranische Alphabet', a: 'Jusuf Kastrati & Osman Abazi', u: 'https://d1.islamhouse.com/data/de/ih_books/single/de-das-quranische-alphabet-pp.pdf' }
+  };
+
+  // Buchstaben in der Reihenfolge des Buches. sq/de: [Name, Lautzeichen/Hinweis] aus dem Buch.
+  // de_d: Erläuterung zur Lautumschrift (Buch, S. 11–12, nach: Der edle Quran … deutsche Sprache, König-Fahd-Komplex, S. 616–617).
+  // en_d: KI-Übersetzung von de_d. h: «starker/schwerer Buchstabe» laut Buch. r: verbindet nur nach rechts.
+  const LETTERS = [
+    { c: 'ب', sq: ["Bã'", 'B'], de: ['Baa‘', 'B'], ipa: 'b', de_d: 'wie deutsches b, im Auslaut jedoch nicht hart, sondern weich wie im Englischen', en_d: 'like a German b, but at the end of a word not hard, rather soft as in English' },
+    { c: 'ت', sq: ["Tã'", 'T'], de: ['Taa‘', 'T'], ipa: 't', de_d: 'helles, vorn in der Mundhöhle gesprochenes t', en_d: 'a clear t, spoken at the front of the mouth' },
+    { c: 'ث', sq: ["Thã'", 'Th'], de: ['Thaa‘', 'Th'], ipa: 'θ', de_d: 'stimmloser Lispellaut wie engl. th in „thing“', en_d: 'voiceless lisping sound like English th in “thing”' },
+    { c: 'ج', sq: ['Xhĩm', 'Xh'], de: ['Ğiim', 'Dsch'], ipa: 'ʤ', de_d: 'stimmhaftes dsch wie in „Dschungel“', en_d: 'voiced j as in “jungle”' },
+    { c: 'ح', h: 1, sq: ["Ḥã'", 'Ḥ e rëndë e fytit'], de: ['Ḥaa‘', 'Ḥ (starker Buchstabe)'], ipa: 'ħ', de_d: 'scharfes, ganz hinten in der Kehle gesprochenes h, etwa wie das Fauchen eines Tieres', en_d: 'a sharp h spoken far back in the throat, somewhat like the hiss of an animal' },
+    { c: 'خ', h: 1, sq: ["Ḣẫ'", 'Ḣ e rëndë, me grithje'], de: ['Ḣaa‘', 'Ḣ (starker Buchstabe)'], ipa: 'x', de_d: 'wie rauhes deutsches ch im Wort „Bach“ vor und nach allen Vokalen', en_d: 'like the rough German ch in “Bach”, before and after all vowels' },
+    { c: 'ا', r: 1, alif: 1, sq: ['Elif', 'E, I ose U'], de: ['Alif', 'Ä, I oder U'], ipa: 'ʔ', de_d: 'kurzes ä, u oder i', en_d: 'short a, u or i', sq_n: 'Elifi lexohet varësisht nga zanorja që mban (e, i ose u).' },
+    { c: 'د', r: 1, sq: ['Dãl', 'D'], de: ['Daal', 'D'], ipa: 'd', de_d: 'wie deutsches d, im Auslaut jedoch nicht hart, sondern weich wie im Englischen', en_d: 'like a German d, but at the end of a word not hard, rather soft as in English' },
+    { c: 'ذ', r: 1, sq: ['Dhãl', 'Dh'], de: ['Dhaal', 'Dh'], ipa: 'ð', de_d: 'stimmhafter Lispellaut wie engl. th in „there“', en_d: 'voiced lisping sound like English th in “there”' },
+    { c: 'ر', r: 1, ra: 1, sq: ["Rẫ'", 'R'], de: ['Raa‘', 'R'], ipa: 'r', de_d: 'rollendes Zungenspitzen-r', en_d: 'a rolled r made with the tip of the tongue',
+      sq_n: 'Zanorja "e" shqiptohet "a" edhe pas shkronjës Rẫ\', edhe pse kjo shkronjë nuk bën pjesë në shkronjat e rënda.',
+      de_n: 'Der Kurzvokal (Fatḥa) wird als "a" ausgesprochen, auch wenn er nach dem Buchstaben Rẫ\' steht, obwohl er nicht zu den starken Buchstaben gehört.',
+      en_n: 'The short vowel (fatḥa) is pronounced “a” after the letter Rāʾ as well, although it is not one of the strong letters.' },
+    { c: 'ز', r: 1, sq: ['Zãj', 'Z'], de: ['Zaay', 'Z'], ipa: 'z', de_d: 'weiches stimmhaftes s, wie deutsches s am Silbenanfang oder engl. z', en_d: 'a soft voiced s, like German s at the start of a syllable or English z' },
+    { c: 'و', r: 1, sq: ['Wãw', 'W (lexohet si në anglisht)'], de: ['Waaw', 'W (wie in Englisch)'], ipa: 'w', de_d: 'rundes Lippen-w wie in engl. „wife“', en_d: 'a rounded lip w as in English “wife”',
+      sq_n: 'Kësaj shkronje nga germat e shqipes më së shumti i përgjigjet germa “v”.' },
+    { c: 'س', sq: ['Sĩn', 'S'], de: ['Siin', 'S'], ipa: 's', de_d: 'hartes stimmloses s wie deutsches ß, auch im Anlaut', en_d: 'a hard voiceless s, also at the start of a word' },
+    { c: 'ش', sq: ['Shĩn', 'Sh'], de: ['Shiin', 'Sh'], ipa: 'ʃ', de_d: 'wie deutsches sch', en_d: 'like English sh' },
+    { c: 'ص', h: 1, sq: ['Ṣẫd', 'Ṣ e rëndë'], de: ['Ṣaad', 'Ṣ (starker Buchstabe)'], ipa: 'sˤ', de_d: 'dumpfes stimmloses s, durch Pressen der Zunge an den Obergaumen gebildet', en_d: 'a dull voiceless s, made by pressing the tongue against the roof of the mouth' },
+    { c: 'ض', h: 1, sq: ['Ḍẫd', 'Ḍ e rëndë'], de: ['Ḍaad', 'Ḍ (starker Buchstabe)'], ipa: 'dˤ', de_d: 'dumpfes stimmhaftes d, durch Pressen der Zunge an den Obergaumen gebildet', en_d: 'a dull voiced d, made by pressing the tongue against the roof of the mouth' },
+    { c: 'ط', h: 1, sq: ["Ṭẫ'", 'Ṭ e rëndë'], de: ['Ṭaa‘', 'Ṭ (starker Buchstabe)'], ipa: 'tˤ', de_d: 'dumpfes stimmloses t ohne Hauchlaut, durch Pressen der Zunge an den Obergaumen gebildet', en_d: 'a dull voiceless t without aspiration, made by pressing the tongue against the roof of the mouth' },
+    { c: 'ظ', h: 1, sq: ["Ḍhẫ'", 'Ḍh e rëndë'], de: ['Ḍhaa‘', 'Ḍh (starker Buchstabe)'], ipa: 'ðˤ', de_d: 'dumpfes stimmhaftes d, durch Pressen der Zungenspitze an den vorderen Obergaumen gebildet', en_d: 'a dull voiced d, made by pressing the tip of the tongue against the front of the roof of the mouth' },
+    { c: 'ع', h: 1, sq: ['Ӑjn', 'Ӑ, Ĭ ose Ŭ e rëndë'], de: ['Ӑyn', 'Ӑ, Ĭ oder Ŭ (starker Buchstabe)'], ipa: 'ʕ', de_d: 'ein ganz tief in der Kehle angesetzter, mit zusammengepresster Stimmritze gebildeter Reibelaut', en_d: 'a friction sound set very deep in the throat, made with the glottis pressed together' },
+    { c: 'غ', h: 1, sq: ['Ġajn', 'Ġ e rëndë, me grithje'], de: ['Ġayn', 'Ġ (starker Buchstabe)'], ipa: 'ɣ', de_d: 'Gaumenzäpchen-r, wie das g in (norddeutsch) „Wagen“ oder im Berliner Dialekt das g in „sagt er“', en_d: 'a uvular r, like the g in (northern German) “Wagen”, similar to a French r' },
+    { c: 'ف', sq: ["Fã'", 'F'], de: ['Faa‘', 'F'], ipa: 'f', de_d: 'wie deutsches f', en_d: 'like f' },
+    { c: 'ق', h: 1, sq: ['Ḳẫf', 'Ḳ e rëndë'], de: ['Qaaf', 'Q (starker Buchstabe)'], ipa: 'q', de_d: 'hinten im Gaumensegel gesprochenes hauchloses k', en_d: 'an unaspirated k spoken at the back, at the soft palate' },
+    { c: 'ك', sq: ['Kẽf', 'K'], de: ['Kaaf', 'K'], ipa: 'k', de_d: 'helles, vorn in der Mundhöhle gesprochenes k', en_d: 'a clear k, spoken at the front of the mouth' },
+    { c: 'ل', sq: ['Lãm', 'L'], de: ['Laam', 'L'], ipa: 'l', de_d: 'wie deutsches l; in dem Wort „Allah“ wird es etwas „dicker“, mit zurückgebogener Zungenspitze gesprochen', en_d: 'like l; in the word “Allah” it becomes somewhat “thicker”, spoken with the tip of the tongue curled back' },
+    { c: 'م', sq: ['Mĩm', 'M'], de: ['Miim', 'M'], ipa: 'm', de_d: 'wie deutsches m', en_d: 'like m' },
+    { c: 'ن', sq: ['Nũn', 'N'], de: ['Nuun', 'N'], ipa: 'n', de_d: 'wie deutsches n', en_d: 'like n' },
+    { c: 'ه', sq: ["Hã'", 'H'], de: ['Haa‘', 'H'], ipa: 'h', de_d: 'wie leichtes deutsches h, auch im Auslaut konsonantisch, also kein Dehnungs-h, sondern gehaucht', en_d: 'like a light h; also at the end of a word it is a breathed consonant, never silent' },
+    { c: 'ي', sq: ["Jã'", 'J'], de: ['Yaa‘', 'Y'], ipa: 'j', de_d: 'wie deutsches j', en_d: 'like English y' }
+  ];
+
+  // Verwechselbare Buchstaben (Buch: «Ngjashmëria e shkronjave» / «Ähnlichkeiten bei Buchstaben»)
+  const PAIRS = [['ا', 'ع'], ['ت', 'ط'], ['س', 'ص'], ['خ', 'غ'], ['د', 'ض'], ['ذ', 'ظ'], ['ح', 'خ'], ['ه', 'ح'], ['ر', 'غ'], ['ك', 'ق']];
+
+  // Erklärtexte je Lektion: sq, de wörtlich aus dem Buch; en = KI-Übersetzung von de.
+  // Absätze; ein Absatz, der mit «!» beginnt, wird als Hinweis («Vini re!» / «Hinweis!») gezeigt.
+  const TEXT = {
+    intro: {
+      sq: ['Alfabeti i gjuhës arabe përbëhet nga njëzet e tetë shkronja dhe secila shkronjë e ka emrin e vet.',
+        'Të gjitha shkronjat e alfabetit arab janë bashkëtingëllore. Në arabisht ekzistojnë edhe tri zanore të shkurtra ose vokale, mirëpo ato nuk janë pjesë e alfabetit.',
+        'Nëntë tinguj të gjuhës arabe nuk ekzistojnë në gjuhën shqipe dhe për këtë arsye këta tinguj i quajmë “shkronja të rënda”.',
+        'Drejtshqiptimin e këtyre tingujve medoemos duhet ta mësojmë te ndokush që e njeh mirë shqiptimin e shkronjave arabe.',
+        'Leximi në gjuhën arabe, ndryshe nga shqipja, fillon nga ana e djathtë.',
+        'Germat e gjuhës arabe nuk ndahen në germa të mëdha dhe të vogla, por gjithnjë shkruhen njëjtë.',
+        'Të gjitha shkronjat e Kuranit lidhen me njëra-tjetrën, nga të dyja anët, përveç gjashtë syresh, të cilat lidhen vetëm nga ana e djathtë.',
+        'Mbajeni në mend gjithnjë se, Allahu i Lartësuar na shpërblen me nga dhjetë shpërblime për çdo shkronjë të Kuranit që e lexojmë.'],
+      de: ['Das arabische Alphabet besteht aus 28 Buchstaben (Konsonanten), von denen jeder seinen eigenen Namen hat.',
+        'Neun davon sind starke Buchstaben und existieren nicht in der deutschen Sprache.',
+        'Neben den Buchstaben gibt es im Arabischen auch drei kurze Vokale.',
+        'Um die korrekte Aussprache dieser Laute zu erlernen, sollten wir von jemandem lernen, der die Aussprache des arabischen Alphabets richtig beherrscht.',
+        'Das Lesen auf Arabisch beginnt im Gegensatz zur deutschen Sprache von der rechten Seite.',
+        'Arabische Buchstaben werden nicht in Groß- und Kleinbuchstaben unterschieden, sondern immer gleich groß bzw. klein geschrieben.',
+        'Alle arabischen Buchstaben werden von beiden Seiten verbunden, außer sechs davon, die nur von der Vorderseite (rechts) aus verbunden werden.',
+        'Vergiss nicht, dass Allah, der Allmächtige, für jeden gelesenen Buchstaben im Quran uns zehnfach belohnt.'],
+      en: ['The Arabic alphabet consists of 28 letters (consonants), each of which has its own name.',
+        'Nine of them are strong letters that do not exist in the German language.',
+        'Besides the letters, Arabic also has three short vowels.',
+        'To learn the correct pronunciation of these sounds, we should learn from someone who masters the pronunciation of the Arabic alphabet correctly.',
+        'Unlike German, reading in Arabic starts from the right-hand side.',
+        'Arabic letters are not divided into capital and small letters; they are always written the same size.',
+        'All Arabic letters are joined on both sides, except six of them, which are joined only from the front (right).',
+        'Do not forget that Allah, the Almighty, rewards us tenfold for every letter of the Quran we read.']
+    },
+    vowels: {
+      sq: ['Alfabeti i gjuhës arabe përbëhet nga njëzet e tetë shkronja. Pos këtyre shkronjave, në gjuhën arabe ekzistojnë edhe tri zanore a vokale. Ato janë: fet’ḥa ( ـَ ) e, ḍamme ( ـُ ) u, kesra ( ـِ ) i.',
+        'Për t’i kuptuar më lehtë këto zanore dhe për t’i vendosur në shembuj në mënyrë praktike po e mësojmë shkronjën “B”. Nëse pas shkronjës “B” vjen ndonjëra nga tri zanoret, atëherë i lexojmë siç vijon: بَ Be, بُ Bu, بِ Bi.',
+        '!Zanorja "e" në arabisht lexohet sikurse e-ja në fjalën shqipe "tre".',
+        '!Zanorja "e" pas shkronjave të rënda shqiptohet "a".'],
+      de: ['Das arabische Alphabet besteht aus 28 Buchstaben (Konsonanten). Neben den üblichen Buchstaben gibt es im Arabischen auch drei kurze Vokale: Fatḥa ( ـَ ) ä, Ḍamma ( ـُ ) u, Kassra ( ـِ ) i.',
+        'Um diese Vokale besser zu verstehen, lernen wir den Buchstaben Bāʾ. Wenn nach dem Buchstaben Bāʾ einer der drei Vokale kommt, dann wird er wie folgt ausgesprochen: بَ Bä, بُ Bu, بِ Bi.',
+        '!Durch den Kurzvokal Fatḥa werden die weichen Buchstaben mit einem „ä“ [æ] und die starken Buchstaben mit einem „a“ gelesen.'],
+      en: ['The Arabic alphabet consists of 28 letters (consonants). Besides the usual letters, Arabic also has three short vowels: fatḥa ( ـَ ) a, ḍamma ( ـُ ) u, kasra ( ـِ ) i.',
+        'To understand these vowels better, we learn the letter Bāʾ. When one of the three vowels follows the letter Bāʾ, it is pronounced as follows: بَ Ba, بُ Bu, بِ Bi.',
+        '!With the short vowel fatḥa, the soft letters are read with an “ä” [æ] and the strong letters with an “a”.']
+    },
+    forms: {
+      sq: ['Siç u përmend më parë, të gjitha shkronjat e Kuranit lidhen me njëra-tjetrën nga të dyja anët, përveç gjashtë prej tyre, të cilat lidhen vetëm nga ana e djathtë.',
+        'Nga ky mësim kuptuam sesi shkruhet shkronja “B” kur është e ndarë nga të tjerat, ndërsa në mësimin vijues do të mësojmë sesi shkruhet kur ajo është e lidhur me shkronja të tjera, gjegjësisht kur gjendet në fillim, në mes ose në fund të një fjale dhe pastaj vijojnë shkronjat e tjera.'],
+      de: ['Wie bereits erwähnt, werden alle arabischen Buchstaben von beiden Seiten verbunden, außer sechs davon, die nur von der Vorderseite (rechts) aus verbunden werden.',
+        'Aus dieser Lektion haben wir gelernt, wie man den Buchstaben Bāʾ schreibt, wenn er von den anderen Buchstaben getrennt ist. In der folgenden Lektion werden wir lernen, wie er geschrieben wird, wenn er mit anderen Buchstaben verbunden wird – sowohl am Anfang, in der Mitte (zwischen zwei Buchstaben) als auch am Ende eines Wortes. Danach folgen die restlichen Buchstaben.'],
+      en: ['As mentioned before, all Arabic letters are joined on both sides, except six of them, which are joined only from the front (right).',
+        'In this lesson we learned how to write the letter Bāʾ when it stands apart from the other letters. In the following lesson we will learn how it is written when it is joined with other letters – at the beginning, in the middle (between two letters) and at the end of a word. After that the remaining letters follow.']
+    },
+    heavy: {
+      sq: ['!Zanorja "e" pas shkronjave të rënda shqiptohet "a".'],
+      de: ['!Durch das Fatḥa werden die starken Buchstaben mit einem „a“ gelesen.'],
+      en: ['!With fatḥa, the strong letters are read with an “a”.']
+    },
+    rightonly: {
+      sq: ['Shkronjat që lidhen vetëm nga ana e djathtë: ا د ذ ر ز و'],
+      de: ['Buchstaben, die nur von rechts verbunden werden: ا د ذ ر ز و'],
+      en: ['Letters that are joined only from the right: ا د ذ ر ز و']
+    },
+    tanwin: {
+      sq: ['Tenvin quhen zanoret e dyfishuara, të cilat lexohen si në vijim:',
+        'a) zanorja "e" e dyfishuar ( ـً ) lexohet "en".', 'b) zanorja "u" e dyfishuar ( ـٌ ) lexohet "un".', 'c) zanorja "i" e dyfishuar ( ـٍ ) lexohet "in".',
+        '!ة (ـة) – Kjo shkronjë quhet "T e rrumbullakët". Nëse i lexojmë zanoret ose tenvinin që gjendet pas kësaj shkronje, lexohet "T", ndërkaq kur ndalemi në të, gjegjësisht kur nuk i lexojmë zanoret pas kësaj shkronje, lexohet "H" (ه). Të-ja e rrumbullakët vjen vetëm në fund të fjalëve.',
+        '!Nëse një fjalë ka tenvinin me "en", atëherë asaj fjale i shtohet një elif, i cili nuk lexohet. Nga kjo rregull bëjnë përjashtim fjalët që mbarojnë me "T të rrumbullakët".'],
+      de: ['Die Verdoppelung der Vokalisationszeichen wird als Tanween bezeichnet. Entsprechend den drei Vokalzeichen gibt es auch drei Arten von Tanween:',
+        'a) Tenwien Fatḥa ( ـً ), das als "än" gelesen wird.', 'b) Tenwien Ḍamma ( ـٌ ), das als "un" gelesen wird.', 'c) Tenwien Kassra ( ـٍ ), das als "in" gelesen wird.',
+        '!ة (ـة) – Dieser Buchstabe wird als "Tāʾ Marbūṭa" bezeichnet, was "gebundenes Tāʾ" bedeutet. Wenn die Vokale nach diesem Buchstaben ausgesprochen werden, wird er als "T" gelesen, wenn die Vokale nicht ausgesprochen werden, liest man das ة (ـة) wie das gewöhnliche "H" (ه). Das gebundene Ta kann nur am Ende eines Wortes auftreten.',
+        '!Bei Tanween Fatḥa wird ein Älif hinzugeschrieben, das nicht ausgesprochen wird. Eine Ausnahme bilden die Wörter, die mit einem gebundenen Tã‘ (Tã Märbuta) enden.'],
+      en: ['The doubling of the vowel signs is called tanween. Corresponding to the three vowel signs there are three kinds of tanween:',
+        'a) Tanween fatḥa ( ـً ), read as "an".', 'b) Tanween ḍamma ( ـٌ ), read as "un".', 'c) Tanween kasra ( ـٍ ), read as "in".',
+        '!ة (ـة) – This letter is called "Tāʾ Marbūṭa", meaning "bound Tāʾ". When the vowels after this letter are pronounced, it is read as "T"; when they are not pronounced, ة is read like an ordinary "H" (ه). The bound Ta can only occur at the end of a word.',
+        '!With tanween fatḥa an alif is added that is not pronounced. Words ending in a bound Tāʾ (Tāʾ Marbūṭa) are an exception.']
+    },
+    sukun: {
+      sq: ['Kur shkronja nuk e ka ndonjërën nga tri zanoret e shkurtra, bëhet e pavokalizuar dhe merr këtë shenjë ( ـۡ ) që quhet sukun, i cili vihet mbi shkronjë.',
+        'Pra, sukuni nënkupton se duhet lexuar vetëm zëri i bashkëtingëllores mbi të cilën gjendet ai.',
+        'Sukuni nuk mund të vijë në fillim të fjalës, por vetëm në mes dhe në mbarim të saj.'],
+      de: ['Wenn ein Konsonant keinen Vokal trägt, erhält er einen Sukun ( ـۡ ).',
+        'Wenn also ein Sukun über einem Buchstaben erscheint, wird nur der Konsonant ausgesprochen. Der Sukun selbst ist betonungslos und steht für Vokallosigkeit.',
+        'Sukun kann nicht am Anfang eines Wortes auftreten, sondern nur in der Mitte oder am Ende eines Wortes.'],
+      en: ['When a consonant carries no vowel, it receives a sukun ( ـۡ ).',
+        'So when a sukun appears above a letter, only the consonant is pronounced. The sukun itself is unstressed and stands for the absence of a vowel.',
+        'Sukun cannot occur at the beginning of a word, only in the middle or at the end of a word.']
+    },
+    shadda: {
+      sq: ['Teshdidi ( ـّ ) është një shenjë e vogël, e cila shfaqet mbi shkronja. Ai e dyfishon shkronjën mbi të cilën gjendet, gjegjësisht tregon se aty janë dy shkronja të njëjta, e para me sukun, kurse e dyta me ndonjërën nga tri zanoret (e, u, i), p.sh.: إِنَّ = إِنۡنَ (inne), ثُمَّ = ثُمۡمَ (thumme).'],
+      de: ['Das Schadda-Zeichen ( ـّ ) kennzeichnet zwei identische Buchstaben. Der erste Buchstabe trägt ein Sukun als Vokalzeichen, während der zweite Buchstabe ein Haraka trägt, das bedeutet Fatḥa, Ḍamma oder Kassra (ä, u, i). In der Aussprache wird der Buchstabe stark betont.',
+        'إِنَّ = إِنۡنَ (innä), ثُمَّ = ثُمۡمَ (thummä)'],
+      en: ['The shadda sign ( ـّ ) marks two identical letters. The first letter carries a sukun, while the second carries a vowel, that is fatḥa, ḍamma or kasra (a, u, i). In pronunciation the letter is strongly stressed.',
+        'إِنَّ = إِنۡنَ (inna), ثُمَّ = ثُمۡمَ (thumma)']
+    },
+    hamza: {
+      sq: ['Hemzeja është një shenjë e vogël e cila lexohet sipas zanores që ka, pa marrë parasysh se a vjen e vetmuar ( ء ), vjen mbi a nën elif ( أ إ ), mbi waw ( ؤ ) a mbi shkronjën ja ( ئ ).',
+        '!Hemzeja që vjen me sukun, lexohet si gjysmë tingulli ( أۡ ؤۡ ئۡ ).'],
+      de: ['Hamsa ist ein kleines Schriftzeichen, dass gemäß des Vokals gelesen wird, unabhängig davon, ob es allein ( ء ), auf oder unter einem Alif ( أ إ ), auf einem Waw ( ؤ ), oder auf einem Yaa ( ئ ) erscheint. Wenn Hamsa mit einem Fatḥa vorkommt, wird es als "ä" gelesen. Wenn Hamsa mit einem Ḍamma vorkommt, wird es als "u" gelesen, und wenn Hamsa mit einer Kassra vorkommt, wird es als "i" gelesen.',
+        '!Wenn Hamsa mit Sukun vorkommt, wird als ein Halbton gelesen ( أۡ ؤۡ ئۡ ).'],
+      en: ['Hamza is a small sign that is read according to its vowel, regardless of whether it appears alone ( ء ), on or under an alif ( أ إ ), on a waw ( ؤ ) or on a yāʾ ( ئ ). With fatḥa, hamza is read as "a"; with ḍamma as "u"; with kasra as "i".',
+        '!When hamza carries a sukun, it is read as a half sound ( أۡ ؤۡ ئۡ ).']
+    },
+    madd: {
+      sq: ['Elif-i, waw-i dhe ja-ja zgjasin zanoret (e, i, u) kur këto të fundit shfaqen para tyre, por me kusht që elif-i, waw-i dhe ja-ja të mos kenë kurrfarë shenje.'],
+      de: ['Für die Verlängerung eines Vokals sind drei Buchstaben verantwortlich: Alif, Waw und Ya. Diese Buchstaben werden als "Hurûf al-Madd" bezeichnet. Hurûf al-Madd dürfen keine Vokalzeichen oder Sukun haben, da sie sonst keine Buchstaben zur Verlängerung darstellen.'],
+      en: ['Three letters are responsible for lengthening a vowel: alif, waw and yāʾ. They are called "Ḥurūf al-Madd". They must not carry any vowel sign or sukun, otherwise they are not letters of lengthening.']
+    },
+    madd_a: {
+      sq: ['Zanorja "e" shndërrohet në "a" të gjatë në katër mënyra:', '– kur zanorja e shfaqet para elif-it ( ـَا );', '– kur zanorja e shfaqet para waw-it ( ـَوٰ );', '– kur zanorja e shfaqet para ja-së ( ـَىٰ );', '– kur ky elif i vogël ( ـٰ ) shfaqet mbi shkronjë ose pas zanores e.',
+        '!Nëse waw-i ose ja-ja vijnë për ta shndërruar zanoren "e" në "a" të gjatë, atëherë mbi këto dy shkronja vendoset një elif i vogël.'],
+      de: ['Der Vokal Fatḥa (ä) kann in vier Formen verlängert werden und wird als langes "a" ausgesprochen. Diese Formen sind:', '– wenn ein Fatḥa vor einem Alif steht ( ـَا );', '– wenn ein Fatḥa vor einem Waw steht ( ـَوٰ );', '– wenn ein Fatḥa vor einem Ya steht ( ـَىٰ );', '– wenn dieser kleine Alif ( ـٰ ) nach einem Fatḥa oder einem Buchstaben erscheint.',
+        '!Wie aus den obigen Beispielen ersichtlich ist, wird ein kleiner Älif auch bei der Verlängerung des Vokals Fatḥa mit Waw und Ya hinzugefügt.'],
+      en: ['The vowel fatḥa can be lengthened in four ways and is then pronounced as a long "a":', '– when a fatḥa stands before an alif ( ـَا );', '– when a fatḥa stands before a waw ( ـَوٰ );', '– when a fatḥa stands before a yāʾ ( ـَىٰ );', '– when this small alif ( ـٰ ) appears after a fatḥa or on a letter.',
+        '!As the examples show, a small alif is also added when fatḥa is lengthened with waw and yāʾ.']
+    },
+    madd_i: {
+      sq: ['Zanorja "i" shndërrohet në "i" të gjatë atëherë kur kjo zanore shfaqet para shkronjës ja ( ـِى ose ـِي ).'],
+      de: ['Der Vokal Kassra (i) wird verlängert, wenn vor einem Ya ( ى ) eine Kassra steht. In diesem Fall wird er als langes "i" ausgesprochen ( ـِى oder ـِي ).'],
+      en: ['The vowel kasra (i) is lengthened when a kasra stands before a yāʾ ( ى ). It is then pronounced as a long "i" ( ـِى or ـِي ).']
+    },
+    madd_u: {
+      sq: ['Zanorja "u" shndërrohet në "u" të gjatë atëherë kur kjo zanore shfaqet para shkronjës waw ( ـُو ).'],
+      de: ['Der Vokal Ḍamma (u) wird verlängert, wenn vor einem Waw ( و ) eine Ḍamma vorhanden ist. In diesem Fall wird er als langes "u" ausgesprochen ( ـُو ).'],
+      en: ['The vowel ḍamma (u) is lengthened when a ḍamma stands before a waw ( و ). It is then pronounced as a long "u" ( ـُو ).']
+    },
+    join: {
+      sq: ['Kur shfaqet kjo shenjë ( ٱ ) ndërmjet dy, tri, katër a pesë fjalësh, nënkupton se të gjitha ato duhet të lidhen sikur të ishin një fjalë e vetme.',
+        'Nëse lami vjen pas kësaj shenje ( ٱ ) pa sukun, atëherë nuk lexohet, por tejkalohet duke përforcuar gjithmonë shkronjën vijuese me teshdid ( ٱلـّ ). Ndërkaq, kur vjen me sukun ( ٱلۡ ), atëherë patjetër duhet lexuar, sikurse edhe shkronjat e tjera.',
+        'Shkronjat te të cilat lexohet lami, quhen huruf kamerije. Kurse shkronjat te të cilat nuk lexohet lami, quhen huruf shemsije.'],
+      de: ['Sobald das Zeichen ( ٱ ) zwischen zwei, drei oder vier Wörtern erscheint, bedeutet dies, dass alle miteinander verbunden werden sollen, so als wären sie ein einziges Wort.',
+        'Falls ein Lam nach diesem Zeichen ( ٱ ) ohne Sukun folgt, wird das Lam einfach übersprungen (nicht gelesen), und der nachfolgende Buchstabe mit Schadda wird gelesen ( ٱلـّ ). Die nachfolgenden Buchstaben in diesem Fall werden als äl-Huruf äsh-Shämsiyyäh bezeichnet.',
+        'Falls jedoch das Lam mit einem Sukun erscheint ( ٱلۡ ), wird es gelesen. Die nachfolgenden Buchstaben in diesem Fall werden als äl-Huruf äl-Qamäriyyäh bezeichnet.'],
+      en: ['When the sign ( ٱ ) appears between two, three or four words, it means that they are all to be joined as if they were a single word.',
+        'If a lām without sukun follows this sign ( ٱ ), the lām is simply skipped (not read), and the following letter with shadda is read ( ٱلـّ ). The following letters in this case are called al-Ḥurūf ash-Shamsiyyah (sun letters).',
+        'If, however, the lām carries a sukun ( ٱلۡ ), it is read. The following letters in this case are called al-Ḥurūf al-Qamariyyah (moon letters).']
+    },
+    dropmadd: {
+      sq: ['Zgjatimet që gjenden në fund të fjalëve bien vetëm atëherë kur bëhet lidhja e fjalëve ndërmjet njëra-tjetrës, ose, thënë ndryshe, zgjatimet që gjenden para kësaj shenje lidhëse ( ٱ ) bien, pra, nuk lexohen.',
+        '!Elifi që vjen në këtë formë ( ا۟ ), pra me këtë zero të vogël mbi të, nuk lexohet fare.'],
+      de: ['Die Vokalverlängerung wird unterlassen, wenn die Wörter miteinander verbunden werden, oder um es anders auszudrücken: Alle Verlängerungen werden unterlassen, falls nach ihnen dieses Zeichen ( ٱ ) folgt.',
+        '!Falls das Älif in dieser Form auftaucht ( ا۟ ), also mit einer kleinen Null, wird es nicht gelesen.'],
+      en: ['The lengthening of a vowel is dropped when words are joined together; in other words, all lengthenings are dropped when this sign ( ٱ ) follows them.',
+        '!When the alif appears in this form ( ا۟ ), with a small zero, it is not read.']
+    },
+    allah: {
+      sq: ['Shkronja Lam e përforcuar me teshdid, e cila gjendet në fjalën “Allah”, herë lexohet “L”, herë lexohet “LL”.',
+        'Ajo lexohet “L” kur para saj ndodhet zanorja “i”, gjegjësisht kesreja.',
+        'Ndërkaq, nëse para saj ndodhet zanorja “e” (fet’ha) ose ajo “u” (dammeja), atëherë lexohet “LL”.'],
+      de: ['Der Buchstabe Lam mit Schadda, der beim Wort “Allah” vorkommt, wird gelegentlich mal dunkel und mal hell (weich) betont.',
+        'Der Buchstabe Lam wird hell (weich) betont, wenn davor ein Kassra steht.',
+        'Jedoch, wenn vor dem Lam ein Fatḥa oder Ḍamma steht, wird es dunkel (hart betont).'],
+      en: ['The letter lām with shadda in the word “Allah” is pronounced sometimes dark (heavy) and sometimes light (soft).',
+        'The lām is pronounced light (soft) when a kasra comes before it.',
+        'But when a fatḥa or ḍamma comes before the lām, it is pronounced dark (heavy).']
+    },
+    wasl: {
+      sq: ['Hemzetul vasli ( ٱ ) është një elif pa hemze, i cili vjen në fillim të fjalëve.',
+        '1. Në rast se kemi të bëjmë me emra në trajtën e shquar, të cilët vijnë me nyjën shquese “el”, atëherë këtë shkronjë e lexojmë me fet’ha (e), kur fillojmë leximin nga këta emra. Në këtë rregull bëjnë pjesë edhe përemrat lidhorë.',
+        '2. Hemzetul vasli në rastet e tjera lexohet varësisht nga zanorja që mban shkronja e tretë. Në qoftë se shkronja e tretë ka fet’ha ose kesra, atëherë e lexojmë me kesra (i). E, në qoftë se shkronja e tretë ka ḍamme, atëherë e lexojmë me ḍamme (u).',
+        '3. Hemzetul vasli kapërcehet dhe nuk lexohet fare në rast se lidhet me fjalën ose shkronjën që gjendet para saj.'],
+      de: ['Das Hamsatul-wasl ( ٱ ) ist ein Alif ohne Hamsa, das am Anfang eines Wortes auftreten kann.',
+        '1. Bei bestimmten Nomen, die am Alif-Lam ( ٱل ) erkennbar sind, wird dieses Hamsatul-wasl am Anfang mit einem Fatḥa gelesen. Diese Regel gilt ebenfalls für die Pronomen.',
+        '2. In den anderen Fällen wird das Hamsatul-wasl abhängig von dem Vokal des dritten Buchstaben gelesen. Falls der dritte Buchstabe ein Fatḥa oder Kassra trägt, wird das Hamsatul-wasl mit einem Kassra gelesen. Und falls der dritte Buchstabe ein Ḍamma trägt, wird das Hamsatul-wasl mit einem Ḍamma gelesen.',
+        '3. Das Hamsatul-wasl wird übersprungen und nicht gelesen, wenn es mit dem folgenden Wort verbunden wird.'],
+      en: ['Hamzat al-waṣl ( ٱ ) is an alif without hamza that can occur at the beginning of a word.',
+        '1. With nouns recognisable by alif-lām ( ٱل ), this hamzat al-waṣl is read with a fatḥa at the beginning. This rule also applies to the (relative) pronouns.',
+        '2. In other cases hamzat al-waṣl is read according to the vowel of the third letter. If the third letter carries a fatḥa or kasra, it is read with a kasra. If the third letter carries a ḍamma, it is read with a ḍamma.',
+        '3. Hamzat al-waṣl is skipped and not read when it is joined with the preceding word.']
+    },
+    similar: {
+      sq: ['Nganjëherë mund të ngatërrohet një shkronjë me ndonjë tjetër për shkak të vendartikulimit të njëjtë ose afërsisë së tij, për shembull, shkronja Ăjn mund të shqiptohet si Hemze a Elif, ose shkronja Ḥa e rëndë si Ha e lehtë etj. Për këtë arsye, ne po i paraqesim këtu disa krahasime praktike ndërmjet shkronjave që më së shumti mund t’u ngatërrohen lexuesve të rinj të Kuranit. Por, megjithatë, mësuesit i bie barra më e rëndë për largimin e pështjellimeve të tilla nga nxënësit.',
+        'Shkronjat arabe që nuk gjenden në alfabetin e gjuhës shqipe janë këto: Ḥã, Ḣẫ\', Ṣẫd, Ḍẫd, Ṭẫ\', Ḍhẫ\', Ӑjn, Ġajn, Ḳẫf, Waw.'],
+      de: ['Gelegentlich kommt es vor, dass einige Buchstaben aufgrund ihrer ähnlichen Aussprache oder ihrer räumlichen Nähe zueinander miteinander verwechselt werden. Zum Beispiel wird der Buchstabe Ăyn ( ع ) manchmal aus Versehen wie ein Hamsa ( ء ) ausgesprochen. Ebenso wird das Ḥa ( ح ) gelegentlich fälschlicherweise als leichtes Ha ( ه ) ausgesprochen, und es gibt noch viele weitere Beispiele.',
+        'Dennoch ersetzt dies nicht die Rolle des Lehrers, der dafür verantwortlich ist, diese Verwechslungen seiner Schüler aufmerksam wahrzunehmen und zu korrigieren.'],
+      en: ['Sometimes letters are confused with one another because of their similar pronunciation or because they are articulated close to each other. For example, the letter ʿayn ( ع ) is sometimes mistakenly pronounced like a hamza ( ء ). Likewise, ḥāʾ ( ح ) is sometimes wrongly pronounced as a light hāʾ ( ه ), and there are many more examples.',
+        'Nevertheless, this does not replace the teacher, who is responsible for noticing and correcting such confusions in their students.']
+    },
+    tips: {
+      sq: ['Ta lexosh istiadhen, gjegjësisht ta lutësh Allahun që të të ruajë nga shejtani i mallkuar.',
+        'Ta lexosh besmelenë në fillim të çdo sureje, përveç sures Et Teube, e cila fillon pa besmele. Ndërkaq, kur nuk lexon nga fillimi i sureve, atëherë e thua vetëm istiadhen.',
+        'Ta lexosh Kuranin duke qenë i përqendruar në të.',
+        'Mos të të kalojë asnjë ditë pa lexuar së paku një pjesë të shkurtër nga Libri i Allahut.',
+        '#Udhëzime për përmirësimin e leximit të Kuranit për fillestarë',
+        'Lexo me zë të lartë.', 'Përpiqu t\'i shqiptosh shkronjat sa më mirë.', 'Lexo sa më shumë që ke mundësi.', 'Lexo duke e përcjellë ndonjë lexues të Kuranit.',
+        'Përsëriti fjalët që të vijnë rëndë në shqiptim.', 'Mësoje texhvidin (shkenca që merret me bukurleximin e Kuranit) nga ndokush që e njeh mirë atë.',
+        'Kushtoju rëndësi vërejtjeve që të bëhen përkitazi me leximin e Kuranit.',
+        'Mos u mundo të lexosh Kuran me melodi që nga dita e parë që i mëson shkronjat, pasi që melodia te fillestarët, zakonisht, ndikon në shtimin e gabimeve gjatë leximit.'],
+      de: ['Bevor man mit der Lesung beginnt, sollte man die Isti\'adha rezitieren, um Schutz bei Allah vor dem verfluchten Shaytan zu suchen.',
+        'Danach die Basmala am Anfang jeder Surah rezitieren, außer bei Surah At-Taubah, da diese ohne Basmala beginnt. Falls du jedoch nicht am Anfang einer Surah beginnst, sondern von einem Teil aus, rezitiert man lediglich die Isti\'adha.',
+        'Lies den Quran konzentriert.',
+        'Lass keinen Tag vergehen, an dem du nicht das Buch Allahs liest, selbst wenn es nur ein kleiner Teil davon ist.',
+        '#Richtlinien für Anfänger beim Quran-Lesen',
+        'Lies mit deutlicher Stimme.', 'Bemühe dich, die Buchstaben korrekt auszusprechen.', 'Lese so viel wie möglich.', 'Rezitiere, während du einem erfahrenen Rezitator folgst.',
+        'Wiederhole jene Wörter, bei denen du Schwierigkeiten in der Aussprache hast.', 'Erlerne das Tajweed (die korrekte und schöne Rezitation des Quran) von einer qualifizierten Person.',
+        'Beachte die Korrekturen, die dein Lehrer dir während des Quran-Lesens gibt.',
+        'Vermeide das Rezitieren mit einer Melodie, da dies bei Anfängern dazu führen kann, dass sie mehr Fehler beim Lesen machen.'],
+      en: ['Before starting to read, recite the istiʿādha to seek refuge with Allah from the accursed Shayṭān.',
+        'Then recite the basmala at the beginning of every surah, except Surah at-Tawbah, which begins without basmala. If you do not start at the beginning of a surah but somewhere within it, recite only the istiʿādha.',
+        'Read the Quran with concentration.',
+        'Do not let a day pass without reading the Book of Allah, even if only a small part of it.',
+        '#Guidelines for beginners reading the Quran',
+        'Read with a clear voice.', 'Strive to pronounce the letters correctly.', 'Read as much as possible.', 'Recite while following an experienced reciter.',
+        'Repeat the words you find difficult to pronounce.', 'Learn tajweed (the correct and beautiful recitation of the Quran) from a qualified person.',
+        'Pay attention to the corrections your teacher gives you while reading the Quran.',
+        'Avoid reciting with a melody, as this can lead beginners to make more mistakes when reading.']
+    }
+  };
+  // ---------- Oberflächentexte (eigene Formulierungen, keine Lehrinhalte) ----------
+  const UI = {
+    sq: {
+      kh_title: 'Hatmja', kh_pages: '{n} nga {m} faqe të lexuara', kh_today: 'Sot: {n} nga {m} faqe',
+      kh_until: 'Synimi deri më {d} · edhe {n} ditë', kh_none: 'Ende pa synim. Zgjidh për sa ditë dëshiron ta lexosh gjithë Kuranin.',
+      kh_goal: 'Synimi: gjithë Kurani brenda', kh_days: '{n} ditë', kh_count: 'Hatme të përfunduara: {n}',
+      kh_auto: 'Faqja shënohet e lexuar kur recituesi lexon fjalën e fundit të saj. Mund ta shënosh edhe vetë te titulli i faqes.',
+      kh_new: 'Fillo hatme të re', kh_new_done: 'Hatmja u përfundua – fillo të renë', kh_new_q: 'Fshi faqet e lexuara dhe fillo nga e para? Prek edhe një herë',
+      kh_complete: 'Të gjitha faqet janë lexuar.', pg_read: 'E lexuar', pg_mark: 'Shëno si të lexuar',
+      read_on: 'Vazhdo leximin', bm_title: 'Shenjat e leximit', bm_add: 'Vendos shenjë', bm_added: 'Shenja u vendos',
+      bm_del: 'Fshi shenjën', bm_none: 'Ende pa shenja. Në tekst prek një fjalë, pastaj «Vendos shenjë».',
+      all_order: 'Të gjitha suret (sipas renditjes në Kuran)',
+      lv6: 'Lexim i rrjedhshëm', lv6_s: 'Gjithë surja si tekst i plotë: fjalë, fjali, ajet, faqe – lexo bashkë me recituesin',
+      unit: 'Sa të lexohet', u_word: 'Fjalë', u_sent: 'Fjali', u_aya: 'Ajet', u_page: 'Faqe', u_surah: 'Surja',
+      flow_hint: 'Zgjidh sa të lexohet, pastaj prek cilëndo fjalë në tekst: leximi fillon nga ajo fjalë. Ose prek «Luaj». Fjala që lexohet ndriçohet. Fjali = deri te shenja e pushimit (ۚ ۖ ۗ) ose fundi i ajetit.',
+      page: 'Faqja', prev_unit: 'Pjesa e kaluar', next_unit: 'Pjesa tjetër',
+      title: 'Mëso leximin e Kuranit', sub: 'Hap pas hapi, me audio',
+      lv1: 'Shkronjat', lv1_s: 'Të 28 shkronjat, format dhe shqiptimi',
+      lv2: 'Shenjat', lv2_s: 'Zanoret, tenvini, sukuni, teshdidi, hemzeja, zgjatimet',
+      lv3: 'Lidhja e fjalëve', lv3_s: 'Shemsije e kamerije, fjala Allah, hemzetul vasl, këshilla',
+      lv4: 'Fjalë për fjalë', lv4_s: 'Dëgjo dhe përsërit çdo fjalë veç e veç',
+      lv5: 'Ajet për ajet', lv5_s: 'Lexo bashkë me recituesin dhe përsërit',
+      step: 'Hapi', continue: 'Vazhdo mësimin', start: 'Fillo', done_n: 'Mësuar {n} nga {m}',
+      mark_done: 'E mësova', is_done: 'E mësuar', next: 'Mësimi tjetër', prev: 'Mësimi i kaluar',
+      intro: 'Hyrje', vowels: 'Zanoret', tanwin: 'Tenvini', sukun: 'Sukuni', shadda: 'Teshdidi (dyfishuesi)', hamza: 'Hemzeja',
+      madd_a: 'Zgjatimi: “e” bëhet “a” e gjatë', madd_i: 'Zgjatimi: “i” e gjatë', madd_u: 'Zgjatimi: “u” e gjatë',
+      join: 'Lidhja e fjalëve', dropmadd: 'Rënia e zgjatimeve', allah: 'Shqiptimi i fjalës “Allah”', wasl: 'Hemzetul vasli',
+      similar: 'Shkronjat e ngjashme', tips: 'Rregulla dhe udhëzime për leximin',
+      forms: 'Si shkruhet', f_iso: 'ndaras', f_ini: 'fillim', f_med: 'mes', f_fin: 'fund',
+      with_vowels: 'Me tri zanoret – prek për ta dëgjuar', in_word: 'Në fjalë: në fillim, në mes, në fund',
+      examples: 'Shembuj nga Kurani – prek fjalën për ta dëgjuar', play_all: 'Dëgjoji të gjitha', play: 'Luaj', stop: 'Ndalo',
+      speed: 'Shpejtësia', repeat: 'Përsërit', gap: 'Pushim', forever: 'pa fund',
+      loading_ex: 'Po ngarkohen shembujt nga Kurani (vetëm herën e parë) …', failed: 'Nuk u ngarkua. Kontrollo internetin.', retry: 'Provo sërish',
+      ai_note: 'Përkthim automatik (AI) nga botimi gjerman.', show_orig: 'Shfaq origjinalin', source: 'Burimi', book: 'Libri',
+      translit: 'Transliterimi', translation: 'Përkthimi', auto_next: 'Pastaj vazhdo automatikisht', reciter: 'Recituesi',
+      offline: 'Ruaje për offline', offline_ok: 'U ruajt – punon edhe pa internet', saving: 'Po ruhet …',
+      juz_amma: 'Suret e shkurtra (Xhuzi Amme)', all_surahs: 'Të gjitha suret', aya: 'Ajeti',
+      word_hint: 'Prek një fjalë për ta dëgjuar. Butoni «Luaj» e lexon ajetin fjalë për fjalë.',
+      aya_hint: 'Recituesi-mësues e lexon ajetin ngadalë, pastaj ka pushim që ta përsëritësh.',
+      aya_hint2: 'Prek «Luaj» për ta dëgjuar ajetin. Fjala që lexohet ndriçohet.',
+      context: 'Dëgjo të lidhur (nga recitimi)', light: 'lexohet “L”', heavy_l: 'lexohet “LL”',
+      g_in: 'Tenvini me “in”', g_un: 'Tenvini me “un”', g_an: 'Tenvini me “en”',
+      g_qamar: 'Huruf kamerije – lami lexohet', g_shams: 'Huruf shemsije – lami nuk lexohet',
+      g_el: 'Me nyjën “el” (ٱل) – lexohet me “e”', g_vi: 'Fjalë të tjera – lexohet me “i”', g_vu: 'Fjalë të tjera – lexohet me “u”',
+      g_skip: 'Brenda leximit – nuk lexohet', g_a: 'me fet’ha', g_i: 'me kesra', g_u: 'me ḍamme', g_s: 'me sukun',
+      no_ex: 'Nuk u gjetën shembuj në suret e ngarkuara.', heavy_badge: 'shkronjë e rëndë', right_badge: 'lidhet vetëm nga e djathta',
+      sound: 'Shqiptimi', letters: 'shkronja', lessons: 'mësime', surahs: 'sure',
+      sources: 'Burimet', reset: 'Fshi përparimin', reset_q: 'Ta fshij gjithë përparimin e mësimit?', set_title: 'Mësimi i Kuranit',
+      w_title: 'Mëso leximin', ok: 'Mirë', open_book: 'Hape librin (PDF)', surah_done: 'E mësova këtë sure',
+      teacher: 'Këshillë nga libri: shqiptimin mësoje edhe te dikush që e njeh mirë.'
+    },
+    de: {
+      kh_title: 'Hatme', kh_pages: '{n} von {m} Seiten gelesen', kh_today: 'Heute: {n} von {m} Seiten',
+      kh_until: 'Ziel bis {d} · noch {n} Tage', kh_none: 'Noch kein Ziel. Wähle, in wie vielen Tagen du den ganzen Koran lesen möchtest.',
+      kh_goal: 'Ziel: ganzer Koran in', kh_days: '{n} Tagen', kh_count: 'Abgeschlossene Hatme: {n}',
+      kh_auto: 'Eine Seite gilt als gelesen, wenn der Rezitator ihr letztes Wort gelesen hat. Du kannst sie auch selbst beim Seitentitel abhaken.',
+      kh_new: 'Neue Hatme beginnen', kh_new_done: 'Hatme abgeschlossen – neue beginnen', kh_new_q: 'Gelesene Seiten löschen und neu beginnen? Nochmals tippen',
+      kh_complete: 'Alle Seiten sind gelesen.', pg_read: 'Gelesen', pg_mark: 'Als gelesen markieren',
+      read_on: 'Weiterlesen', bm_title: 'Lesezeichen', bm_add: 'Lesezeichen setzen', bm_added: 'Lesezeichen gesetzt',
+      bm_del: 'Lesezeichen löschen', bm_none: 'Noch keine Lesezeichen. Tippe im Text auf ein Wort, dann auf «Lesezeichen setzen».',
+      all_order: 'Alle Suren (Reihenfolge im Koran)',
+      lv6: 'Fliessend lesen', lv6_s: 'Die ganze Sure als Fliesstext: Wort, Satz, Aya, Seite – begleitet vom Rezitator',
+      unit: 'Wie viel lesen', u_word: 'Wort', u_sent: 'Satz', u_aya: 'Aya', u_page: 'Seite', u_surah: 'Sure',
+      flow_hint: 'Wähle, wie viel gelesen wird, dann tippe auf ein beliebiges Wort im Text: Ab diesem Wort wird gelesen. Oder tippe auf «Abspielen». Das gelesene Wort wird hervorgehoben. Satz = bis zum Pausenzeichen (ۚ ۖ ۗ) oder Aya-Ende.',
+      page: 'Seite', prev_unit: 'Vorheriger Abschnitt', next_unit: 'Nächster Abschnitt',
+      title: 'Koran lesen lernen', sub: 'Schritt für Schritt, mit Audio',
+      lv1: 'Buchstaben', lv1_s: 'Alle 28 Buchstaben, ihre Formen und Aussprache',
+      lv2: 'Zeichen', lv2_s: 'Vokale, Tanwin, Sukun, Schadda, Hamza, Dehnung',
+      lv3: 'Wörter verbinden', lv3_s: 'Sonnen- und Mondbuchstaben, «Allah», Hamzatul-Wasl, Tipps',
+      lv4: 'Wort für Wort', lv4_s: 'Jedes Wort einzeln hören und nachsprechen',
+      lv5: 'Aya für Aya', lv5_s: 'Mit dem Rezitator mitlesen und nachsprechen',
+      step: 'Stufe', continue: 'Weiterlernen', start: 'Beginnen', done_n: '{n} von {m} gelernt',
+      mark_done: 'Gelernt', is_done: 'Gelernt', next: 'Nächste Lektion', prev: 'Vorherige Lektion',
+      intro: 'Einführung', vowels: 'Die drei kurzen Vokale', tanwin: 'Tanwin', sukun: 'Sukun', shadda: 'Schadda (Verdopplung)', hamza: 'Hamza',
+      madd_a: 'Dehnung: langes a', madd_i: 'Dehnung: langes i', madd_u: 'Dehnung: langes u',
+      join: 'Das Verbinden der Wörter', dropmadd: 'Wegfall der Dehnung', allah: 'Die Aussprache des Wortes «Allah»', wasl: 'Hamzatul-Wasl',
+      similar: 'Ähnliche Buchstaben', tips: 'Regeln und Tipps zum Lesen',
+      forms: 'So wird er geschrieben', f_iso: 'allein', f_ini: 'Anfang', f_med: 'Mitte', f_fin: 'Ende',
+      with_vowels: 'Mit den drei Vokalen – antippen zum Anhören', in_word: 'Im Wort: am Anfang, in der Mitte, am Ende',
+      examples: 'Beispiele aus dem Koran – Wort antippen zum Anhören', play_all: 'Alle anhören', play: 'Abspielen', stop: 'Stopp',
+      speed: 'Tempo', repeat: 'Wiederholen', gap: 'Pause', forever: 'endlos',
+      loading_ex: 'Beispiele aus dem Koran werden geladen (nur beim ersten Mal) …', failed: 'Konnte nicht geladen werden. Internet prüfen.', retry: 'Nochmals',
+      ai_note: 'KI-Übersetzung aus der deutschen Ausgabe.', show_orig: 'Original anzeigen', source: 'Quelle', book: 'Buch',
+      translit: 'Umschrift', translation: 'Übersetzung', auto_next: 'Danach automatisch weiter', reciter: 'Rezitator',
+      offline: 'Für offline speichern', offline_ok: 'Gespeichert – geht jetzt auch ohne Internet', saving: 'Speichere …',
+      juz_amma: 'Kurze Suren (Juz ʿAmma)', all_surahs: 'Alle Suren', aya: 'Aya',
+      word_hint: 'Tippe auf ein Wort, um es zu hören. Der Knopf «Abspielen» liest die Aya Wort für Wort.',
+      aya_hint: 'Der Lehr-Rezitator liest die Aya langsam, danach bleibt eine Pause zum Nachsprechen.',
+      aya_hint2: 'Tippe auf «Abspielen», um die Aya zu hören. Das gelesene Wort wird hervorgehoben.',
+      context: 'Verbunden anhören (aus der Rezitation)', light: 'hell (L)', heavy_l: 'dunkel (LL)',
+      g_in: 'Tanwin mit «in»', g_un: 'Tanwin mit «un»', g_an: 'Tanwin mit «än»',
+      g_qamar: 'Mondbuchstaben – Lam wird gelesen', g_shams: 'Sonnenbuchstaben – Lam wird nicht gelesen',
+      g_el: 'Mit «al» (ٱل) – gelesen mit «ä»', g_vi: 'Andere Wörter – gelesen mit «i»', g_vu: 'Andere Wörter – gelesen mit «u»',
+      g_skip: 'Mitten im Lesen – wird übersprungen', g_a: 'mit Fatḥa', g_i: 'mit Kassra', g_u: 'mit Ḍamma', g_s: 'mit Sukun',
+      no_ex: 'Keine passenden Beispiele in den geladenen Suren.', heavy_badge: 'starker Buchstabe', right_badge: 'verbindet nur nach rechts',
+      sound: 'Aussprache', letters: 'Buchstaben', lessons: 'Lektionen', surahs: 'Suren',
+      sources: 'Quellen', reset: 'Fortschritt zurücksetzen', reset_q: 'Den ganzen Lernfortschritt löschen?', set_title: 'Koran lesen lernen',
+      w_title: 'Lesen lernen', ok: 'OK', open_book: 'Buch öffnen (PDF)', surah_done: 'Diese Sure gelernt',
+      teacher: 'Tipp aus dem Buch: die Aussprache zusätzlich bei jemandem üben, der sie gut beherrscht.'
+    },
+    en: {
+      kh_title: 'Khatm', kh_pages: '{n} of {m} pages read', kh_today: 'Today: {n} of {m} pages',
+      kh_until: 'Goal by {d} · {n} days left', kh_none: 'No goal yet. Choose in how many days you want to read the whole Quran.',
+      kh_goal: 'Goal: whole Quran in', kh_days: '{n} days', kh_count: 'Completed khatms: {n}',
+      kh_auto: 'A page counts as read when the reciter has read its last word. You can also tick it yourself at the page title.',
+      kh_new: 'Start a new khatm', kh_new_done: 'Khatm completed – start a new one', kh_new_q: 'Clear read pages and start again? Tap once more',
+      kh_complete: 'All pages have been read.', pg_read: 'Read', pg_mark: 'Mark as read',
+      read_on: 'Continue reading', bm_title: 'Bookmarks', bm_add: 'Set bookmark', bm_added: 'Bookmark set',
+      bm_del: 'Delete bookmark', bm_none: 'No bookmarks yet. Tap a word in the text, then «Set bookmark».',
+      all_order: 'All surahs (order of the Quran)',
+      lv6: 'Fluent reading', lv6_s: 'The whole surah as running text: word, sentence, verse, page – guided by the reciter',
+      unit: 'How much to read', u_word: 'Word', u_sent: 'Sentence', u_aya: 'Verse', u_page: 'Page', u_surah: 'Surah',
+      flow_hint: 'Choose how much to read, then tap any word in the text: reading starts from that word. Or tap «Play». The word being read is highlighted. Sentence = up to the pause sign (ۚ ۖ ۗ) or the end of the verse.',
+      page: 'Page', prev_unit: 'Previous part', next_unit: 'Next part',
+      title: 'Learn to read the Quran', sub: 'Step by step, with audio',
+      lv1: 'Letters', lv1_s: 'All 28 letters, their forms and pronunciation',
+      lv2: 'Signs', lv2_s: 'Vowels, tanween, sukun, shadda, hamza, lengthening',
+      lv3: 'Joining words', lv3_s: 'Sun and moon letters, “Allah”, hamzat al-waṣl, tips',
+      lv4: 'Word by word', lv4_s: 'Hear and repeat every word on its own',
+      lv5: 'Verse by verse', lv5_s: 'Read along with the reciter and repeat',
+      step: 'Step', continue: 'Continue learning', start: 'Start', done_n: '{n} of {m} learned',
+      mark_done: 'Learned', is_done: 'Learned', next: 'Next lesson', prev: 'Previous lesson',
+      intro: 'Introduction', vowels: 'The three short vowels', tanwin: 'Tanween', sukun: 'Sukun', shadda: 'Shadda (doubling)', hamza: 'Hamza',
+      madd_a: 'Lengthening: long a', madd_i: 'Lengthening: long i', madd_u: 'Lengthening: long u',
+      join: 'Joining words', dropmadd: 'Dropping the lengthening', allah: 'Pronouncing the word “Allah”', wasl: 'Hamzat al-waṣl',
+      similar: 'Similar letters', tips: 'Rules and tips for reading',
+      forms: 'How it is written', f_iso: 'alone', f_ini: 'start', f_med: 'middle', f_fin: 'end',
+      with_vowels: 'With the three vowels – tap to listen', in_word: 'In a word: at the start, middle and end',
+      examples: 'Examples from the Quran – tap a word to listen', play_all: 'Play all', play: 'Play', stop: 'Stop',
+      speed: 'Speed', repeat: 'Repeat', gap: 'Pause', forever: 'endless',
+      loading_ex: 'Loading examples from the Quran (first time only) …', failed: 'Could not load. Please check the internet connection.', retry: 'Retry',
+      ai_note: 'AI translation from the German edition, not an official translation.', show_orig: 'Show original (German)', source: 'Source', book: 'Book',
+      translit: 'Transliteration', translation: 'Translation', auto_next: 'Then continue automatically', reciter: 'Reciter',
+      offline: 'Save for offline', offline_ok: 'Saved – works without internet now', saving: 'Saving …',
+      juz_amma: 'Short surahs (Juz ʿAmma)', all_surahs: 'All surahs', aya: 'Verse',
+      word_hint: 'Tap a word to hear it. The «Play» button reads the verse word by word.',
+      aya_hint: 'The teaching reciter reads the verse slowly, then pauses so you can repeat it.',
+      aya_hint2: 'Tap «Play» to hear the verse. The word being read is highlighted.',
+      context: 'Hear it joined (from the recitation)', light: 'light (L)', heavy_l: 'heavy (LL)',
+      g_in: 'Tanween with “in”', g_un: 'Tanween with “un”', g_an: 'Tanween with “an”',
+      g_qamar: 'Moon letters – lām is read', g_shams: 'Sun letters – lām is not read',
+      g_el: 'With “al” (ٱل) – read with “a”', g_vi: 'Other words – read with “i”', g_vu: 'Other words – read with “u”',
+      g_skip: 'In the middle of reading – skipped', g_a: 'with fatḥa', g_i: 'with kasra', g_u: 'with ḍamma', g_s: 'with sukun',
+      no_ex: 'No matching examples in the loaded surahs.', heavy_badge: 'strong letter', right_badge: 'joins only to the right',
+      sound: 'Pronunciation', letters: 'letters', lessons: 'lessons', surahs: 'surahs',
+      sources: 'Sources', reset: 'Reset progress', reset_q: 'Delete all learning progress?', set_title: 'Learn to read',
+      w_title: 'Learn to read', ok: 'OK', open_book: 'Open the book (PDF)', surah_done: 'I learned this surah',
+      teacher: 'Tip from the book: also practise the pronunciation with someone who masters it.'
+    },
+    ar: {
+      kh_title: 'الختمة', kh_pages: 'قُرئت {n} من {m} صفحة', kh_today: 'اليوم: {n} من {m} صفحات',
+      kh_until: 'الهدف حتى {d} · بقي {n} يومًا', kh_none: 'لا هدف بعد. اختر في كم يومًا تريد قراءة القرآن كاملًا.',
+      kh_goal: 'الهدف: القرآن كاملًا في', kh_days: '{n} يومًا', kh_count: 'الختمات المكتملة: {n}',
+      kh_auto: 'تُحسب الصفحة مقروءة عندما يقرأ القارئ آخر كلمة فيها. ويمكنك تعليمها بنفسك عند عنوان الصفحة.',
+      kh_new: 'ابدأ ختمة جديدة', kh_new_done: 'اكتملت الختمة – ابدأ ختمة جديدة', kh_new_q: 'حذف الصفحات المقروءة والبدء من جديد؟ اضغط مرة أخرى',
+      kh_complete: 'قُرئت كل الصفحات.', pg_read: 'مقروءة', pg_mark: 'علّمها مقروءة',
+      read_on: 'تابع القراءة', bm_title: 'العلامات', bm_add: 'ضع علامة', bm_added: 'وُضعت العلامة',
+      bm_del: 'احذف العلامة', bm_none: 'لا علامات بعد. اضغط على كلمة في النص ثم «ضع علامة».',
+      all_order: 'كل السور (بترتيب المصحف)',
+      lv6: 'القراءة المتصلة', lv6_s: 'السورة كاملة نصاً متصلاً: كلمة، جملة، آية، صفحة – مع القارئ',
+      unit: 'مقدار القراءة', u_word: 'كلمة', u_sent: 'جملة', u_aya: 'آية', u_page: 'صفحة', u_surah: 'سورة',
+      flow_hint: 'اختر مقدار القراءة ثم اضغط على أي كلمة في النص لتبدأ القراءة منها، أو اضغط «تشغيل». تُظلَّل الكلمة المقروءة. الجملة = حتى علامة الوقف أو نهاية الآية.',
+      page: 'صفحة', prev_unit: 'المقطع السابق', next_unit: 'المقطع التالي',
+      title: 'تعلّم قراءة القرآن', sub: 'خطوة بخطوة مع الصوت',
+      lv1: 'الحروف', lv1_s: 'الحروف الثمانية والعشرون وأشكالها ونطقها',
+      lv2: 'الحركات والعلامات', lv2_s: 'الحركات، التنوين، السكون، الشدة، الهمزة، المد',
+      lv3: 'وصل الكلمات', lv3_s: 'اللام الشمسية والقمرية، لفظ الجلالة، همزة الوصل، توجيهات',
+      lv4: 'كلمة كلمة', lv4_s: 'استمع إلى كل كلمة وكرّرها',
+      lv5: 'آية آية', lv5_s: 'اقرأ مع القارئ وكرّر',
+      step: 'المرحلة', continue: 'تابع التعلّم', start: 'ابدأ', done_n: '{n} من {m}',
+      mark_done: 'تعلّمته', is_done: 'تم', next: 'الدرس التالي', prev: 'الدرس السابق',
+      intro: 'مقدمة', vowels: 'الحركات القصيرة', tanwin: 'التنوين', sukun: 'السكون', shadda: 'الشدة', hamza: 'الهمزة',
+      madd_a: 'مد الفتحة', madd_i: 'مد الكسرة', madd_u: 'مد الضمة',
+      join: 'وصل الكلمات', dropmadd: 'حذف المد عند الوصل', allah: 'لفظ الجلالة', wasl: 'همزة الوصل',
+      similar: 'الحروف المتشابهة', tips: 'آداب وتوجيهات للقراءة',
+      forms: 'أشكال الحرف', f_iso: 'منفصل', f_ini: 'أول', f_med: 'وسط', f_fin: 'آخر',
+      with_vowels: 'مع الحركات – اضغط للاستماع', in_word: 'في الكلمة: أولها ووسطها وآخرها',
+      examples: 'أمثلة من القرآن – اضغط على الكلمة للاستماع', play_all: 'استمع للكل', play: 'تشغيل', stop: 'إيقاف',
+      speed: 'السرعة', repeat: 'التكرار', gap: 'وقفة', forever: 'بلا نهاية',
+      loading_ex: 'جارٍ تحميل الأمثلة من القرآن (أول مرة فقط) …', failed: 'تعذّر التحميل. تحقق من الإنترنت.', retry: 'إعادة',
+      ai_note: 'ترجمة آلية إلى الإنجليزية من الطبعة الألمانية.', show_orig: 'عرض الأصل', source: 'المصدر', book: 'الكتاب',
+      translit: 'الكتابة اللاتينية', translation: 'الترجمة', auto_next: 'ثم تابع تلقائياً', reciter: 'القارئ',
+      offline: 'حفظ للاستخدام دون إنترنت', offline_ok: 'تم الحفظ', saving: 'جارٍ الحفظ …',
+      juz_amma: 'جزء عمّ', all_surahs: 'كل السور', aya: 'آية',
+      word_hint: 'اضغط على كلمة لتسمعها. زر «تشغيل» يقرأ الآية كلمة كلمة.',
+      aya_hint: 'يقرأ القارئ المعلّم الآية ببطء ثم يترك وقفة للتكرار.',
+      aya_hint2: 'اضغط «تشغيل» لسماع الآية. تُظلَّل الكلمة المقروءة.',
+      context: 'استمع موصولاً (من التلاوة)', light: 'ترقيق', heavy_l: 'تفخيم',
+      g_in: 'تنوين الكسر', g_un: 'تنوين الضم', g_an: 'تنوين الفتح',
+      g_qamar: 'الحروف القمرية – تُقرأ اللام', g_shams: 'الحروف الشمسية – لا تُقرأ اللام',
+      g_el: 'مع «ال» – تُقرأ بالفتح', g_vi: 'كلمات أخرى – تُقرأ بالكسر', g_vu: 'كلمات أخرى – تُقرأ بالضم',
+      g_skip: 'في وسط الكلام – تسقط', g_a: 'بالفتحة', g_i: 'بالكسرة', g_u: 'بالضمة', g_s: 'بالسكون',
+      no_ex: 'لا توجد أمثلة مناسبة.', heavy_badge: 'حرف مفخّم', right_badge: 'لا يتصل بما بعده',
+      sound: 'النطق', letters: 'حروف', lessons: 'دروس', surahs: 'سور',
+      sources: 'المصادر', reset: 'إعادة ضبط التقدم', reset_q: 'حذف كل التقدم؟', set_title: 'تعلّم القراءة',
+      w_title: 'تعلّم القراءة', ok: 'حسناً', open_book: 'فتح الكتاب (PDF)', surah_done: 'تعلّمت هذه السورة',
+      teacher: 'نصيحة من الكتاب: تعلّم النطق أيضاً عند من يتقنه.'
+    }
+  };
+  const i18n = {};
+  for (const l of Object.keys(UI)) { i18n[l] = {}; for (const [k, v] of Object.entries(UI[l])) i18n[l][ID + '_' + k] = v; }
+  // ---------- Hilfen ----------
+  let C = null; // aktueller ctx
+  const T = k => C.t(ID + '_' + k);
+  const E = s => C.esc(s == null ? '' : String(s));
+  const L = () => (['sq', 'de', 'en'].includes(C.lang) ? C.lang : 'en');
+  const pad3 = n => String(n).padStart(3, '0');
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const st = (k, d) => C.store.get(k, d);
+  const sv = (k, v) => C.store.set(k, v);
+
+  // Buchtext in App-Sprache: sq/de original, en (und ar) = KI-Übersetzung der deutschen Ausgabe
+  function bookHTML(key, extra) {
+    const t = TEXT[key]; if (!t) return '';
+    const lang = L();
+    const para = list => list.map(p => p.startsWith('!') ? `<p class="lernen-note">${E(p.slice(1))}</p>`
+      : p.startsWith('#') ? `<h3>${E(p.slice(1))}</h3>` : `<p dir="auto">${E(p)}</p>`).join('');
+    const src = lang === 'sq' ? BOOK.sq : BOOK.de;
+    let h = `<div class="lernen-text">${para(t[lang] || t.de)}${extra || ''}`;
+    if (lang === 'en') h += `<p class="lernen-src">${E(T('ai_note'))} <button class="lernen-link" data-orig="${E(key)}">${E(T('show_orig'))}</button></p><div class="lernen-orig" hidden lang="de">${para(t.de)}</div>`;
+    h += `<p class="lernen-src">${E(T('source'))}: ${E(src.a)}, «${E(src.t)}»</p></div>`;
+    return h;
+  }
+
+  // ---------- Lektionen ----------
+  const LESSONS = [];
+  const add = (lv, id, extra) => LESSONS.push(Object.assign({ lv, id }, extra));
+  add(1, 'intro', { kind: 'text' });
+  add(1, 'vowels', { kind: 'vowels' });
+  LETTERS.forEach((x, i) => add(1, 'L' + i, { kind: 'letter', li: i }));
+  add(1, 'similar', { kind: 'similar' });
+  ['tanwin', 'sukun', 'shadda', 'hamza', 'madd_a', 'madd_i', 'madd_u'].forEach(id => add(2, id, { kind: 'sign' }));
+  ['join', 'dropmadd', 'allah', 'wasl'].forEach(id => add(3, id, { kind: 'rule' }));
+  add(3, 'tips', { kind: 'text' });
+  const lessonById = id => LESSONS.find(x => x.id === id);
+  const lessonTitle = x => x.kind === 'letter' ? `${LETTERS[x.li].c}  ${letterName(LETTERS[x.li])}` : T(x.id);
+  const SHORT = [1, ...Array.from({ length: 37 }, (_, i) => 114 - i)]; // Fatiha, dann An-Nas rückwärts bis An-Naba
+
+  function letterName(x) { const l = L(); return (l === 'sq' ? x.sq : x.de)[0]; }
+  function letterSound(x) { const l = L(); return l === 'sq' ? x.sq[1] : l === 'de' ? x.de[1] : (x.c === 'ج' ? 'J' : x.de[1].replace('(starker Buchstabe)', '(strong letter)').replace('(wie in Englisch)', '').replace(' oder ', ' or ')); }
+  // Silben wie im Buch (sq: Be Bu Bi, nach starken Buchstaben und Rã: a; de: Bä/Ba)
+  function syllables(x) {
+    const l = L();
+    if (x.alif) return l === 'sq' ? ['E', 'I', 'U'] : l === 'de' ? ['Ä', 'I', 'U'] : ['A', 'I', 'U'];
+    if (x.c === 'ع') return ['Ӑ', 'Ĭ', 'Ŭ'];
+    let base = (l === 'sq' ? x.sq[1] : x.de[1]).split(/[\s(]/)[0];
+    if (l === 'en' && x.c === 'ج') base = 'J';
+    if (l === 'en' && base === 'Dsch') base = 'J';
+    const a = (x.h || x.ra) ? 'a' : (l === 'sq' ? 'e' : l === 'de' ? 'ä' : 'a');
+    return [base + a, base + 'i', base + 'u'];
+  }
+
+  // ---------- Fortschritt ----------
+  const doneMap = () => st('done', {});
+  const isDone = id => !!doneMap()[id];
+  function setDone(id, v) { const d = doneMap(); if (v) d[id] = Date.now(); else delete d[id]; sv('done', d); }
+  function remember(hash, label) { sv('last', { hash, label }); }
+  function levelStats(lv) {
+    if (lv <= 3) { const ls = LESSONS.filter(x => x.lv === lv); return [ls.filter(x => isDone(x.id)).length, ls.length]; }
+    const p = { 4: 'w', 5: 'a', 6: 'f' }[lv];
+    if (lv === 6) { let d = 0; for (let s = 1; s <= 114; s++) if (isDone(p + s)) d++; return [d, 114]; }
+    return [SHORT.filter(s => isDone(p + s)).length, SHORT.length];
+  }
+
+  // ---------- Hatme (ganzer Koran) und Lesezeichen ----------
+  const PAGES = 604; // Seiten im Madina-Mushaf (Seitenzahlen von quran.com)
+  const kh = () => { const k = st('khatm', null) || {}; k.read = k.read || {}; k.n = k.n || 0; return k; };
+  const dayKey = t => { const d = new Date(t); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
+  const fmtDate = t => { const d = new Date(t), z = n => String(n).padStart(2, '0'); return `${z(d.getDate())}.${z(d.getMonth() + 1)}.${d.getFullYear()}`; };
+  function pageRead(pg, on) {
+    if (!pg) return; const k = kh();
+    if (on) { if (!k.read[pg]) k.read[pg] = Date.now(); } else delete k.read[pg];
+    if (!k.start) k.start = Date.now();
+    sv('khatm', k);
+  }
+  function khStats() {
+    const k = kh(), now = Date.now(), vals = Object.values(k.read);
+    const read = vals.length, today = vals.filter(t => dayKey(t) === dayKey(now)).length;
+    let perDay = 0, until = null, daysLeft = 0;
+    if (k.days) {
+      until = (k.start || now) + k.days * 864e5;
+      daysLeft = Math.max(1, Math.ceil((until - now) / 864e5));
+      perDay = Math.ceil(Math.max(0, PAGES - read + today) / daysLeft);
+    }
+    return { k, read, today, perDay, until, daysLeft };
+  }
+  const bms = () => st('bm', []);
+
+  // ---------- Audio (eigener Player: Tempo, Wiederholen, Abschnitte) ----------
+  const WBW = ['https://audio.qurancdn.com/', 'https://verses.quran.com/'];
+  const A = new Audio(); A.preload = 'auto';
+  if ('preservesPitch' in A) A.preservesPitch = true; if ('webkitPreservesPitch' in A) A.webkitPreservesPitch = true;
+  let RUN = 0, onStopUI = null;
+  const rate = () => Math.min(1.5, Math.max(0.5, +st('rate', 1) || 1));
+  const reps = () => st('rep', 1); // 1,2,3,5,0(=endlos)
+  const gap = () => st('gap', 1);
+  A.addEventListener('play', () => { A.playbackRate = rate(); });
+  A.addEventListener('loadedmetadata', () => { A.playbackRate = rate(); });
+  function stopAudio() { RUN++; try { A.pause(); } catch {} if (onStopUI) { const f = onStopUI; onStopUI = null; f(); } }
+
+  // spielt src (ab from bis to in ms); löst auf, wenn fertig oder abgebrochen
+  function playOnce(src, from, to, run, alt) {
+    return new Promise(resolve => {
+      let finished = false, raf = 0;
+      const end = ok => { if (finished) return; finished = true; cancelAnimationFrame(raf); A.onended = A.onerror = null; resolve(ok); };
+      const watch = () => {
+        if (run !== RUN) { return end(false); }
+        if (to != null && A.currentTime * 1000 >= to) { A.pause(); return end(true); }
+        raf = requestAnimationFrame(watch);
+      };
+      const same = A.src === src;
+      if (!same) A.src = src;
+      A.defaultPlaybackRate = rate(); A.playbackRate = rate();
+      const seek = () => { if (from != null) { try { A.currentTime = from / 1000; } catch {} } };
+      if (from != null) { if (A.readyState >= 1) seek(); else A.addEventListener('loadedmetadata', seek, { once: true }); }
+      else if (same) { try { A.currentTime = 0; } catch {} }
+      A.onended = () => end(true);
+      A.onerror = () => { if (alt && A.src !== alt) { A.src = alt; A.play().catch(() => end(false)); } else end(false); };
+      const p = A.play(); if (p) p.catch(() => end(false));
+      raf = requestAnimationFrame(watch);
+    });
+  }
+
+  // Wiedergabe-Elemente: {w} = Einzelwort (Wort-Audio), {seg:{s,v,p1,p2}} = Abschnitt aus der Rezitation
+  async function playItem(it, run) {
+    if (it.w) return playOnce(WBW[0] + it.w.a, null, null, run, WBW[1] + it.w.a);
+    const { s, v, p1, p2, rec } = it.seg;
+    const tl = await timeline(rec || 12, s);
+    const vv = tl.v[v]; if (!vv || run !== RUN) return false;
+    const a = vv.segs.find(g => g[0] === p1), b = vv.segs.find(g => g[0] === p2);
+    const from = a ? a[1] : vv.from, to = b ? b[2] + 150 : vv.to;
+    return playOnce(tl.url, Math.max(0, from - 60), to, run);
+  }
+  // Folge abspielen mit Wiederholen und Pause; mark(i) hebt hervor
+  async function runSeq(items, mark, opts = {}) {
+    stopAudio(); const run = RUN;
+    if (opts.onStop) onStopUI = opts.onStop;
+    const n = opts.single ? 1 : reps();
+    for (let i = 0; i < items.length; i++) {
+      for (let r = 0; n === 0 || r < n; r++) {
+        if (run !== RUN) return;
+        mark && mark(i);
+        await playItem(items[i], run);
+        if (run !== RUN) return;
+        if (gap() && (r < n - 1 || n === 0 || i < items.length - 1)) await sleep(gap() * 1000);
+      }
+    }
+    if (run === RUN) { mark && mark(-1); if (onStopUI) { const f = onStopUI; onStopUI = null; f(); } }
+  }
+  window.addEventListener('hashchange', () => { if (!/^#lernen/.test(location.hash)) stopAudio(); });
+
+  // ---------- Daten von Quran.com ----------
+  const API = 'https://api.quran.com/api/v4';
+  const versesCache = new Map();
+  function verses(s) {
+    if (!versesCache.has(s)) versesCache.set(s, (async () => {
+      const out = []; let page = 1;
+      for (;;) {
+        const d = await C.getJSON(`${API}/verses/by_chapter/${s}?words=true&word_fields=text_uthmani&per_page=50&page=${page}&language=en`);
+        out.push(...(d.verses || []));
+        const nx = d.pagination && d.pagination.next_page; if (!nx || nx === page) break; page = nx;
+      }
+      return out;
+    })().catch(e => { versesCache.delete(s); throw e; }));
+    return versesCache.get(s);
+  }
+  const wordsOf = v => (v.words || []).filter(w => w.char_type_name === 'word');
+  const tlCache = new Map();
+  function timeline(rec, s) {
+    const k = rec + ':' + s;
+    if (!tlCache.has(k)) tlCache.set(k, C.getJSON(`${API}/chapter_recitations/${rec}/${s}?segments=true`).then(d => {
+      const f = d.audio_file, v = {};
+      for (const x of f.timestamps || []) v[+x.verse_key.split(':')[1]] = { from: x.timestamp_from, to: x.timestamp_to,
+        segs: (x.segments || []).filter(g => g.length >= 3).map(g => [g[g.length - 3], g[g.length - 2], g[g.length - 1]]) };
+      return { url: f.audio_url, v };
+    }).catch(e => { tlCache.delete(k); throw e; }));
+    return tlCache.get(k);
+  }
+
+  // Wörter-Korpus: Al-Fatiha und Juz ʿAmma (78–114). Beispiele werden daraus nach festen Regeln ausgewählt.
+  let corpusP = null, corpusProg = () => {};
+  function corpus() {
+    if (!corpusP) corpusP = (async () => {
+      const W = []; let ok = 0, n = 0;
+      const list = [...SHORT].sort((a, b) => a - b);
+      const res = {};
+      let idx = 0;
+      await Promise.all(Array.from({ length: 4 }, async () => {
+        while (idx < list.length) {
+          const s = list[idx++];
+          try { res[s] = await verses(s); ok++; } catch {}
+          corpusProg(++n, list.length);
+        }
+      }));
+      if (!ok) throw new Error('corpus');
+      for (const s of list) for (const v of res[s] || []) {
+        let prev = null;
+        for (const w of wordsOf(v)) {
+          const o = { t: w.text_uthmani || w.text, a: w.audio_url, tr: w.transliteration && w.transliteration.text, s, v: v.verse_number, p: w.position, prev };
+          o.u = units(o.t); o.sk = o.u.map(x => x.b).join('');
+          if (o.a) W.push(o);
+          prev = o;
+        }
+      }
+      return W;
+    })().catch(e => { corpusP = null; throw e; });
+    return corpusP;
+  }
+
+  // ---------- Schrift-Analyse (Unicode-Zeichen des Uthmani-Textes) ----------
+  const MARK = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u08D3-\u08FF]/;
+  function units(w) {
+    const u = [];
+    for (const ch of String(w).replace(/\u0640/g, '')) {
+      if (MARK.test(ch) && u.length) u[u.length - 1].m += ch; else u.push({ b: ch, m: '' });
+    }
+    return u;
+  }
+  const vow = x => /\u064E/.test(x.m) ? 'a' : /\u0650/.test(x.m) ? 'i' : /\u064F/.test(x.m) ? 'u' : null;
+  const tanw = x => /[\u064B\u08F0]/.test(x.m) ? 'an' : /[\u064C\u08F1]/.test(x.m) ? 'un' : /[\u064D\u08F2]/.test(x.m) ? 'in' : null;
+  const suk = x => /[\u0652\u06E1]/.test(x.m);
+  const shad = x => /\u0651/.test(x.m);
+  const voiced = x => !!(vow(x) || tanw(x) || suk(x) || shad(x));
+  const NORM = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ى': 'ي', 'ة': 'ت' };
+  const nb = x => NORM[x.b] || x.b;
+  const isHamzaUnit = x => /[ءأإؤئ]/.test(x.b) || /[\u0654\u0655]/.test(x.m);
+
+  // Einfachheit für Anfänger: kurze Wörter ohne seltene Zusatzzeichen des Uthmani-Textes zuerst
+  const RARE = /[\u06D6-\u06E0\u06E2-\u06ED\u08F0-\u08FF\u0653]/g;
+  const cx = w => w.cx != null ? w.cx : (w.cx = w.u.length + 3 * ((w.t.match(RARE) || []).length) + (w.u.length < 2 ? 4 : 0));
+  function pick(W, test, n, seen) {
+    const out = [];
+    const cand = W.filter(w => !seen.has(w.t) && test(w)).sort((a, b) => cx(a) - cx(b));
+    for (const w of cand) { if (out.length >= n) break; if (seen.has(w.t)) continue; seen.add(w.t); out.push(w); }
+    return out;
+  }
+  // Paare (Vorwort + Wort) in derselben Aya, für Verbindungsregeln aus der Rezitation
+  const pair = w => ({ seg: { s: w.s, v: w.v, p1: w.prev.p, p2: w.p }, words: [w.prev, w] });
+
+  function letterExamples(W, x) {
+    const seen = new Set(), c = x.c;
+    const first = w => w.u[0];
+    const syl = ['a', 'i', 'u'].map(v => pick(W, w => {
+      const f = first(w); if (vow(f) !== v) return false;
+      if (x.alif) return /[أإ]/.test(f.b);
+      return nb(f) === c && f.b !== 'ٱ';
+    }, 1, seen)[0] || null);
+    const pos = [
+      pick(W, w => x.alif ? /[أإ]/.test(first(w).b) : (nb(first(w)) === c && voiced(first(w))), 2, seen),
+      pick(W, w => w.u.length > 2 && w.u.slice(1, -1).some(y => x.alif ? y.b === 'ا' : (nb(y) === c && voiced(y))), 2, seen),
+      pick(W, w => { const y = w.u[w.u.length - 1]; return w.u.length > 1 && (x.alif ? y.b === 'ا' : (nb(y) === c && (voiced(y) || y.b === 'ة'))); }, 2, seen)
+    ];
+    return { syl, pos };
+  }
+
+  function signGroups(W, id) {
+    const seen = new Set();
+    const short = n => w => w.u.length <= n;
+    const G = (label, test, n) => ({ label, items: pick(W, test, n, seen).map(w => ({ w })) });
+    switch (id) {
+      case 'vowels': return [G('', w => w.u.length >= 2 && w.u.length <= 4 && w.u.every(y => vow(y) && !shad(y) && !tanw(y) && !/[\u0670\u06E5\u06E6\u0653]/.test(y.m) && y.b !== 'ٱ'), 6)];
+      case 'tanwin': {
+        const tw = w => { for (let i = w.u.length - 1; i >= 0; i--) { const t = tanw(w.u[i]); if (t) return t; if (voiced(w.u[i])) return null; } return null; };
+        return [G(T('g_in'), w => tw(w) === 'in' && short(5)(w), 2), G(T('g_un'), w => tw(w) === 'un' && short(5)(w), 2), G(T('g_an'), w => tw(w) === 'an' && short(5)(w), 2)];
+      }
+      case 'sukun': return [G('', w => w.u.some(suk) && !w.u.some(shad) && !w.u.some(tanw) && w.u[0].b !== 'ٱ' && short(5)(w), 6)];
+      case 'shadda': return [G('', w => w.u.some(shad) && w.u[0].b !== 'ٱ' && short(5)(w), 6)];
+      case 'hamza': {
+        const hz = w => w.u.find(isHamzaUnit);
+        return [['a', 'g_a'], ['i', 'g_i'], ['u', 'g_u']].map(([v, k]) => G(T(k), w => { const y = hz(w); return y && vow(y) === v && short(5)(w); }, 2))
+          .concat([G(T('g_s'), w => { const y = hz(w); return y && suk(y) && short(5)(w); }, 2)]);
+      }
+      case 'madd_a': return [G('', w => w.u[0].b !== 'ٱ' && short(5)(w) && w.u.some((y, i) => (vow(y) === 'a' && w.u[i + 1] && w.u[i + 1].b === 'ا' && !voiced(w.u[i + 1])) || /\u0670/.test(y.m)), 6)];
+      case 'madd_i': return [G('', w => w.u[0].b !== 'ٱ' && short(5)(w) && w.u.some((y, i) => vow(y) === 'i' && w.u[i + 1] && /[يى]/.test(w.u[i + 1].b) && !voiced(w.u[i + 1])), 6)];
+      case 'madd_u': return [G('', w => w.u[0].b !== 'ٱ' && short(5)(w) && w.u.some((y, i) => vow(y) === 'u' && w.u[i + 1] && w.u[i + 1].b === 'و' && !voiced(w.u[i + 1])), 6)];
+      case 'join': {
+        const al = w => w.u.length > 2 && w.u[0].b === 'ٱ' && w.u[1].b === 'ل';
+        const qam = w => al(w) && suk(w.u[1]); const sha = w => al(w) && !w.u[1].m && shad(w.u[2]) && w.u[2].b !== 'ل';
+        const groups = [G(T('g_qamar'), w => qam(w) && short(6)(w), 3), G(T('g_shams'), w => sha(w) && short(6)(w), 3)];
+        const ctx = pick(W, w => w.prev && (qam(w) || sha(w)) && w.prev.u.length <= 4, 3, new Set()).map(pair);
+        return groups.concat([{ label: T('context'), items: ctx }]);
+      }
+      case 'dropmadd': {
+        const endsMadd = w => { const u = w.u, y = u[u.length - 1]; return u.length > 1 && /[اوىي]/.test(y.b) && !voiced(y) && !!vow(u[u.length - 2]); };
+        return [{ label: T('context'), items: pick(W, w => w.prev && w.u[0].b === 'ٱ' && endsMadd(w.prev) && w.prev.u.length <= 5, 6, seen).map(pair) }];
+      }
+      case 'allah': {
+        const sk = w => w.sk;
+        const light1 = w => /^(لله|بٱلله)$/.test(sk(w)), heavy1 = w => /^(وٱلله|فٱلله|تٱلله)$/.test(sk(w));
+        const alone = w => sk(w) === 'ٱلله' && w.prev;
+        const pv = w => { const u = w.prev.u, y = u[u.length - 1]; return voiced(y) ? vow(y) : null; };
+        const light = pick(W, light1, 2, seen).map(w => ({ w })).concat(pick(W, w => alone(w) && pv(w) === 'i', 2, seen).map(pair));
+        const heavy = pick(W, heavy1, 2, seen).map(w => ({ w })).concat(pick(W, w => alone(w) && (pv(w) === 'a' || pv(w) === 'u'), 2, seen).map(pair));
+        return [{ label: T('light'), items: light }, { label: T('heavy_l'), items: heavy }];
+      }
+      case 'wasl': {
+        const third = w => shad(w.u[1]) ? w.u[1] : w.u[2];
+        const other = w => w.u.length > 2 && w.u[0].b === 'ٱ' && w.u[1].b !== 'ل';
+        return [G(T('g_el'), w => w.u.length > 2 && w.u[0].b === 'ٱ' && w.u[1].b === 'ل' && short(5)(w), 3),
+          G(T('g_vi'), w => other(w) && vow(third(w)) !== 'u', 3), G(T('g_vu'), w => other(w) && vow(third(w)) === 'u', 3),
+          { label: T('g_skip'), items: pick(W, w => w.prev && w.u[0].b === 'ٱ' && w.prev.u.length <= 4, 3, new Set()).map(pair) }];
+      }
+    }
+    return [];
+  }
+
+  // ---------- Bausteine der Oberfläche ----------
+  let ITEMS = [];
+  function itemHTML(it, big) {
+    const i = ITEMS.push(it) - 1;
+    const words = it.words || [it.w];
+    const ar = words.map(w => E(w.t)).join(' ');
+    const tr = st('translit', true) ? words.map(w => w.tr).filter(Boolean).join(' ') : '';
+    return `<button class="lernen-w${big ? ' big' : ''}${it.seg ? ' seg' : ''}" data-it="${i}"><span class="lernen-ar" lang="ar" dir="rtl">${ar}</span>` +
+      (tr ? `<span class="lernen-tr" dir="ltr">${E(tr)}</span>` : '') + (it.seg ? `<span class="lernen-ref">${it.seg.s}:${it.seg.v}</span>` : `<span class="lernen-ref">${words[0].s}:${words[0].v}</span>`) + `</button>`;
+  }
+  function controlsHTML(withAll) {
+    const r = reps();
+    return `<div class="lernen-bar" role="group">
+      ${withAll ? `<button class="lernen-big lernen-play" data-act="all">${IC_PLAY} ${E(T('play_all'))}</button>` : ''}
+      <div class="lernen-ctl"><span>${E(T('speed'))}</span><div><button data-act="slower" aria-label="${E(T('speed'))} −">−</button><b class="lernen-rate">${rate().toFixed(1)}×</b><button data-act="faster" aria-label="${E(T('speed'))} +">+</button></div></div>
+      <div class="lernen-ctl"><span>${E(T('repeat'))}</span><div><button data-act="rep" class="lernen-rep">${r === 0 ? '∞' : r + '×'}</button></div></div>
+      <div class="lernen-ctl"><span>${E(T('gap'))}</span><div><button data-act="gap" class="lernen-gap">${gap()} s</button></div></div>
+    </div>`;
+  }
+  function bindControls(root, playAll) {
+    const setRate = d => { const v = Math.round(Math.min(1.5, Math.max(0.5, rate() + d)) * 10) / 10; sv('rate', v); A.playbackRate = v; root.querySelectorAll('.lernen-rate').forEach(b => b.textContent = v.toFixed(1) + '×'); };
+    root.querySelectorAll('[data-act]').forEach(b => b.onclick = () => {
+      const a = b.dataset.act;
+      if (a === 'slower') setRate(-0.1);
+      else if (a === 'faster') setRate(0.1);
+      else if (a === 'rep') { const seq = [1, 2, 3, 5, 0]; const n = seq[(seq.indexOf(reps()) + 1) % seq.length]; sv('rep', n); b.textContent = n === 0 ? '∞' : n + '×'; }
+      else if (a === 'gap') { const seq = [0, 1, 2, 3, 5]; const n = seq[(seq.indexOf(gap()) + 1) % seq.length]; sv('gap', n); b.textContent = n + ' s'; }
+      else if (a === 'all' && playAll) playAll(b);
+    });
+  }
+  const coreIcon = n => { try { const h = window.Sakina && typeof Sakina.icon === 'function' && Sakina.icon(n); return h ? String(h).replace('<svg', '<svg class="lernen-ico" aria-hidden="true"') : ''; } catch { return ''; } };
+  const IC_PLAY = coreIcon('play') || '<svg class="lernen-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>';
+  const IC_STOP = coreIcon('stop') || '<svg class="lernen-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor"/></svg>';
+  const IC_CHECK = coreIcon('check') || '<svg class="lernen-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const label = (b, playing) => { b.classList.toggle('on', playing); b.innerHTML = playing ? `${IC_STOP} ${E(T('stop'))}` : `${IC_PLAY} ${E(T('play_all'))}`; };
+  // Seite: Regler, «Alle anhören», Original-Text; Wörter werden nach dem Laden mit bindItems verbunden
+  function bindPage(root) {
+    const btns = () => [...root.querySelectorAll('.lernen-w[data-it]')];
+    root.querySelectorAll('[data-orig]').forEach(b => b.onclick = () => { const d = b.closest('.lernen-text').querySelector('.lernen-orig'); d.hidden = !d.hidden; });
+    bindDone(root);
+    bindControls(root, allBtn => {
+      if (allBtn.classList.contains('on')) { stopAudio(); return; }
+      const seq = btns().map(b => ({ it: ITEMS[+b.dataset.it], b }));
+      if (!seq.length) return;
+      label(allBtn, true);
+      runSeq(seq.map(x => x.it), i => markBtn(root, i < 0 ? null : seq[i].b), { onStop: () => label(allBtn, false) });
+    });
+  }
+  function markBtn(root, el) {
+    root.querySelectorAll('.lernen-w.on').forEach(b => b.classList.remove('on'));
+    if (el) { el.classList.add('on'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+  }
+  function bindItems(root) {
+    root.querySelectorAll('.lernen-w[data-it]').forEach(b => b.onclick = () => {
+      runSeq([ITEMS[+b.dataset.it]], i => markBtn(root, i < 0 ? null : b));
+    });
+    root.querySelectorAll('[data-say]').forEach(b => b.onclick = () => {
+      const t = root.querySelector(`.lernen-w[data-it="${b.dataset.say}"]`);
+      if (t) t.click();
+    });
+  }
+  function lessonNav(x) {
+    const i = LESSONS.indexOf(x), nx = LESSONS[i + 1];
+    return `<div class="lernen-foot">
+      <button class="lernen-big lernen-done${isDone(x.id) ? ' on' : ''}" data-done="${E(x.id)}">${isDone(x.id) ? IC_CHECK : ''}${E(T(isDone(x.id) ? 'is_done' : 'mark_done'))}</button>
+      ${nx ? `<a class="lernen-big lernen-next" href="#lernen-l-${E(nx.id)}">${E(T('next'))} ›</a>` : `<a class="lernen-big lernen-next" href="#lernen-stufe-${x.lv + 1}">${E(T('step'))} ${x.lv + 1} ›</a>`}
+    </div>`;
+  }
+  function bindDone(root) {
+    root.querySelectorAll('[data-done]').forEach(b => b.onclick = () => {
+      const id = b.dataset.done, v = !isDone(id); setDone(id, v);
+      b.classList.toggle('on', v); b.innerHTML = (v ? IC_CHECK : '') + E(T(v ? 'is_done' : 'mark_done'));
+    });
+  }
+  function loadingHTML() { return `<div class="lernen-loading"><div class="lernen-spin"></div><p>${E(T('loading_ex'))}</p><p class="lernen-prog"></p></div>`; }
+  function failedHTML() { return `<div class="lernen-loading"><p>${E(T('failed'))}</p><button class="btn" data-retry>${E(T('retry'))}</button></div>`; }
+  async function withCorpus(box, fn) {
+    box.innerHTML = loadingHTML();
+    corpusProg = (n, m) => { const p = box.querySelector('.lernen-prog'); if (p) p.textContent = `${n} / ${m}`; };
+    try { const W = await corpus(); fn(W); }
+    catch { box.innerHTML = failedHTML(); box.querySelector('[data-retry]').onclick = () => withCorpus(box, fn); }
+  }
+  function offlineBtn() { return `<button class="btn ghost lernen-off" data-off>${E(T('offline'))}</button>`; }
+  async function saveOffline(btn, urls) {
+    btn.disabled = true; let n = 0;
+    try {
+      const c = await caches.open('sakina-audio');
+      for (const u of urls) {
+        btn.textContent = `${T('saving')} ${++n}/${urls.length}`;
+        if (await c.match(u)) continue;
+        try { const r = await fetch(u, { mode: 'cors' }); if (!r.ok) throw 0; await c.put(u, r); }
+        catch { try { await c.put(u, await fetch(u, { mode: 'no-cors' })); } catch {} }
+      }
+      btn.textContent = T('offline_ok');
+    } catch { btn.textContent = T('failed'); btn.disabled = false; }
+  }
+  const itemUrls = async its => {
+    const out = new Set();
+    for (const it of its) {
+      if (it.w) out.add(WBW[0] + it.w.a);
+      else try { out.add((await timeline(it.seg.rec || 12, it.seg.s)).url); } catch {}
+    }
+    return [...out];
+  };
+
+  // ---------- Seiten ----------
+  const LV_ICON = ['', 'ا ب ت', 'بَ بِ بُ', 'ٱلـ', 'كَلِمَة', 'آيَة', 'سُورَة'];
+  function viewHome(ctx) {
+    C = ctx; stopAudio();
+    ctx.setHeader(T('title'));
+    const last = st('last', null);
+    ctx.view.innerHTML = `<div class="lernen">
+      <p class="lernen-sub">${E(T('sub'))}</p>
+      ${last ? `<a class="lernen-big lernen-cont" href="${E(last.hash)}">${IC_PLAY} ${E(T('continue'))}<small dir="auto">${E(last.label || '')}</small></a>` : ''}
+      <div class="lernen-levels">${[1, 2, 3, 4, 5, 6].map(lv => {
+        const [d, m] = levelStats(lv);
+        return `<a class="lernen-level" href="#lernen-stufe-${lv}">
+          <span class="lernen-lvnum">${lv}</span>
+          <span class="lernen-lvmain"><b>${E(T('lv' + lv))}</b><small>${E(T('lv' + lv + '_s'))}</small>
+          <span class="lernen-progress"><i style="width:${m ? Math.round(d / m * 100) : 0}%"></i></span><small>${E(T('done_n').replace('{n}', d).replace('{m}', m))}</small></span>
+          <span class="lernen-lvar" lang="ar" dir="rtl">${LV_ICON[lv]}</span></a>`;
+      }).join('')}</div>
+      <p class="lernen-tip">${E(T('teacher'))}</p>
+      <p class="lernen-links"><a href="#lernen-quellen">${E(T('sources'))}</a></p>
+    </div>`;
+  }
+
+  function viewLevel(ctx, args) {
+    C = ctx; stopAudio();
+    const lv = Math.min(6, Math.max(1, +args[0] || 1));
+    ctx.setHeader(`${T('step')} ${lv}: ${T('lv' + lv)}`, 'lernen');
+    if (lv >= 4) return viewSurahList(ctx, lv);
+    const ls = LESSONS.filter(x => x.lv === lv);
+    ctx.view.innerHTML = `<div class="lernen"><p class="lernen-sub">${E(T('lv' + lv + '_s'))}</p>
+      <div class="${lv === 1 ? 'lernen-grid' : 'lernen-list'}">${ls.map(x => x.kind === 'letter'
+        ? `<a class="lernen-tile${isDone(x.id) ? ' done' : ''}" href="#lernen-l-${x.id}"><span lang="ar">${LETTERS[x.li].c}</span><small>${E(letterName(LETTERS[x.li]))}</small></a>`
+        : `<a class="lernen-row${isDone(x.id) ? ' done' : ''}" href="#lernen-l-${x.id}"><span class="lernen-check">${isDone(x.id) ? IC_CHECK : ''}</span><b>${E(T(x.id))}</b><span class="lernen-chev">›</span></a>`).join('')}</div></div>`;
+  }
+
+  async function viewSurahList(ctx, lv) {
+    const mode = { 4: 'wort', 5: 'aya', 6: 'fluss' }[lv], p = { 4: 'w', 5: 'a', 6: 'f' }[lv];
+    let chs = [];
+    try { chs = await ctx.quran.chapters(); } catch {}
+    const name = s => { const c = chs.find(x => x.id === s); return c ? c.name_simple : ''; };
+    const arn = s => { const c = chs.find(x => x.id === s); return c ? c.name_arabic : ''; };
+    const row = s => `<a class="lernen-row${isDone(p + s) ? ' done' : ''}" href="#lernen-${mode}-${s}"><span class="lernen-check">${isDone(p + s) ? IC_CHECK : s}</span><b>${E(name(s))}</b><span class="lernen-arn" lang="ar">${E(arn(s))}</span><span class="lernen-chev">›</span></a>`;
+    if (lv === 6) return viewFlowHome(ctx, row, name);
+    const rest = Array.from({ length: 114 }, (_, i) => i + 1).filter(s => !SHORT.includes(s));
+    ctx.view.innerHTML = `<div class="lernen"><p class="lernen-sub">${E(T('lv' + lv + '_s'))}</p>
+      <h3>${E(T('juz_amma'))}</h3><div class="lernen-list">${SHORT.map(row).join('')}</div>
+      <details class="lernen-more"><summary>${E(T('all_surahs'))}</summary><div class="lernen-list">${rest.map(row).join('')}</div></details></div>`;
+  }
+
+  // Stufe 6: Hatme-Ziel, Weiterlesen, Lesezeichen, alle Suren in Koran-Reihenfolge, kurze Suren weiter unten
+  function viewFlowHome(ctx, row, name) {
+    const IC_DEL = coreIcon('trash') || '<svg class="lernen-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const ar = n => String(n);
+    const render = () => {
+      const S = khStats(), k = S.k, lastF = st('lastF', null), list = bms();
+      const pct = Math.round(S.read / PAGES * 100), complete = S.read >= PAGES;
+      const goal = k.days ? `
+        <p class="lernen-khbig">${E(T('kh_today').replace('{n}', S.today).replace('{m}', S.perDay))}</p>
+        <span class="lernen-progress lernen-khday"><i style="width:${S.perDay ? Math.min(100, Math.round(S.today / S.perDay * 100)) : 100}%"></i></span>
+        <p class="lernen-khsmall">${E(T('kh_until').replace('{d}', fmtDate(S.until)).replace('{n}', S.daysLeft))}</p>`
+        : `<p class="lernen-khsmall">${E(T('kh_none'))}</p>`;
+      ctx.view.innerHTML = `<div class="lernen lernen-fhome"><p class="lernen-sub">${E(T('lv6_s'))}</p>
+        ${lastF ? `<a class="lernen-big lernen-cont" href="#lernen-fluss-${lastF.s}-${lastF.i}">${IC_PLAY} ${E(T('read_on'))}<small>${E(lastF.s + '. ' + name(lastF.s))} · ${E(T('aya'))} ${E(lastF.v)}</small></a>` : ''}
+        <section class="lernen-khatm">
+          <h3>${E(T('kh_title'))}</h3>
+          <p class="lernen-khbig">${E(T('kh_pages').replace('{n}', S.read).replace('{m}', PAGES))} <small>(${pct} %)</small></p>
+          <span class="lernen-progress"><i style="width:${pct}%"></i></span>
+          ${complete ? `<p class="lernen-khbig">${E(T('kh_complete'))}</p>` : ''}
+          ${goal}
+          <p class="lernen-khlabel">${E(T('kh_goal'))}</p>
+          <div class="lernen-chips">${[30, 60, 90, 180, 365].map(d => `<button class="lernen-unit${k.days === d ? ' on' : ''}" data-kd="${d}">${E(T('kh_days').replace('{n}', d))}</button>`).join('')}</div>
+          <p class="lernen-khsmall">${E(T('kh_auto'))}</p>
+          <p class="lernen-khsmall">${E(T('kh_count').replace('{n}', k.n))}</p>
+          <button class="lernen-btn" data-knew>${E(T(complete ? 'kh_new_done' : 'kh_new'))}</button>
+        </section>
+        <h3>${E(T('bm_title'))}</h3>
+        ${list.length ? `<div class="lernen-list">${list.map((b, j) => `<div class="lernen-bmrow"><a class="lernen-row" href="#lernen-fluss-${b.s}-${b.i}"><span class="lernen-check">${b.s}</span><b>${E(name(b.s))}<small>${E(T('aya'))} ${E(b.v)} · ${E(fmtDate(b.d))}</small></b><span class="lernen-arn" lang="ar" dir="rtl">${E(b.w)}</span></a>
+          <button class="lernen-nav" data-lbmdel="${j}" aria-label="${E(T('bm_del'))}">${IC_DEL}</button></div>`).join('')}</div>`
+          : `<p class="lernen-khsmall">${E(T('bm_none'))}</p>`}
+        <h3>${E(T('all_order'))}</h3>
+        <div class="lernen-list">${Array.from({ length: 114 }, (_, i) => row(i + 1)).join('')}</div>
+        <h3>${E(T('juz_amma'))}</h3>
+        <div class="lernen-list">${SHORT.map(row).join('')}</div></div>`;
+      const v = ctx.view;
+      v.querySelectorAll('[data-kd]').forEach(b => b.onclick = () => { const k2 = kh(); k2.days = +b.dataset.kd; k2.start = Date.now(); sv('khatm', k2); render(); });
+      const nb = v.querySelector('[data-knew]');
+      nb.onclick = () => {
+        if (!nb.dataset.sure) { nb.dataset.sure = 1; nb.textContent = T('kh_new_q'); nb.classList.add('warn'); return; }
+        const k2 = kh(); if (Object.keys(k2.read).length >= PAGES) k2.n++;
+        k2.read = {}; k2.start = Date.now(); sv('khatm', k2); sv('lastF', null); render();
+      };
+      v.querySelectorAll('[data-lbmdel]').forEach(b => b.onclick = () => { const l = bms(); l.splice(+b.dataset.lbmdel, 1); sv('bm', l); render(); });
+    };
+    render();
+  }
+
+  function viewLesson(ctx, args) {
+    C = ctx; stopAudio(); ITEMS = [];
+    const x = lessonById(args.join('-')) || LESSONS[0];
+    ctx.setHeader(x.kind === 'letter' ? letterName(LETTERS[x.li]) : T(x.id), `lernen-stufe-${x.lv}`);
+    remember('#lernen-l-' + x.id, lessonTitle(x));
+    const v = ctx.view;
+    if (x.kind === 'text') {
+      v.innerHTML = `<div class="lernen">${bookHTML(x.id)}${lessonNav(x)}</div>`;
+      bindPage(v); return;
+    }
+    if (x.kind === 'letter') return viewLetter(ctx, x);
+    if (x.kind === 'similar') return viewSimilar(ctx, x);
+    // Zeichen / Regeln / Vokale
+    const textKey = x.id === 'madd_a' ? null : x.id;
+    v.innerHTML = `<div class="lernen">
+      ${x.id === 'madd_a' ? bookHTML('madd') + bookHTML('madd_a') : bookHTML(textKey)}
+      ${x.id === 'vowels' ? `<div class="lernen-syl" dir="rtl">${['بَ', 'بُ', 'بِ'].map((s, i) => `<div class="lernen-sylbox"><span lang="ar">${s}</span><small dir="ltr">${E(syllables(LETTERS[0])[[0, 2, 1][i]])}</small></div>`).join('')}</div>` : ''}
+      <h3>${E(T('examples'))}</h3><div class="lernen-ex"></div>
+      ${controlsHTML(true)}
+      <p>${offlineBtn()}</p>
+      ${lessonNav(x)}</div>`;
+    bindPage(v);
+    const box = v.querySelector('.lernen-ex');
+    withCorpus(box, W => {
+      const groups = signGroups(W, x.id === 'vowels' ? 'vowels' : x.id);
+      const all = [];
+      box.innerHTML = groups.map(g => { all.push(...g.items); return `${g.label ? `<h4>${E(g.label)}</h4>` : ''}<div class="lernen-words">${g.items.length ? g.items.map(it => itemHTML(it)).join('') : `<p class="lernen-src">${E(T('no_ex'))}</p>`}</div>`; }).join('');
+      bindItems(v);
+      v.querySelector('[data-off]').onclick = async e => saveOffline(e.currentTarget, await itemUrls(all));
+    });
+  }
+
+  const ZWJ = '\u200D';
+  function formsOf(c, rightOnly) {
+    return [c, rightOnly ? c : c + ZWJ, rightOnly ? ZWJ + c : ZWJ + c + ZWJ, ZWJ + c];
+  }
+  function viewLetter(ctx, x) {
+    const v = ctx.view, l = LETTERS[x.li], lang = L();
+    const fm = formsOf(l.c, l.r);
+    const syl = syllables(l);
+    const vowelsMarks = ['\u064E', '\u0650', '\u064F'];
+    const desc = lang === 'sq' ? (l.sq_n || '') : lang === 'de' ? l.de_d + (l.de_n ? ' ' + l.de_n : '') : l.en_d + (l.en_n ? ' ' + l.en_n : '');
+    const extra = [];
+    if (x.li === 0) extra.push('forms');
+    if (l.r && l.alif) extra.push('rightonly');
+    if (l.h) extra.push('heavy');
+    const base = l.alif ? 'أ' : l.c;
+    v.innerHTML = `<div class="lernen">
+      <div class="lernen-letter"><span class="lernen-huge" lang="ar">${l.c}</span>
+        <div><b class="lernen-lname">${E(letterName(l))}</b><span class="lernen-lsound">${E(letterSound(l))}</span>
+        ${lang !== 'sq' ? `<span class="lernen-ipa">[${E(l.ipa)}]</span>` : ''}
+        ${l.h ? `<span class="lernen-badge">${E(T('heavy_badge'))}</span>` : ''}${l.r ? `<span class="lernen-badge alt">${E(T('right_badge'))}</span>` : ''}</div></div>
+      ${desc ? `<div class="lernen-text"><p dir="auto"><b>${E(T('sound'))}:</b> ${E(desc)}</p>${lang === 'en' ? `<p class="lernen-src">${E(T('ai_note'))}</p>` : ''}<p class="lernen-src">${E(T('source'))}: ${E((lang === 'sq' ? BOOK.sq : BOOK.de).a)}, «${E((lang === 'sq' ? BOOK.sq : BOOK.de).t)}»</p></div>` : ''}
+      <h3>${E(T('forms'))}</h3>
+      <div class="lernen-forms" dir="rtl">${fm.map((f, i) => `<div class="lernen-form"><span lang="ar">${f}</span><small>${E(T(['f_iso', 'f_ini', 'f_med', 'f_fin'][i]))}</small></div>`).join('')}</div>
+      <h3>${E(T('with_vowels'))}</h3>
+      <div class="lernen-syl" dir="rtl">${[0, 1, 2].map(i => `<button class="lernen-sylbox" data-sy="${i}"><span lang="ar">${base}${vowelsMarks[i]}</span><small dir="ltr">${E(syl[i])}</small></button>`).join('')}</div>
+      <div class="lernen-ex"></div>
+      ${extra.map(k => bookHTML(k)).join('')}
+      ${controlsHTML(true)}
+      <p>${offlineBtn()}</p>
+      ${lessonNav(x)}</div>`;
+    bindPage(v);
+    const box = v.querySelector('.lernen-ex');
+    withCorpus(box, W => {
+      const ex = letterExamples(W, l);
+      const all = [];
+      const sylIdx = [-1, -1, -1];
+      let h = `<h3>${E(T('examples'))}</h3><div class="lernen-words">`;
+      ex.syl.forEach((w, i) => { if (w) { all.push({ w }); sylIdx[i] = ITEMS.length; h += itemHTML({ w }, true); } });
+      h += `</div><h3>${E(T('in_word'))}</h3>`;
+      const labs = ['f_ini', 'f_med', 'f_fin'];
+      ex.pos.forEach((ws, i) => { if (!ws.length) return; h += `<h4>${E(T(labs[i]))}</h4><div class="lernen-words">${ws.map(w => (all.push({ w }), itemHTML({ w }))).join('')}</div>`; });
+      box.innerHTML = h;
+      // Silben-Kacheln spielen das passende Koranwort ab
+      v.querySelectorAll('[data-sy]').forEach(b => {
+        const i = +b.dataset.sy, idx = sylIdx[i];
+        if (idx < 0) { b.disabled = true; return; }
+        b.dataset.say = String(idx);
+      });
+      bindItems(v);
+      v.querySelector('[data-off]').onclick = async e => saveOffline(e.currentTarget, await itemUrls(all));
+    });
+  }
+
+  function viewSimilar(ctx, x) {
+    const v = ctx.view;
+    v.innerHTML = `<div class="lernen">${bookHTML('similar')}<div class="lernen-ex"></div>${controlsHTML(true)}<p>${offlineBtn()}</p>${lessonNav(x)}</div>`;
+    bindPage(v);
+    const box = v.querySelector('.lernen-ex');
+    withCorpus(box, W => {
+      const all = [];
+      box.innerHTML = PAIRS.map(pr => {
+        const cells = pr.map(c => {
+          const l = LETTERS.find(y => y.c === c);
+          const ex = letterExamples(W, l);
+          const ws = [ex.syl[0], ex.syl[1]].filter(Boolean).concat(ex.pos[0]).slice(0, 2);
+          return `<div class="lernen-paircell"><span class="lernen-mid" lang="ar">${c}</span><b>${E(letterName(l))}</b><div class="lernen-words">${ws.map(w => (all.push({ w }), itemHTML({ w }))).join('')}</div></div>`;
+        });
+        return `<div class="lernen-pair" dir="rtl">${cells.join('')}</div>`;
+      }).join('');
+      bindItems(v);
+      v.querySelector('[data-off]').onclick = async e => saveOffline(e.currentTarget, await itemUrls(all));
+    });
+  }
+
+  // ---------- Wort für Wort / Aya für Aya ----------
+  const RECITERS = { 12: 'Mahmoud Khalil al-Husary (Muallim)', 6: 'Mahmoud Khalil al-Husary', 9: 'Muhammad Siddiq al-Minshawi (Murattal)', 7: 'Mishari Rashid al-Afasy' };
+  const TR_ID = { de: 27, sq: 89, en: 20 };
+  async function translation(s) {
+    const id = TR_ID[L()]; if (!id) return {};
+    const d = await C.getJSON(`${API}/quran/translations/${id}?chapter_number=${s}`);
+    const out = {}; (d.translations || []).forEach((t, i) => { out[i + 1] = String(t.text || '').replace(/<sup[^>]*>.*?<\/sup>/g, '').replace(/<[^>]+>/g, ''); });
+    return out;
+  }
+
+  async function viewRead(ctx, args, mode) {
+    C = ctx; stopAudio(); ITEMS = [];
+    const s = Math.min(114, Math.max(1, +args[0] || 1));
+    const lv = mode === 'wort' ? 4 : 5, p = mode === 'wort' ? 'w' : 'a';
+    let ch = null; try { ch = await ctx.quran.surahName(s); } catch {}
+    const title = ch ? `${s}. ${ch.name_simple}` : String(s);
+    ctx.setHeader(title, `lernen-stufe-${lv}`);
+    remember(`#lernen-${mode}-${s}`, `${T('lv' + lv)} · ${title}`);
+    const v = ctx.view;
+    v.innerHTML = `<div class="lernen">${loadingHTML()}</div>`;
+    let vs;
+    try { vs = await verses(s); } catch { v.innerHTML = `<div class="lernen">${failedHTML()}</div>`; v.querySelector('[data-retry]').onclick = () => viewRead(ctx, args, mode); return; }
+    const pos = st('pos', {}); let cur = Math.min(vs.length, Math.max(1, (pos[p + s] || 1)));
+    const rec = +st('rec', 12) || 12;
+    const showTr = st('showTr', false), showTl = st('translit', true);
+    v.innerHTML = `<div class="lernen lernen-reader">
+      <p class="lernen-hint">${E(mode === 'wort' ? T('word_hint') : (rec === 12 ? T('aya_hint') : T('aya_hint2')))}</p>
+      ${mode === 'aya' ? `<label class="lernen-sel">${E(T('reciter'))} <select data-rec>${Object.entries(RECITERS).map(([k, n]) => `<option value="${k}"${+k === rec ? ' selected' : ''}>${E(n)}</option>`).join('')}</select></label>` : ''}
+      <div class="lernen-toggles">
+        <label class="check"><input type="checkbox" data-tl${showTl ? ' checked' : ''}> ${E(T('translit'))}</label>
+        ${TR_ID[L()] ? `<label class="check"><input type="checkbox" data-trn${showTr ? ' checked' : ''}> ${E(T('translation'))}</label>` : ''}
+        <label class="check"><input type="checkbox" data-auto${st('auto', false) ? ' checked' : ''}> ${E(T('auto_next'))}</label>
+      </div>
+      <div class="lernen-ayanav"><button class="lernen-nav" data-nav="-1" aria-label="${E(T('prev'))}">‹</button><b class="lernen-ayanum"></b><button class="lernen-nav" data-nav="1" aria-label="${E(T('next'))}">›</button></div>
+      <div class="lernen-aya" dir="rtl" lang="ar"></div>
+      <p class="lernen-trn" dir="auto"></p>
+      <div class="lernen-bar"><button class="lernen-big lernen-play" data-go aria-label="${E(T('play'))}">${IC_PLAY}</button>${controlsHTML(false).replace('<div class="lernen-bar" role="group">', '').replace(/<\/div>\s*$/, '')}</div>
+      <p>${offlineBtn()}</p>
+      <div class="lernen-foot"><button class="lernen-big lernen-done${isDone(p + s) ? ' on' : ''}" data-done="${p + s}">${isDone(p + s) ? IC_CHECK : ''}${E(T(isDone(p + s) ? 'is_done' : 'surah_done'))}</button>
+      ${s < 114 ? `<a class="lernen-big lernen-next" href="#lernen-${mode}-${SHORT.includes(s) && SHORT.indexOf(s) < SHORT.length - 1 ? SHORT[SHORT.indexOf(s) + 1] : s + 1}">›</a>` : ''}</div>
+    </div>`;
+    bindControls(v);
+    v.querySelector('[data-done]').onclick = e => { const b = e.currentTarget, id = b.dataset.done, val = !isDone(id); setDone(id, val); b.classList.toggle('on', val); b.innerHTML = (val ? IC_CHECK : '') + E(T(val ? 'is_done' : 'surah_done')); };
+    const ayaBox = v.querySelector('.lernen-aya'), numBox = v.querySelector('.lernen-ayanum'), trnBox = v.querySelector('.lernen-trn');
+    const goBtn = v.querySelector('[data-go]');
+    let trs = null;
+    const setPlaying = on => { goBtn.classList.toggle('on', on); goBtn.innerHTML = on ? IC_STOP : IC_PLAY; };
+    const render = () => {
+      const vv = vs[cur - 1], ws = wordsOf(vv);
+      const tl = v.querySelector('[data-tl]').checked;
+      numBox.textContent = `${T('aya')} ${cur} / ${vs.length}`;
+      ayaBox.innerHTML = ws.map(w => `<button class="lernen-rw" data-p="${w.position}"><span>${E(w.text_uthmani || w.text)}</span>${tl && w.transliteration && w.transliteration.text ? `<small dir="ltr">${E(w.transliteration.text)}</small>` : ''}</button>`).join('') +
+        `<span class="lernen-end">${E(String(cur).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]))}</span>`;
+      trnBox.textContent = (v.querySelector('[data-trn]') && v.querySelector('[data-trn]').checked && trs) ? (trs[cur] || '') : '';
+      ayaBox.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
+        setPlaying(false);
+        const w = ws.find(x => x.position === +b.dataset.p);
+        if (w && w.audio_url) runSeq([{ w: { a: w.audio_url } }], i => mark(i < 0 ? 0 : w.position), { single: true });
+      });
+      const pp = st('pos', {}); pp[p + s] = cur; sv('pos', pp);
+    };
+    const mark = pos => ayaBox.querySelectorAll('[data-p]').forEach(b => { const on = +b.dataset.p === pos; b.classList.toggle('on', on); if (on) b.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); });
+    const loadTr = async () => { if (trs || !v.querySelector('[data-trn]')) return; try { trs = await translation(s); } catch { trs = {}; } render(); };
+    if (showTr) loadTr();
+    v.querySelector('[data-tl]').onchange = e => { sv('translit', e.target.checked); render(); };
+    const trn = v.querySelector('[data-trn]'); if (trn) trn.onchange = e => { sv('showTr', e.target.checked); if (e.target.checked) loadTr(); render(); };
+    v.querySelector('[data-auto]').onchange = e => sv('auto', e.target.checked);
+    const recSel = v.querySelector('[data-rec]'); if (recSel) recSel.onchange = e => { sv('rec', +e.target.value); stopAudio(); viewRead(ctx, args, mode); };
+    v.querySelectorAll('[data-nav]').forEach(b => b.onclick = () => { stopAudio(); setPlaying(false); cur = Math.min(vs.length, Math.max(1, cur + +b.dataset.nav)); render(); });
+
+    // Abspielen der aktuellen Aya: Wort-Modus = Wort-Audio nacheinander, Aya-Modus = Abschnitt aus der Surendatei mit Zeitmarken
+    async function playAya() {
+      let myRun = -1;
+      const vv = vs[cur - 1], ws = wordsOf(vv).filter(w => w.audio_url);
+      if (mode === 'wort') {
+        setPlaying(true);
+        const pr = runSeq(ws.map(w => ({ w: { a: w.audio_url } })), i => mark(i < 0 ? 0 : ws[i].position), { onStop: () => setPlaying(false) });
+        myRun = RUN; await pr;
+      } else {
+        stopAudio(); const run = RUN; myRun = run; onStopUI = () => setPlaying(false); setPlaying(true);
+        let tl; try { tl = await timeline(rec, s); } catch { setPlaying(false); return; }
+        const seg = tl.v[cur]; if (!seg || run !== RUN) { setPlaying(false); return; }
+        const n = reps();
+        for (let r = 0; n === 0 || r < n; r++) {
+          if (run !== RUN) return;
+          let raf = 0;
+          const hl = () => { const ms = A.currentTime * 1000; const g = seg.segs.find(x => ms >= x[1] && ms < x[2]); mark(g ? g[0] : 0); raf = requestAnimationFrame(hl); };
+          raf = requestAnimationFrame(hl);
+          const ok = await playOnce(tl.url, seg.from, seg.to, run);
+          cancelAnimationFrame(raf); mark(0);
+          if (!ok || run !== RUN) { if (run === RUN) stopAudio(); return; }
+          if (gap() && (n === 0 || r < n - 1)) await sleep(gap() * 1000);
+        }
+      }
+      if (RUN !== myRun) return; // gestoppt
+      if (onStopUI) { const f = onStopUI; onStopUI = null; f(); }
+      if (st('auto', false) && cur < vs.length && goBtn.isConnected) {
+        await sleep(gap() * 1000);
+        if (RUN !== myRun || !goBtn.isConnected) return;
+        cur++; render(); playAya();
+      }
+    }
+    goBtn.onclick = () => { if (goBtn.classList.contains('on')) { stopAudio(); setPlaying(false); return; } playAya(); };
+    v.querySelector('[data-off]').onclick = async e => {
+      const urls = [];
+      if (mode === 'wort') vs.forEach(vv => wordsOf(vv).forEach(w => w.audio_url && urls.push(WBW[0] + w.audio_url)));
+      else try { urls.push((await timeline(rec, s)).url); } catch {}
+      saveOffline(e.currentTarget, urls);
+    };
+    render();
+  }
+
+  function viewSources(ctx) {
+    C = ctx; stopAudio();
+    ctx.setHeader(T('sources'), 'lernen');
+    ctx.view.innerHTML = `<div class="lernen lernen-text">
+      <h3>${E(T('book'))}</h3>
+      <p>Osman Abazi &amp; Jusuf Kastrati: <a href="${BOOK.sq.u}" target="_blank" rel="noopener">«Abetarja kuranore»</a> (shqip, IslamHouse.com)</p>
+      <p>Jusuf Kastrati &amp; Osman Abazi: <a href="${BOOK.de.u}" target="_blank" rel="noopener">«Das quranische Alphabet»</a> (Deutsch, Germa Institute, 2. Ausgabe 2025, IslamHouse.com)</p>
+      <p>English: AI translation of the German edition (marked in the app).</p>
+      <h3>Audio</h3>
+      <p>Quran.com (Quran Foundation): Wort-für-Wort-Audio (audio.qurancdn.com), Rezitationen mit Wort-Zeitmarken: ${Object.values(RECITERS).map(E).join(', ')}.</p>
+      <h3>Text</h3>
+      <p>Uthmani-Text, Umschrift und Übersetzungen (Bubenheim &amp; Elyas, Sherif Ahmeti, Saheeh International): api.quran.com.</p>
+      <p class="lernen-src">Die Beispielwörter werden automatisch aus Al-Fatiha und Juz ʿAmma ausgewählt (Regeln nach den Zeichen im Uthmani-Text).</p>
+    </div>`;
+  }
+
+  function settings(el, ctx) {
+    C = ctx;
+    el.innerHTML = `<fieldset><legend>${E(T('set_title'))}</legend>
+      <p><a href="#lernen-quellen">${E(T('sources'))}</a></p>
+      <button class="btn ghost" data-reset>${E(T('reset'))}</button></fieldset>`;
+    el.querySelector('[data-reset]').onclick = () => { if (confirm(T('reset_q'))) { sv('done', {}); sv('last', null); sv('pos', {}); } };
+  }
+
+  function widget(el, ctx) {
+    C = ctx;
+    const last = st('last', null);
+    const tot = [1, 2, 3].map(levelStats).reduce((a, b) => [a[0] + b[0], a[1] + b[1]], [0, 0]);
+    el.innerHTML = `<div class="lernen-widget"><b>${E(T('title'))}</b>
+      <span class="lernen-progress"><i style="width:${Math.round(tot[0] / tot[1] * 100)}%"></i></span>
+      <small>${E(T('done_n').replace('{n}', tot[0]).replace('{m}', tot[1]))}</small>
+      <a class="btn" href="${E(last ? last.hash : '#lernen')}">${IC_PLAY} ${E(T(last ? 'continue' : 'start'))}</a></div>`;
+  }
+
+  // ---------- Stufe 6: Fliessend lesen (ganze Sure als Fliesstext, begleitet) ----------
+  // Einheiten: Wort, Satz (bis zum Pausenzeichen im Uthmani-Text oder Aya-Ende), Aya, Mushaf-Seite, ganze Sure.
+  // Abgespielt wird der passende Ausschnitt der Surendatei (Quran.com, Wort-Zeitmarken), das gelesene Wort leuchtet.
+  const STOP_RE = /[\u06D6-\u06DC]/;
+  const UNITS = ['word', 'sent', 'aya', 'page', 'surah'];
+  async function viewFlow(ctx, args) {
+    C = ctx; stopAudio();
+    const s = Math.min(114, Math.max(1, +args[0] || 1));
+    let ch = null; try { ch = await ctx.quran.surahName(s); } catch {}
+    const title = ch ? `${s}. ${ch.name_simple}` : String(s);
+    ctx.setHeader(title, 'lernen-stufe-6');
+    remember(`#lernen-fluss-${s}`, `${T('lv6')} · ${title}`);
+    const v = ctx.view;
+    v.innerHTML = `<div class="lernen">${loadingHTML()}</div>`;
+    let vs;
+    try { vs = await verses(s); } catch { v.innerHTML = `<div class="lernen">${failedHTML()}</div>`; v.querySelector('[data-retry]').onclick = () => viewFlow(ctx, args); return; }
+    // flache Wortliste
+    const F = [];
+    vs.forEach(vv => { const ws = wordsOf(vv); ws.forEach((w, k) => F.push({ v: vv.verse_number, p: w.position, t: w.text_uthmani || w.text,
+      tr: w.transliteration && w.transliteration.text, pg: w.page_number || vv.page_number, stop: k === ws.length - 1 || STOP_RE.test(w.text_uthmani || ''), last: k === ws.length - 1 })); });
+    let unit = st('unit', 'aya'); if (!UNITS.includes(unit)) unit = 'aya';
+    const recF = +st('recF', 6) || 6;
+    const posK = 'f' + s; let sel = null; // [a, b] Indizes in F
+    const lastOnPage = i => !!F[i].pg && (i === F.length - 1 || F[i + 1].pg !== F[i].pg);
+    const KS = khStats();
+    const range = i => {
+      const w = F[i]; let a = i, b = i;
+      if (unit === 'sent') { while (a > 0 && !F[a - 1].stop) a--; while (b < F.length - 1 && !F[b].stop) b++; }
+      else if (unit === 'aya') { while (a > 0 && F[a - 1].v === w.v) a--; while (b < F.length - 1 && F[b + 1].v === w.v) b++; }
+      else if (unit === 'page') { while (a > 0 && F[a - 1].pg === w.pg) a--; while (b < F.length - 1 && F[b + 1].pg === w.pg) b++; }
+      else if (unit === 'surah') { a = 0; b = F.length - 1; }
+      return [a, b];
+    };
+    const pgBtn = (n, on) => `<button class="lernen-pgread${on ? ' on' : ''}" data-pg="${n}">${on ? IC_CHECK : ''}${E(T(on ? 'pg_read' : 'pg_mark'))}</button>`;
+    let html = '', pg = null;
+    F.forEach((w, i) => {
+      if (w.pg !== pg) { if (pg !== null) html += '</div>'; pg = w.pg; html += `<div class="lernen-page"><div class="lernen-pghead"><span>${E(T('page'))} ${E(w.pg || '')}</span>${w.pg ? pgBtn(w.pg, !!KS.k.read[w.pg]) : ''}</div>`; }
+      html += `<span class="lernen-fw" data-i="${i}">${E(w.t)}${w.tr && st('translitF', false) ? `<small dir="ltr">${E(w.tr)}</small>` : ''}</span> `;
+      if (w.last) html += `<span class="lernen-end">${E(String(w.v).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]))}</span> `;
+    });
+    html += '</div>';
+    v.innerHTML = `<div class="lernen lernen-flow">
+      <a class="lernen-khline" href="#lernen-stufe-6"><b>${E(T('kh_title'))}</b> ${E((KS.k.days ? T('kh_today').replace('{n}', KS.today).replace('{m}', KS.perDay) + ' · ' : '') + T('kh_pages').replace('{n}', KS.read).replace('{m}', PAGES))}</a>
+      <p class="lernen-hint">${E(T('flow_hint'))}</p>
+      <div class="lernen-units" role="group" aria-label="${E(T('unit'))}">${UNITS.map(u => `<button class="lernen-unit${u === unit ? ' on' : ''}" data-u="${u}">${E(T('u_' + u))}</button>`).join('')}</div>
+      <div class="lernen-toggles">
+        <label class="lernen-sel">${E(T('reciter'))} <select data-recf>${Object.entries(RECITERS).map(([k, n]) => `<option value="${k}"${+k === recF ? ' selected' : ''}>${E(n)}</option>`).join('')}</select></label>
+        <label class="check"><input type="checkbox" data-tlf${st('translitF', false) ? ' checked' : ''}> ${E(T('translit'))}</label>
+        <label class="check"><input type="checkbox" data-autof${st('autoF', false) ? ' checked' : ''}> ${E(T('auto_next'))}</label>
+        <button class="lernen-btn lernen-bmbtn" data-lbm>${coreIcon('pin')}${E(T('bm_add'))}</button>
+      </div>
+      <div class="lernen-text-ar" dir="rtl" lang="ar">${html}</div>
+      <div class="lernen-bar lernen-flowbar">
+        <div class="lernen-flownav"><button class="lernen-nav" data-mv="-1" aria-label="${E(T('prev_unit'))}">‹</button>
+        <button class="lernen-big lernen-play" data-go aria-label="${E(T('play'))}">${IC_PLAY}</button>
+        <button class="lernen-nav" data-mv="1" aria-label="${E(T('next_unit'))}">›</button></div>
+        ${controlsHTML(false).replace('<div class="lernen-bar" role="group">', '').replace(/<\/div>\s*$/, '')}
+      </div>
+      <p>${offlineBtn()}</p>
+      <div class="lernen-foot"><button class="lernen-big lernen-done${isDone(posK) ? ' on' : ''}" data-done="${posK}">${isDone(posK) ? IC_CHECK : ''}${E(T(isDone(posK) ? 'is_done' : 'surah_done'))}</button>
+      ${s < 114 ? `<a class="lernen-big lernen-next" href="#lernen-fluss-${s + 1}">›</a>` : ''}</div>
+    </div>`;
+    bindControls(v);
+    const spans = [...v.querySelectorAll('.lernen-fw')];
+    const goBtn = v.querySelector('[data-go]');
+    const setPlaying = on => { goBtn.classList.toggle('on', on); goBtn.innerHTML = on ? IC_STOP : IC_PLAY; };
+    const paintSel = () => {
+      spans.forEach((sp, i) => sp.classList.toggle('sel', !!sel && i >= sel[0] && i <= sel[1]));
+      if (sel) { const pp = st('pos', {}); pp[posK] = sel[0]; sv('pos', pp); sv('lastF', { s, i: sel[0], v: F[sel[0]].v }); }
+    };
+    const setPg = (n, on) => { pageRead(n, on); v.querySelectorAll(`[data-pg="${n}"]`).forEach(b => b.outerHTML = pgBtn(n, on)); bindPg(); };
+    const bindPg = () => v.querySelectorAll('[data-pg]').forEach(b => b.onclick = e => { e.stopPropagation(); setPg(+b.dataset.pg, !b.classList.contains('on')); });
+    let curOn = -1;
+    const mark = i => {
+      if (curOn >= 0 && spans[curOn]) spans[curOn].classList.remove('on');
+      // Seite gilt als gelesen, wenn das letzte Wort der Seite vorgelesen wurde
+      if (curOn >= 0 && i !== curOn && lastOnPage(curOn) && !kh().read[F[curOn].pg]) setPg(F[curOn].pg, true);
+      curOn = i; if (i >= 0 && spans[i]) { spans[i].classList.add('on'); spans[i].scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    };
+    const select = i => { sel = range(Math.max(0, Math.min(F.length - 1, i))); paintSel(); };
+    // ab einem beliebigen Wort einsteigen: von diesem Wort bis zum Ende der gewählten Einheit
+    const selectFrom = i => { i = Math.max(0, Math.min(F.length - 1, i)); sel = [i, range(i)[1]]; paintSel(); };
+    const argI = args[1] !== undefined && args[1] !== '' && !isNaN(+args[1]) ? +args[1] : null;
+    if (argI !== null) selectFrom(argI); else select((st('pos', {})[posK]) || 0);
+    bindPg();
+    if (spans[sel[0]] && sel[0] > 0) spans[sel[0]].scrollIntoView({ block: 'center' });
+
+    async function playSel() {
+      stopAudio(); const run = RUN; setPlaying(true); onStopUI = () => { setPlaying(false); mark(-1); };
+      let tl; try { tl = await timeline(recF, s); } catch { stopAudio(); return; }
+      if (run !== RUN) return;
+      const [a, b] = sel;
+      const segOf = i => { const w = F[i], vv = tl.v[w.v]; return vv && vv.segs.find(g => g[0] === w.p); };
+      const ga = segOf(a), gb = segOf(b);
+      const whole = F[b].last && unit !== 'word' && unit !== 'sent';
+      const from = ga ? ga[1] : (tl.v[F[a].v] || {}).from || 0;
+      const to = whole ? (tl.v[F[b].v] || {}).to : (gb ? gb[2] + 200 : (tl.v[F[b].v] || {}).to);
+      const marks = []; for (let i = a; i <= b; i++) { const g = segOf(i); if (g) marks.push([i, g[1], g[2]]); }
+      const n = reps();
+      for (let r = 0; n === 0 || r < n; r++) {
+        if (run !== RUN) return;
+        let raf = 0;
+        const hl = () => { const ms = A.currentTime * 1000; const g = marks.find(x => ms >= x[1] && ms < x[2]); if (g && g[0] !== curOn) mark(g[0]); raf = requestAnimationFrame(hl); };
+        raf = requestAnimationFrame(hl);
+        const ok = await playOnce(tl.url, Math.max(0, from - 40), to, run);
+        cancelAnimationFrame(raf); mark(-1);
+        if (!ok || run !== RUN) { if (run === RUN) stopAudio(); return; }
+        if (gap() && (n === 0 || r < n - 1)) await sleep(gap() * 1000);
+      }
+      if (run !== RUN) return;
+      if (st('autoF', false) && sel[1] < F.length - 1 && goBtn.isConnected) {
+        if (gap()) await sleep(gap() * 1000);
+        if (run !== RUN || !goBtn.isConnected) return;
+        select(sel[1] + 1); playSel(); return;
+      }
+      stopAudio();
+    }
+    spans.forEach((sp, i) => sp.onclick = () => { selectFrom(i); playSel(); });
+    v.querySelector('[data-lbm]').onclick = e => {
+      const b = e.currentTarget, i = sel ? sel[0] : 0, l = bms();
+      if (!l.some(x => x.s === s && x.i === i)) { l.unshift({ s, i, v: F[i].v, w: F[i].t, d: Date.now() }); sv('bm', l.slice(0, 100)); }
+      b.classList.add('on'); b.innerHTML = IC_CHECK + E(T('bm_added'));
+      setTimeout(() => { if (b.isConnected) { b.classList.remove('on'); b.innerHTML = coreIcon('pin') + E(T('bm_add')); } }, 2500);
+    };
+    goBtn.onclick = () => { if (goBtn.classList.contains('on')) { stopAudio(); return; } playSel(); };
+    v.querySelectorAll('[data-mv]').forEach(b => b.onclick = () => {
+      stopAudio();
+      const i = +b.dataset.mv > 0 ? Math.min(F.length - 1, sel[1] + 1) : Math.max(0, sel[0] - 1);
+      select(i); if (spans[sel[0]]) spans[sel[0]].scrollIntoView({ block: 'center', behavior: 'smooth' });
+    });
+    v.querySelectorAll('[data-u]').forEach(b => b.onclick = () => {
+      stopAudio(); unit = b.dataset.u; sv('unit', unit);
+      v.querySelectorAll('[data-u]').forEach(x => x.classList.toggle('on', x === b));
+      select(sel ? sel[0] : 0);
+    });
+    v.querySelector('[data-recf]').onchange = e => { sv('recF', +e.target.value); stopAudio(); viewFlow(ctx, args); };
+    v.querySelector('[data-tlf]').onchange = e => { sv('translitF', e.target.checked); stopAudio(); viewFlow(ctx, args); };
+    v.querySelector('[data-autof]').onchange = e => sv('autoF', e.target.checked);
+    v.querySelector('[data-done]').onclick = e => { const b = e.currentTarget, val = !isDone(posK); setDone(posK, val); b.classList.toggle('on', val); b.innerHTML = (val ? IC_CHECK : '') + E(T(val ? 'is_done' : 'surah_done')); };
+    v.querySelector('[data-off]').onclick = async e => { const urls = []; try { urls.push((await timeline(recF, s)).url); } catch {} saveOffline(e.currentTarget, urls); };
+  }
+
+  // ---------- Registrierung ----------
+  const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6M8 12h4"/><path d="M18 19h2"/></svg>';
+  Sakina.register({
+    id: ID,
+    i18n,
+    routes: {
+      'lernen': ctx => viewHome(ctx),
+      'lernen-stufe': (ctx, a) => viewLevel(ctx, a),
+      'lernen-l': (ctx, a) => viewLesson(ctx, a),
+      'lernen-wort': (ctx, a) => viewRead(ctx, a, 'wort'),
+      'lernen-aya': (ctx, a) => viewRead(ctx, a, 'aya'),
+      'lernen-fluss': (ctx, a) => viewFlow(ctx, a),
+      'lernen-quellen': ctx => viewSources(ctx)
+    },
+    menu: [{ route: 'lernen', icon: ICON, label: 'lernen_title' }],
+    widgets: [{ id: 'lernen-continue', label: 'lernen_w_title', render: widget }],
+    settings
+  });
+})();

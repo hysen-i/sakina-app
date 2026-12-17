@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b5d4b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sakina">
+<title>Sakina</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="modules/duas-dhikr/module.css">
+<link rel="stylesheet" href="modules/hadith/module.css">
+<link rel="stylesheet" href="modules/kalender/module.css">
+<link rel="stylesheet" href="modules/lernen/module.css">
+<link rel="stylesheet" href="modules/namen-allahs/module.css">
+<link rel="stylesheet" href="modules/qibla/module.css">
+<link rel="stylesheet" href="modules/start/module.css">
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+<header class="top">
+  <button id="backBtn" class="icon-btn" hidden aria-label="Zurück">‹</button>
+  <h1 id="title" dir="auto">Sakina</h1>
+  <span class="spacer"></span>
+  <a id="setBtn" class="icon-btn" href="#settings" aria-label="Einstellungen"></a>
+</header>
+<main id="view" tabindex="-1"></main>
+
+<div id="player" class="player" hidden>
+  <button id="pPlay" class="icon-btn" aria-label="Play/Pause"></button>
+  <div class="p-info"><div id="pTitle" class="p-title"></div><div id="pSub" class="p-sub"></div>
+    <input id="pSeek" type="range" min="0" max="1000" value="0" aria-label="Position"></div>
+  <button id="pPrev" class="icon-btn" aria-label="Zurück"></button>
+  <button id="pNext" class="icon-btn" aria-label="Weiter"></button>
+  <button id="pRate" class="icon-btn rate" aria-label="Tempo">1,0×</button>
+  <button id="pClose" class="icon-btn" aria-label="Schliessen"></button>
+</div>
+<audio id="audio" preload="none"></audio>
+<audio id="wordAudio" preload="none"></audio>
+
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true">
+  <div class="sheet-card"><button id="sheetClose" class="icon-btn close" aria-label="Schliessen"></button><div id="sheetBody"></div></div>
+</div>
+
+<nav class="tabs" id="tabs"></nav>
+
+<script src="i18n.js"></script>
+<script src="duas.js"></script>
+<script src="prayer.js"></script>
+<script src="app.js"></script>
+<script src="modules/duas-dhikr/module.js"></script>
+<script src="modules/hadith/module.js"></script>
+<script src="modules/kalender/module.js"></script>
+<script src="modules/lernen/module.js"></script>
+<script src="modules/namen-allahs/module.js"></script>
+<script src="modules/qibla/module.js"></script>
+<script src="modules/start/module.js"></script>
+</body>
+</html>

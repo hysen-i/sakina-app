@@ -1,0 +1,36 @@
+/* Modul «namen-allahs» – nur Klassen mit Präfix .namen-allahs- */
+.namen-allahs-intro p { margin: 0 0 6px; }
+.namen-allahs-src { font-size: 13px; color: var(--muted); margin: 6px 0; }
+.namen-allahs-src a, .namen-allahs-meta a { color: var(--brand); }
+.namen-allahs-rowar { font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; font-size: 22px; margin-inline-start: auto; padding-inline-start: 10px; white-space: nowrap; }
+.namen-allahs-hero { text-align: center; }
+.namen-allahs-no { font-size: 13px; color: var(--muted); }
+.namen-allahs-big { font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; font-size: calc(var(--ar-size, 28px) * 1.8); line-height: 1.6; margin: 6px 0; }
+.namen-allahs-mean { font-size: 17px; margin: 6px 0; }
+.namen-allahs-lab { color: var(--muted); font-size: 13px; }
+.namen-allahs-missing { font-size: 13px; color: var(--muted); border-inline-start: 3px solid var(--accent); padding: 4px 10px; margin: 8px 0; text-align: start; }
+.namen-allahs-auto { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+.namen-allahs-h { margin: 22px 0 8px; font-size: 17px; }
+.namen-allahs-verse, .namen-allahs-had { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+.namen-allahs-had-ar { font-size: calc(var(--ar-size, 28px) * .8); }
+.namen-allahs-det { margin: 6px 0; }
+.namen-allahs-det summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--brand); font-weight: 600; }
+.namen-allahs-det ul { padding-inline-start: 20px; }
+.namen-allahs-det li { margin: 6px 0; }
+.namen-allahs-nav { display: flex; justify-content: space-between; gap: 8px; margin: 24px 0 8px; }
+.namen-allahs-widget { display: block; color: inherit; text-decoration: none; text-align: center; padding: 6px 0; }
+.namen-allahs-wh { font-size: 13px; color: var(--muted); }
+.namen-allahs-wa { font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; font-size: 34px; line-height: 1.6; }
+.namen-allahs-gz { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+.namen-allahs-mt { font-size: 13px; color: var(--muted); border-inline-start: 3px solid var(--accent); padding: 4px 10px; margin: 0 0 8px; }
+.namen-allahs-gzt { display: flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; cursor: pointer; }
+.namen-allahs-gzp { line-height: 1.6; margin: 8px 0; }
+.namen-allahs-gzar { font-size: calc(var(--ar-size, 28px) * .75); line-height: 1.9; margin: 4px 0 12px; color: var(--muted); }
+.namen-allahs-gzh { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); margin: 14px 0 2px; }
+/* Kopfkarte (grüner Hintergrund): alle Texte in --brand-ink, gut lesbar */
+.namen-allahs-hero .namen-allahs-no, .namen-allahs-hero .translit, .namen-allahs-hero .namen-allahs-lab,
+.namen-allahs-hero .namen-allahs-src, .namen-allahs-hero .namen-allahs-missing { color: var(--brand-ink); opacity: .92; }
+.namen-allahs-hero .translit { margin: 0; }
+.namen-allahs-hero .namen-allahs-missing { border-inline-start-color: var(--brand-ink); background: rgba(0,0,0,.14); border-radius: 8px; }
+.namen-allahs-hero .namen-allahs-src a { color: var(--brand-ink); text-decoration: underline; font-weight: 600; }
+.namen-allahs-hero .btn.ghost { color: var(--brand-ink); border-color: var(--brand-ink); justify-self: center; }

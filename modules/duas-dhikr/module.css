@@ -1,0 +1,54 @@
+/* Modul duas-dhikr – nur Klassen mit Präfix .duas-dhikr- */
+.duas-dhikr-h{font-size:15px;margin:18px 4px 8px;color:var(--muted);font-weight:700;letter-spacing:.02em}
+.duas-dhikr-ar{font-family:'Noto Naskh Arabic',serif;direction:rtl}
+.duas-dhikr-big{font-size:26px;color:var(--brand);text-align:center;margin:4px 0 12px}
+.duas-dhikr-card .tr{line-height:1.6}
+.duas-dhikr-text{white-space:normal}
+.duas-dhikr-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}
+.duas-dhikr-more{margin:-4px 4px 14px;text-align:end}
+.duas-dhikr-more a{color:var(--brand);font-weight:600;text-decoration:none}
+.duas-dhikr-det{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:8px 0}
+.duas-dhikr-det summary{cursor:pointer;font-weight:600;min-height:28px;color:var(--brand)}
+.duas-dhikr-det ul{margin:8px 0 0;padding-inline-start:20px;line-height:1.6}
+.duas-dhikr-det p{line-height:1.6}
+.duas-dhikr-src li{margin-bottom:6px}
+
+/* Zähler */
+.duas-dhikr-tap{position:relative;display:grid;place-items:center;align-content:center;gap:4px;width:min(78vw,320px);aspect-ratio:1;
+  margin:18px auto 12px;border-radius:50%;border:0;cursor:pointer;color:var(--brand-ink);
+  background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--brand) 80%,#fff),var(--brand));
+  box-shadow:0 10px 30px color-mix(in srgb,var(--brand) 35%,transparent);-webkit-tap-highlight-color:transparent;
+  touch-action:manipulation;user-select:none;transition:transform .06s}
+.duas-dhikr-tap:active{transform:scale(.97)}
+.duas-dhikr-tap .duas-dhikr-n{font-size:72px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.duas-dhikr-of{font-size:15px;opacity:.9}
+.duas-dhikr-hint{font-size:13px;opacity:.75;margin-top:6px}
+.duas-dhikr-ring{position:absolute;inset:-8px;border-radius:50%;pointer-events:none;--p:0;
+  background:conic-gradient(var(--accent) calc(var(--p)*360deg),transparent 0);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));
+  mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px))}
+.duas-dhikr-reached{box-shadow:0 0 0 6px var(--accent),0 10px 30px color-mix(in srgb,var(--brand) 35%,transparent)}
+.duas-dhikr-targets{justify-content:center}
+
+/* Widgets */
+.duas-dhikr-w{display:grid;gap:8px}
+.duas-dhikr-wrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.duas-dhikr-wrow > div{flex:1}
+.duas-dhikr-w .duas-dhikr-n{font-size:34px;font-weight:800;color:var(--brand);line-height:1}
+.duas-dhikr-w .dua{margin-bottom:0}
+.duas-dhikr-w .arabic{max-height:9.5em;overflow:hidden}
+
+/* Dhikr-Liste: Arabisch, Aussprache, Bedeutung */
+.duas-dhikr-today{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin-bottom:10px}
+.duas-dhikr-today strong{font-size:24px;color:var(--brand);font-variant-numeric:tabular-nums;flex:1}
+.duas-dhikr-dklist{display:grid;gap:10px;margin-bottom:8px}
+.duas-dhikr-dk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 16px 12px;display:grid;gap:6px}
+.duas-dhikr-dk-ar{font-family:'Amiri Quran','Noto Naskh Arabic',serif;font-size:calc(var(--ar-size) * .85);line-height:1.9;text-align:center;color:var(--ink)}
+.duas-dhikr-dk-tr{font-weight:700;text-align:center;color:var(--brand);line-height:1.45}
+.duas-dhikr-dk-mean{font-style:italic;text-align:center;color:var(--muted);line-height:1.5}
+.duas-dhikr-tag{font-style:normal;font-weight:700;font-size:10px;letter-spacing:.04em;padding:1px 5px;border-radius:6px;border:1px solid var(--line);color:var(--muted);vertical-align:middle}
+.duas-dhikr-dk-foot{display:flex;align-items:center;gap:8px;margin-top:6px;border-top:1px solid var(--line);padding-top:10px}
+.duas-dhikr-dk-count{font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+.duas-dhikr-dk-src{font-size:13px;color:var(--muted);line-height:1.5}
+.duas-dhikr-dk-src p{margin:2px 0}
+.duas-dhikr-dk-src a{color:var(--brand);font-weight:600;text-decoration:none;margin-inline-end:10px}

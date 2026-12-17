@@ -1,0 +1,27 @@
+/* Modul hadith – nur Klassen mit Präfix .hadith- */
+.hadith-wrap { display: flex; flex-direction: column; gap: 12px; padding-bottom: 24px; }
+.hadith-sform { margin: 0; }
+.hadith-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+.hadith-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.hadith-sp { flex: 1; }
+.hadith-no { font-weight: 700; color: var(--brand); font-variant-numeric: tabular-nums; }
+.hadith-grade { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: var(--brand-ink); opacity: .9; }
+.hadith-ic { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--muted); border-radius: 10px; cursor: pointer; }
+.hadith-ic.on, .hadith-ic.ok { color: var(--brand); }
+.hadith-ar { font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; font-size: calc(var(--ar-size, 26px) * .8); line-height: 2; margin: 6px 0 10px; text-align: right; }
+.hadith-en { line-height: 1.6; margin: 0 0 8px; white-space: pre-line; }
+.hadith-ref { font-size: 13px; color: var(--muted); margin: 0; }
+.hadith-ref a { color: var(--brand); }
+.hadith-hero .s { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.hadith-more, .hadith-prev { align-self: center; margin: 8px auto; }
+.hadith-hit .s { white-space: normal; }
+.hadith-hit mark { background: var(--accent); color: inherit; border-radius: 3px; padding: 0 2px; }
+.hadith-hanafi, .hadith-langnote { font-size: 13px; }
+.hadith-widget { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.hadith-wlabel { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--brand); font-weight: 700; margin-bottom: 6px; }
+.hadith-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.hadith-widget .hadith-ar.hadith-clamp { -webkit-line-clamp: 2; }
+.hadith-credits { margin-top: 8px; line-height: 1.6; }
+.hadith-expl { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 8px; }
+.hadith-expl summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--brand); font-weight: 600; }
+.hadith-expl p, .hadith-expl li { line-height: 1.6; white-space: pre-line; }

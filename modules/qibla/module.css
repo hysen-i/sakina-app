@@ -1,0 +1,25 @@
+/* Modul qibla */
+.qibla-wrap{display:grid;justify-items:center;gap:10px;text-align:center}
+.qibla-top{color:var(--accent);font-size:22px;line-height:1;margin-bottom:-14px;z-index:1}
+.qibla-dial{width:min(80vw,340px);aspect-ratio:1;direction:ltr}
+.qibla-svg{width:100%;height:100%;transition:transform .08s linear;will-change:transform}
+.qibla-ring{fill:var(--card);stroke:var(--line);stroke-width:2}
+.qibla-tick{stroke:var(--muted);stroke-width:1}
+.qibla-tick-l{stroke:var(--ink);stroke-width:2}
+.qibla-lbl{font:700 14px Figtree,system-ui,sans-serif;fill:var(--muted)}
+.qibla-n{fill:var(--accent)}
+.qibla-needle{fill:var(--brand)}
+.qibla-kaaba{fill:#1b1b1b;stroke:var(--card);stroke-width:1}
+.qibla-kaaba-band{fill:#d4a537}
+.qibla-hub{fill:var(--brand)}
+.qibla-ok .qibla-ring{stroke:var(--brand);stroke-width:6}
+.qibla-ok .qibla-top{color:var(--brand)}
+.qibla-status{min-height:28px;font-size:18px;font-weight:700}
+.qibla-ok .qibla-status{color:var(--brand)}
+.qibla-info{display:grid;gap:2px}
+.qibla-deg{font-size:40px;font-weight:800;color:var(--brand);line-height:1}
+.qibla-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.qibla-w{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;flex-wrap:wrap}
+.qibla-w-arrow{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand);font-size:20px}
+.qibla-w-t{font-weight:700}
+.qibla-w .muted{flex-basis:100%;font-size:14px}
