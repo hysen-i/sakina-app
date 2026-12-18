@@ -186,3 +186,25 @@ button.lernen-sylbox:disabled { opacity: .5; }
 .lernen-text-ar { line-height: 2.8; }
 .lernen-fw small { margin-top: .5em; }
 .lernen-arn { line-height: 1.6; padding-bottom: .2em; }
+
+/* Buchstabe mit allen Varianten (Qaida-Aufbau) */
+.lernen-qsec h3 { margin-bottom: 2px; }
+.lernen-qhint { margin: 0 0 10px; font-size: 15px; color: var(--muted); }
+.lernen-qgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.lernen-qgrid.one { grid-template-columns: minmax(0, 1fr); max-width: 260px; }
+.lernen-qt { display: flex; flex-direction: column; gap: 6px; }
+.lernen-qbtn { display: flex; flex-direction: column; align-items: center; width: 100%; padding: 8px 4px 10px; border-radius: 16px; border: 2px solid var(--line); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
+.lernen-qbtn span { font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; font-size: 50px; line-height: 1.5; padding-bottom: .4em; }
+.lernen-qbtn small { font-size: 17px; color: var(--muted); }
+.lernen-qsrc { font-style: normal; font-family: 'Amiri Quran', 'Noto Naskh Arabic', serif; font-size: 19px; line-height: 1.8; color: var(--muted); min-height: 0; }
+.lernen-qsrc:empty { display: none; }
+.lernen-qt.own .lernen-qbtn { border-color: var(--accent); }
+.lernen-qt.mute .lernen-qbtn { opacity: .55; }
+.lernen-qt.on .lernen-qbtn { background: color-mix(in srgb, var(--accent) 30%, var(--card)); border-color: var(--accent); }
+.lernen-qrec { display: flex; flex-direction: column; gap: 4px; }
+.lernen-btn.sm { min-height: 40px; font-size: 14px; padding: 4px 8px; }
+.lernen-btn.ghost { border-style: dashed; }
+.lernen-qnote { font-size: 14px; color: var(--muted); margin: 14px 0; }
+.lernen-recact { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.lernen-recmode { display: flex; align-items: center; gap: 10px; min-height: 48px; font-size: 17px; }
+.lernen-recmode input { width: 24px; height: 24px; }

@@ -1,5 +1,5 @@
 // Offline: App-Dateien beim Installieren speichern, Daten beim Abruf merken, heruntergeladene MP3s ausliefern.
-const V = 'sakina-v13';
+const V = 'sakina-v15';
 const KEEP = [V, 'sakina-data', 'sakina-files', 'sakina-audio'];
 const SHELL = ['./', 'index.html', 'styles.css', 'design.css', 'app.js', 'i18n.js', 'duas.js', 'prayer.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon.svg'];
 

@@ -169,3 +169,12 @@ Object.assign(window.I18N.ar, {
   hb_how_surah: 'تسجيل واحد لكل سورة. الآية المعروضة تُستنتج من وقفات التسجيل وقد تختلف بجملة. اضغط على آية في السورة للانتقال إليها.',
   hb_how_verse: 'تسجيل لكل آية: الآية المعروضة دقيقة.', hb_approx: 'تقريبًا', hb_intro: 'المقدمة: اسم السورة والبسملة', hb_show_verse: 'إظهار الآية'
 });
+// Ergänzung: Vers-Anzeige im Hörbuch korrigieren
+Object.assign(window.I18N.de, { hb_sync_q: 'Vers stimmt nicht?', hb_sync_back: 'Vers zurück', hb_sync_fwd: 'Vers weiter',
+  hb_how_surah: 'Eine Aufnahme pro Sure, mit Einleitung (Surenname, Basmala). Der angezeigte Vers wird aus den Sprechpausen der Aufnahme bestimmt und kann etwas abweichen. Mit «Vers zurück» oder «Vers weiter» korrigierst du die Anzeige; das bleibt für diese Sure gespeichert.' });
+Object.assign(window.I18N.en, { hb_sync_q: 'Wrong verse?', hb_sync_back: 'Verse back', hb_sync_fwd: 'Verse forward',
+  hb_how_surah: 'One recording per surah, with an introduction (surah name, Basmala). The verse shown is derived from the pauses in the recording and may be slightly off. Use «Verse back» or «Verse forward» to correct it; this is saved for the surah.' });
+Object.assign(window.I18N.sq, { hb_sync_q: 'Ajeti nuk përputhet?', hb_sync_back: 'Ajeti para', hb_sync_fwd: 'Ajeti pas',
+  hb_how_surah: 'Një incizim për çdo sure, me hyrje (emri i sures, Besmeleja). Ajeti i shfaqur përcaktohet nga pauzat e incizimit dhe mund të ndryshojë pak. Me «Ajeti para» ose «Ajeti pas» e korrigjon shfaqjen; ruhet për këtë sure.' });
+Object.assign(window.I18N.ar, { hb_sync_q: 'الآية غير مطابقة؟', hb_sync_back: 'الآية السابقة', hb_sync_fwd: 'الآية التالية',
+  hb_how_surah: 'تسجيل واحد لكل سورة مع مقدمة (اسم السورة والبسملة). الآية المعروضة تُستنتج من وقفات التسجيل وقد تختلف قليلًا. صحّحها بزر الآية السابقة أو التالية، ويُحفظ ذلك لهذه السورة.' });

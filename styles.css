@@ -236,3 +236,6 @@ body.has-live.has-player{padding-bottom:calc(var(--tabs-h) + 76px + 42vh + env(s
 .surah-head .chips.clang{justify-content:center;margin-top:10px}
 .hb-link .num svg{width:22px;height:22px}
 .hb-info p{margin:4px 0}
+.p-live .pl-sync{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:6px;font-size:13px;color:var(--muted)}
+.p-live .pl-sync .chip{min-height:36px;font-size:14px}
+.p-live.compact{max-height:none}

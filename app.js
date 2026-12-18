@@ -20,7 +20,7 @@ const TR = Object.fromEntries(TRANSLATIONS.map(x => [x.id, x]));
 const HUMAN = {
   27: { kind: 'surah', reader: 'Neil Bin Radhan', src: 'IslamHouse.com', page: 'https://islamhouse.com/de/audios/2830271/',
     url: n => `https://d1.islamhouse.com/data/de/ih_sounds/chain/quran-audio-auf-deutsch/de-${pad(n)}-quran-audio-auf-deutsch.mp3` },
-  88: { kind: 'surah', reader: '', src: 'IslamHouse.com', page: 'https://islamhouse.com/sq/audios/2773941/',
+  88: { kind: 'surah', skipIntro: true, reader: '', src: 'IslamHouse.com', page: 'https://islamhouse.com/sq/audios/2773941/',
     url: n => `https://d1.islamhouse.com/data/sq/ih_sounds/chain/Perkthimi_i_kuptimeve_te_Kuranit_ne_gjuhen_shqipe/sq_${pad(n)}_Perkthimi_i_kuptimeve_te_Kuranit_ne_gjuhen_shqipe.mp3` },
   20: { kind: 'verse', reader: 'Ibrahim Walk', src: 'EveryAyah.com', page: 'https://everyayah.com/data/English/Sahih_Intnl_Ibrahim_Walk_192kbps/',
     url: (s, a) => `https://everyayah.com/data/English/Sahih_Intnl_Ibrahim_Walk_192kbps/${pad(s)}${pad(a)}.mp3` }
@@ -812,10 +812,23 @@ async function playBook(n, at = 0, id = S.ttsId) { // ganze Sure als Sprecher-Au
   const name = `${n}. ${await surahTitle(n)}`;
   const c = { mode: 'book', s: n, name, id, a: 0, times: null };
   let times = null; try { times = (await hoerbuchTimes())[id]?.[n] || null; } catch {}
-  c.times = times;
+  c.raw = times; c.off = (store.get('hbOff', {})[id] || {})[n] || 0;
+  c.times = times && times.map(x => x + c.off);
   playUrl(PV ? silentWav(Math.round(((times?.at(-1) || 0) + 8) * 1000)) : h.url(n), name, [h.reader, h.src].filter(Boolean).join(' · '));
   current = c; markVerse();
   if (at > 1) bookSeek(at);
+  else if (h.skipIntro && c.times) bookSeek(1); // Einleitung der Aufnahme überspringen (Nutzerwunsch SQ)
+}
+// Vers-Anzeige von Hand korrigieren: verschiebt alle Zeiten dieser Sure (gespeichert pro Übersetzer und Sure).
+function bookShift(d) {
+  const c = current; if (c?.mode !== 'book' || !c.raw) return;
+  const now = audio.currentTime, a = c.a || 0;
+  if (d < 0 && a >= 1) c.off += now + 0.4 - c.times[a - 1];       // aktueller Vers beginnt erst jetzt: zurück zum vorherigen
+  else if (d > 0 && a < c.times.length) c.off += now - 0.3 - c.times[a]; // nächster Vers hat schon begonnen
+  else return;
+  c.off = Math.round(c.off * 10) / 10;
+  c.times = c.raw.map(x => x + c.off);
+  const all = store.get('hbOff', {}); (all[c.id] = all[c.id] || {})[c.s] = c.off; store.set('hbOff', all);
 }
 function bookSeek(a) {
   const c = current; if (c?.mode !== 'book') return;
@@ -843,7 +856,8 @@ const liveBox = document.createElement('div');
 liveBox.id = 'pLive'; liveBox.className = 'p-live'; liveBox.hidden = true;
 $('player').before(liveBox);
 let liveKey = '';
-liveBox.onclick = e => { if (e.target.closest('[data-live-hide]')) { S.liveBox = false; store.set('liveBox', false); updateLive(); return; }
+liveBox.onclick = e => { const sh = e.target.closest('[data-hb-shift]'); if (sh) { bookShift(+sh.dataset.hbShift); return; }
+  if (e.target.closest('[data-live-hide]')) { S.liveBox = false; store.set('liveBox', false); updateLive(); return; }
   if (current?.s) location.hash = `surah-${current.s}-${current.a || 1}`; };
 S.liveBox = store.get('liveBox', true);
 async function verseData(s, a) {
@@ -857,11 +871,12 @@ function updateLive() {
   const c = current;
   const onReader = c && readerSurah === c.s && location.hash.startsWith('#surah-') && S.readMode !== 'mushaf';
   // In der geöffneten Sure ist der Vers selbst markiert; sonst (Start, Duas, …) zeigt die Live-Anzeige ihn an.
-  const want = c && c.a && !onReader && ['book', 'tts', 'read'].includes(c.mode);
+  const want = c && c.a && (!onReader || c.mode === 'book') && ['book', 'tts', 'read'].includes(c.mode);
+  const compact = onReader && c?.mode === 'book';
   document.body.classList.toggle('has-live', !!(want && S.liveBox !== false));
   if (!want) { liveBox.hidden = true; liveKey = ''; if (c?.mode === 'book' && !c.a && !onReader) { liveBox.hidden = S.liveBox === false; liveBox.innerHTML = `<p class="pl-intro">${esc(t('hb_intro'))}</p>`; } return; }
   const id = c.id || (c.mode === 'tts' ? S.ttsId : shownTrIds()[0]);
-  const k = `${c.s}:${c.a}:${id}`;
+  const k = `${c.s}:${c.a}:${id}:${compact ? 'c' : ''}`;
   if (S.liveBox === false) { liveBox.hidden = false; liveBox.innerHTML = `<button class="pl-show" type="button">${esc(t('aya'))} ${c.a} · ${esc(t('hb_show_verse'))}</button>`;
     liveBox.querySelector('.pl-show').onclick = ev => { ev.stopPropagation(); S.liveBox = true; store.set('liveBox', true); liveKey = ''; updateLive(); }; return; }
   if (k === liveKey) return;
@@ -872,10 +887,13 @@ function updateLive() {
     const tr = (v.translations || []).find(x => x.resource_id === id)
       || (PV && (v.translations || []).find(x => TR[x.resource_id]?.lang === TR[id]?.lang)); // Vorschau hat nur einen Übersetzer pro Sprache
     const approx = c.mode === 'book' ? ` · ${esc(t('hb_approx'))}` : '';
+    const sync = c.mode === 'book' && c.raw ? `<div class="pl-sync"><span>${esc(t('hb_sync_q'))}</span>
+        <button type="button" class="chip" data-hb-shift="-1">‹ ${esc(t('hb_sync_back'))}</button><button type="button" class="chip" data-hb-shift="1">${esc(t('hb_sync_fwd'))} ›</button></div>` : '';
+    liveBox.classList.toggle('compact', compact);
     liveBox.innerHTML = `<div class="pl-top"><span class="pl-ref">${esc(c.name)} · ${esc(t('aya'))} ${c.a}${approx}</span>
         <button type="button" class="pl-hide" data-live-hide aria-label="${esc(t('close'))}">${IC('close')}</button></div>
-      <p class="pl-ar" lang="ar" dir="rtl">${esc(ar)}</p>
-      ${tr ? `<p class="pl-tr" lang="${TR[id]?.lang || ''}" dir="ltr">${esc(stripTags(tr.text))}</p>` : ''}`;
+      ${compact ? '' : `<p class="pl-ar" lang="ar" dir="rtl">${esc(ar)}</p>
+      ${tr ? `<p class="pl-tr" lang="${TR[id]?.lang || ''}" dir="ltr">${esc(stripTags(tr.text))}</p>` : ''}`}${sync}`;
   }).catch(() => { if (liveKey === k) liveBox.hidden = true; });
 }
 function nextSurah() {

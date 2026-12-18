@@ -265,6 +265,17 @@
   // ---------- Oberflächentexte (eigene Formulierungen, keine Lehrinhalte) ----------
   const UI = {
     sq: {
+      q_name: 'Emri i shkronjës', q_name_s: 'Prek për ta dëgjuar emrin.',
+      q_short: 'Me tri zanoret', q_short_s: 'Fet-ha (e), kesra (i), damme (u).',
+      q_tanwin: 'Tenvini', q_tanwin_s: 'Dy shenja: lexohet me «n» në fund.',
+      q_long: 'Zgjatimi (medd)', q_long_s: 'Zanorja zgjatet sa dy lëvizje.',
+      q_sukun: 'Sukuni', q_sukun_s: 'Shkronja pa zanore lidhet me zanoren para saj.',
+      q_shadda: 'Teshdidi', q_shadda_s: 'Shkronja lexohet dy herë: një herë me sukun, një herë me zanore.',
+      q_audio_note: 'Ku nuk ka ende incizim të shkronjës, dëgjohet një fjalë nga Kurani me këtë rrokje (Husary). Fjala shkruhet nën pllakë.',
+      rec_title: 'Incizimet', rec_intro: 'Këtu mund të incizojë mësuesi çdo rrokje një herë. Ose zgjidhni një skedar zanor nga pajisja. Incizimet mbeten vetëm në këtë pajisje.',
+      rec_mode: 'Modaliteti i incizimit (për mësuesin)', rec_count: '{n} nga {m} rrokje të incizuara', rec_missing: 'Sipas shkronjave', rec_left: 'mungojnë {n}',
+      rec_start: 'Inçizo', rec_stop: 'Ndalo incizimin', rec_again: 'Inçizo përsëri', rec_del: 'Fshi', rec_file: 'Zgjidh skedar', rec_nomic: 'Mikrofoni nuk u lejua',
+      rec_export: 'Ruaj incizimet si skedar', rec_import: 'Ngarko incizimet nga skedari', rec_exported: '{n} incizime u ruajtën.', rec_imported: '{n} incizime u ngarkuan.', rec_bad: 'Skedari nuk mund të lexohej.',
       kh_title: 'Hatmja', kh_pages: '{n} nga {m} faqe të lexuara', kh_today: 'Sot: {n} nga {m} faqe',
       kh_until: 'Synimi deri më {d} · edhe {n} ditë', kh_none: 'Ende pa synim. Zgjidh për sa ditë dëshiron ta lexosh gjithë Kuranin.',
       kh_goal: 'Synimi: gjithë Kurani brenda', kh_days: '{n} ditë', kh_count: 'Hatme të përfunduara: {n}',
@@ -314,6 +325,17 @@
       teacher: 'Këshillë nga libri: shqiptimin mësoje edhe te dikush që e njeh mirë.'
     },
     de: {
+      q_name: 'Name des Buchstabens', q_name_s: 'Antippen, um den Namen zu hören.',
+      q_short: 'Mit den drei Vokalen', q_short_s: 'Fatḥa (a), Kasra (i), Ḍamma (u).',
+      q_tanwin: 'Tanwīn', q_tanwin_s: 'Doppelte Zeichen: am Ende wird ein «n» gesprochen.',
+      q_long: 'Dehnung (Madd)', q_long_s: 'Der Vokal wird zwei Takte lang gezogen.',
+      q_sukun: 'Sukūn', q_sukun_s: 'Der Buchstabe ohne Vokal wird an den Vokal davor gebunden.',
+      q_shadda: 'Schadda', q_shadda_s: 'Der Buchstabe wird doppelt gelesen: einmal mit Sukūn, einmal mit Vokal.',
+      q_audio_note: 'Wo es noch keine Aufnahme der Silbe gibt, hörst du ein Koranwort mit dieser Silbe (Husary). Das Wort steht unter der Kachel.',
+      rec_title: 'Aufnahmen', rec_intro: 'Hier kann ein Lehrer jede Silbe einmal einsprechen. Oder ihr wählt eine Tondatei vom Gerät. Die Aufnahmen bleiben nur auf diesem Gerät.',
+      rec_mode: 'Aufnahme-Modus (für den Lehrer)', rec_count: '{n} von {m} Silben aufgenommen', rec_missing: 'Nach Buchstaben', rec_left: 'noch {n}',
+      rec_start: 'Aufnehmen', rec_stop: 'Aufnahme beenden', rec_again: 'Neu aufnehmen', rec_del: 'Löschen', rec_file: 'Datei wählen', rec_nomic: 'Mikrofon nicht erlaubt',
+      rec_export: 'Aufnahmen als Datei sichern', rec_import: 'Aufnahmen aus Datei laden', rec_exported: '{n} Aufnahmen gesichert.', rec_imported: '{n} Aufnahmen geladen.', rec_bad: 'Die Datei konnte nicht gelesen werden.',
       kh_title: 'Hatme', kh_pages: '{n} von {m} Seiten gelesen', kh_today: 'Heute: {n} von {m} Seiten',
       kh_until: 'Ziel bis {d} · noch {n} Tage', kh_none: 'Noch kein Ziel. Wähle, in wie vielen Tagen du den ganzen Koran lesen möchtest.',
       kh_goal: 'Ziel: ganzer Koran in', kh_days: '{n} Tagen', kh_count: 'Abgeschlossene Hatme: {n}',
@@ -363,6 +385,17 @@
       teacher: 'Tipp aus dem Buch: die Aussprache zusätzlich bei jemandem üben, der sie gut beherrscht.'
     },
     en: {
+      q_name: 'Name of the letter', q_name_s: 'Tap to hear the name.',
+      q_short: 'With the three vowels', q_short_s: 'Fatḥa (a), kasra (i), ḍamma (u).',
+      q_tanwin: 'Tanwīn', q_tanwin_s: 'Double marks: an «n» is spoken at the end.',
+      q_long: 'Lengthening (madd)', q_long_s: 'The vowel is held for two counts.',
+      q_sukun: 'Sukūn', q_sukun_s: 'The letter without a vowel joins the vowel before it.',
+      q_shadda: 'Shadda', q_shadda_s: 'The letter is read twice: once with sukūn, once with a vowel.',
+      q_audio_note: 'Where there is no recording of the syllable yet, you hear a Quran word with this syllable (Husary). The word is shown under the tile.',
+      rec_title: 'Recordings', rec_intro: 'Here a teacher can record each syllable once. Or choose an audio file from the device. Recordings stay on this device only.',
+      rec_mode: 'Recording mode (for the teacher)', rec_count: '{n} of {m} syllables recorded', rec_missing: 'By letter', rec_left: '{n} left',
+      rec_start: 'Record', rec_stop: 'Stop recording', rec_again: 'Record again', rec_del: 'Delete', rec_file: 'Choose file', rec_nomic: 'Microphone not allowed',
+      rec_export: 'Save recordings as a file', rec_import: 'Load recordings from a file', rec_exported: '{n} recordings saved.', rec_imported: '{n} recordings loaded.', rec_bad: 'The file could not be read.',
       kh_title: 'Khatm', kh_pages: '{n} of {m} pages read', kh_today: 'Today: {n} of {m} pages',
       kh_until: 'Goal by {d} · {n} days left', kh_none: 'No goal yet. Choose in how many days you want to read the whole Quran.',
       kh_goal: 'Goal: whole Quran in', kh_days: '{n} days', kh_count: 'Completed khatms: {n}',
@@ -412,6 +445,17 @@
       teacher: 'Tip from the book: also practise the pronunciation with someone who masters it.'
     },
     ar: {
+      q_name: 'اسم الحرف', q_name_s: 'اضغط لسماع الاسم.',
+      q_short: 'بالحركات الثلاث', q_short_s: 'الفتحة والكسرة والضمة.',
+      q_tanwin: 'التنوين', q_tanwin_s: 'علامتان: يُنطق نون في الآخر.',
+      q_long: 'المد', q_long_s: 'تُمد الحركة حركتين.',
+      q_sukun: 'السكون', q_sukun_s: 'الحرف الساكن يُوصل بالحركة قبله.',
+      q_shadda: 'الشدة', q_shadda_s: 'يُقرأ الحرف مرتين: ساكنًا ثم متحركًا.',
+      q_audio_note: 'إذا لم يوجد تسجيل للمقطع بعد، تسمع كلمة من القرآن فيها هذا المقطع (الحصري). الكلمة مكتوبة تحت البطاقة.',
+      rec_title: 'التسجيلات', rec_intro: 'هنا يمكن للمعلم أن يسجل كل مقطع مرة واحدة، فتشغّل كل بطاقة هذا المقطع بعينه.',
+      rec_mode: 'وضع التسجيل (للمعلم)', rec_count: 'سُجّل {n} من {m} مقطعًا', rec_missing: 'حسب الحروف', rec_left: 'بقي {n}',
+      rec_start: 'سجّل', rec_stop: 'أوقف التسجيل', rec_again: 'سجّل من جديد', rec_del: 'احذف', rec_file: 'اختر ملفًا', rec_nomic: 'الميكروفون غير مسموح',
+      rec_export: 'احفظ التسجيلات في ملف', rec_import: 'حمّل التسجيلات من ملف', rec_exported: 'حُفظ {n} تسجيلًا.', rec_imported: 'حُمّل {n} تسجيلًا.', rec_bad: 'تعذّرت قراءة الملف.',
       kh_title: 'الختمة', kh_pages: 'قُرئت {n} من {m} صفحة', kh_today: 'اليوم: {n} من {m} صفحات',
       kh_until: 'الهدف حتى {d} · بقي {n} يومًا', kh_none: 'لا هدف بعد. اختر في كم يومًا تريد قراءة القرآن كاملًا.',
       kh_goal: 'الهدف: القرآن كاملًا في', kh_days: '{n} يومًا', kh_count: 'الختمات المكتملة: {n}',
@@ -587,6 +631,7 @@
 
   // Wiedergabe-Elemente: {w} = Einzelwort (Wort-Audio), {seg:{s,v,p1,p2}} = Abschnitt aus der Rezitation
   async function playItem(it, run) {
+    if (it.url) return playOnce(it.url, null, null, run);
     if (it.w) return playOnce(WBW[0] + it.w.a, null, null, run, WBW[1] + it.w.a);
     const { s, v, p1, p2, rec } = it.seg;
     const tl = await timeline(rec || 12, s);
@@ -904,7 +949,8 @@
     ctx.view.innerHTML = `<div class="lernen"><p class="lernen-sub">${E(T('lv' + lv + '_s'))}</p>
       <div class="${lv === 1 ? 'lernen-grid' : 'lernen-list'}">${ls.map(x => x.kind === 'letter'
         ? `<a class="lernen-tile${isDone(x.id) ? ' done' : ''}" href="#lernen-l-${x.id}"><span lang="ar">${LETTERS[x.li].c}</span><small>${E(letterName(LETTERS[x.li]))}</small></a>`
-        : `<a class="lernen-row${isDone(x.id) ? ' done' : ''}" href="#lernen-l-${x.id}"><span class="lernen-check">${isDone(x.id) ? IC_CHECK : ''}</span><b>${E(T(x.id))}</b><span class="lernen-chev">›</span></a>`).join('')}</div></div>`;
+        : `<a class="lernen-row${isDone(x.id) ? ' done' : ''}" href="#lernen-l-${x.id}"><span class="lernen-check">${isDone(x.id) ? IC_CHECK : ''}</span><b>${E(T(x.id))}</b><span class="lernen-chev">›</span></a>`).join('')}</div>
+      ${lv === 1 ? `<p class="lernen-links"><a href="#lernen-aufnahmen">${E(T('rec_title'))}</a></p>` : ''}</div>`;
   }
 
   async function viewSurahList(ctx, lv) {
@@ -1004,55 +1050,6 @@
   function formsOf(c, rightOnly) {
     return [c, rightOnly ? c : c + ZWJ, rightOnly ? ZWJ + c : ZWJ + c + ZWJ, ZWJ + c];
   }
-  function viewLetter(ctx, x) {
-    const v = ctx.view, l = LETTERS[x.li], lang = L();
-    const fm = formsOf(l.c, l.r);
-    const syl = syllables(l);
-    const vowelsMarks = ['\u064E', '\u0650', '\u064F'];
-    const desc = lang === 'sq' ? (l.sq_n || '') : lang === 'de' ? l.de_d + (l.de_n ? ' ' + l.de_n : '') : l.en_d + (l.en_n ? ' ' + l.en_n : '');
-    const extra = [];
-    if (x.li === 0) extra.push('forms');
-    if (l.r && l.alif) extra.push('rightonly');
-    if (l.h) extra.push('heavy');
-    const base = l.alif ? 'أ' : l.c;
-    v.innerHTML = `<div class="lernen">
-      <div class="lernen-letter"><span class="lernen-huge" lang="ar">${l.c}</span>
-        <div><b class="lernen-lname">${E(letterName(l))}</b><span class="lernen-lsound">${E(letterSound(l))}</span>
-        ${lang !== 'sq' ? `<span class="lernen-ipa">[${E(l.ipa)}]</span>` : ''}
-        ${l.h ? `<span class="lernen-badge">${E(T('heavy_badge'))}</span>` : ''}${l.r ? `<span class="lernen-badge alt">${E(T('right_badge'))}</span>` : ''}</div></div>
-      ${desc ? `<div class="lernen-text"><p dir="auto"><b>${E(T('sound'))}:</b> ${E(desc)}</p>${lang === 'en' ? `<p class="lernen-src">${E(T('ai_note'))}</p>` : ''}<p class="lernen-src">${E(T('source'))}: ${E((lang === 'sq' ? BOOK.sq : BOOK.de).a)}, «${E((lang === 'sq' ? BOOK.sq : BOOK.de).t)}»</p></div>` : ''}
-      <h3>${E(T('forms'))}</h3>
-      <div class="lernen-forms" dir="rtl">${fm.map((f, i) => `<div class="lernen-form"><span lang="ar">${f}</span><small>${E(T(['f_iso', 'f_ini', 'f_med', 'f_fin'][i]))}</small></div>`).join('')}</div>
-      <h3>${E(T('with_vowels'))}</h3>
-      <div class="lernen-syl" dir="rtl">${[0, 1, 2].map(i => `<button class="lernen-sylbox" data-sy="${i}"><span lang="ar">${base}${vowelsMarks[i]}</span><small dir="ltr">${E(syl[i])}</small></button>`).join('')}</div>
-      <div class="lernen-ex"></div>
-      ${extra.map(k => bookHTML(k)).join('')}
-      ${controlsHTML(true)}
-      <p>${offlineBtn()}</p>
-      ${lessonNav(x)}</div>`;
-    bindPage(v);
-    const box = v.querySelector('.lernen-ex');
-    withCorpus(box, W => {
-      const ex = letterExamples(W, l);
-      const all = [];
-      const sylIdx = [-1, -1, -1];
-      let h = `<h3>${E(T('examples'))}</h3><div class="lernen-words">`;
-      ex.syl.forEach((w, i) => { if (w) { all.push({ w }); sylIdx[i] = ITEMS.length; h += itemHTML({ w }, true); } });
-      h += `</div><h3>${E(T('in_word'))}</h3>`;
-      const labs = ['f_ini', 'f_med', 'f_fin'];
-      ex.pos.forEach((ws, i) => { if (!ws.length) return; h += `<h4>${E(T(labs[i]))}</h4><div class="lernen-words">${ws.map(w => (all.push({ w }), itemHTML({ w }))).join('')}</div>`; });
-      box.innerHTML = h;
-      // Silben-Kacheln spielen das passende Koranwort ab
-      v.querySelectorAll('[data-sy]').forEach(b => {
-        const i = +b.dataset.sy, idx = sylIdx[i];
-        if (idx < 0) { b.disabled = true; return; }
-        b.dataset.say = String(idx);
-      });
-      bindItems(v);
-      v.querySelector('[data-off]').onclick = async e => saveOffline(e.currentTarget, await itemUrls(all));
-    });
-  }
-
   function viewSimilar(ctx, x) {
     const v = ctx.view;
     v.innerHTML = `<div class="lernen">${bookHTML('similar')}<div class="lernen-ex"></div>${controlsHTML(true)}<p>${offlineBtn()}</p>${lessonNav(x)}</div>`;
@@ -1206,6 +1203,7 @@
     C = ctx;
     el.innerHTML = `<fieldset><legend>${E(T('set_title'))}</legend>
       <p><a href="#lernen-quellen">${E(T('sources'))}</a></p>
+      <p><a href="#lernen-aufnahmen">${E(T('rec_title'))}</a></p>
       <button class="btn ghost" data-reset>${E(T('reset'))}</button></fieldset>`;
     el.querySelector('[data-reset]').onclick = () => { if (confirm(T('reset_q'))) { sv('done', {}); sv('last', null); sv('pos', {}); } };
   }
@@ -1362,6 +1360,194 @@
     v.querySelector('[data-off]').onclick = async e => { const urls = []; try { urls.push((await timeline(recF, s)).url); } catch {} saveOffline(e.currentTarget, urls); };
   }
 
+  // ---------- Buchstabe für Buchstabe mit allen Varianten (Aufbau wie eine Qaida) ----------
+  // Jede Kachel hat einen Ton. Reihenfolge der Tonquellen:
+  //   1. eigene Aufnahme auf diesem Gerät (Aufnahme-Modus, IndexedDB)
+  //   2. mitgelieferte Aufnahme (modules/lernen/audio/index.json, z. B. vom Lehrer eingesprochen)
+  //   3. ein echtes Koranwort mit dieser Silbe (Quran.com Wort-Audio, Husary), das Wort steht dann unter der Kachel.
+  const AR_NAME = { 'ا': 'أَلِف', 'ب': 'بَاء', 'ت': 'تَاء', 'ث': 'ثَاء', 'ج': 'جِيم', 'ح': 'حَاء', 'خ': 'خَاء', 'د': 'دَال', 'ذ': 'ذَال', 'ر': 'رَاء',
+    'ز': 'زَاي', 'س': 'سِين', 'ش': 'شِين', 'ص': 'صَاد', 'ض': 'ضَاد', 'ط': 'طَاء', 'ظ': 'ظَاء', 'ع': 'عَين', 'غ': 'غَين', 'ف': 'فَاء',
+    'ق': 'قَاف', 'ك': 'كَاف', 'ل': 'لَام', 'م': 'مِيم', 'ن': 'نُون', 'ه': 'هَاء', 'و': 'وَاو', 'ي': 'يَاء' };
+  const FA = '\u064E', KA = '\u0650', DA = '\u064F', SU = '\u0652', SH = '\u0651', FT = '\u064B', KT = '\u064D', DT = '\u064C';
+  const MAC = { a: 'ā', e: 'ē', 'ä': 'ǟ', i: 'ī', u: 'ū', 'Ӑ': 'Ā', 'Ĭ': 'Ī', 'Ŭ': 'Ū', A: 'Ā', E: 'Ē', 'Ä': 'Ǟ', I: 'Ī', U: 'Ū' };
+  const SECS = ['name', 'short', 'tanwin', 'long', 'sukun', 'shadda'];
+
+  // Kacheln eines Buchstabens: Text (Arabisch), Lesehilfe (Umschrift wie im Buch), Art (für das Koranwort-Beispiel)
+  function variants(l) {
+    const c = l.c, syl = syllables(l);
+    let cons = l.alif ? '' : syl[1].slice(0, -1);
+    let vw = syl.map(s => s.slice(cons.length)); // [a, i, u] in der Schreibweise des Buches
+    if (c === 'ع') { cons = 'ʿ'; vw = ['a', 'i', 'u']; }
+    const low = s => s.toLowerCase();
+    const S = [{ id: 'name', tiles: [{ t: AR_NAME[c], lab: letterName(l), k: { kind: 'name' } }] }];
+    if (l.alif) {
+      S.push({ id: 'short', tiles: [['أ' + FA, 'a'], ['إ' + KA, 'i'], ['أ' + DA, 'u']].map(([t, v], i) => ({ t, lab: syl[i], k: { kind: 'short', v } })) });
+      S.push({ id: 'long', tiles: [['آ', 'a'], ['إ' + KA + 'ي', 'i'], ['أ' + DA + 'و', 'u']].map(([t, v], i) => ({ t, lab: MAC[vw[i]] || vw[i], k: { kind: 'long', v } })) });
+      return S;
+    }
+    const VV = ['a', 'i', 'u'];
+    S.push({ id: 'short', tiles: [FA, KA, DA].map((m, i) => ({ t: c + m, lab: syl[i], k: { kind: 'short', v: VV[i] } })) });
+    S.push({ id: 'tanwin', tiles: [[c + FT + (c === 'ة' ? '' : 'ا'), 'an'], [c + KT, 'in'], [c + DT, 'un']].map(([t, v], i) => ({ t, lab: syl[i] + 'n', k: { kind: 'tanwin', v } })) });
+    S.push({ id: 'long', tiles: [[c + FA + 'ا'], [c + KA + 'ي'], [c + DA + 'و']].map(([t], i) => ({ t, lab: cons + (MAC[vw[i]] || vw[i]), k: { kind: 'long', v: VV[i] } })) });
+    S.push({ id: 'sukun', tiles: [['أ' + FA], ['إ' + KA], ['أ' + DA]].map(([h], i) => ({ t: h + c + SU, lab: vw[i].toUpperCase() + low(cons), k: { kind: 'sukun', v: VV[i] } })) });
+    S.push({ id: 'shadda', tiles: [FA, KA, DA].map((m, i) => ({ t: 'أ' + FA + c + SH + m, lab: vw[0].toUpperCase() + low(cons) + low(cons) + vw[i], k: { kind: 'shadda', v: VV[i] } })) });
+    return S;
+  }
+
+  // passendes Koranwort für eine Kachel (aus den kurzen Suren)
+  function tileWord(W, l, k, seen) {
+    const c = l.c, is = y => (l.alif ? /[أإآا]/.test(y.b) : nb(y) === c) && y.b !== 'ٱ';
+    const MADD = { a: 'ا', i: /[يى]/, u: 'و' };
+    const test = {
+      short: w => is(w.u[0]) && vow(w.u[0]) === k.v && !shad(w.u[0]) && !tanw(w.u[0]),
+      tanwin: w => { for (let i = w.u.length - 1; i >= 0; i--) { const y = w.u[i]; if (tanw(y)) return is(y) && tanw(y) === k.v; if (voiced(y)) return false; } return false; },
+      long: w => l.alif ? (k.v === 'a' ? w.u.some(y => y.b === 'آ') : w.u.some((y, i) => /[أإ]/.test(y.b) && vow(y) === k.v && w.u[i + 1] && (k.v === 'i' ? /[يى]/.test(w.u[i + 1].b) : w.u[i + 1].b === 'و') && !voiced(w.u[i + 1])))
+        : w.u.some((y, i) => is(y) && vow(y) === k.v && !shad(y) && w.u[i + 1] && !voiced(w.u[i + 1]) && (k.v === 'i' ? MADD.i.test(w.u[i + 1].b) : w.u[i + 1].b === MADD[k.v])),
+      sukun: w => w.u.some((y, i) => i > 0 && is(y) && suk(y) && vow(w.u[i - 1]) === k.v),
+      shadda: w => w.u.some(y => is(y) && shad(y) && vow(y) === k.v)
+    }[k.kind];
+    return test ? (pick(W, test, 1, seen)[0] || null) : null;
+  }
+
+  // --- eigene Aufnahmen (IndexedDB) ---
+  const recKey = t => String(t).normalize('NFC');
+  let dbP = null;
+  function db() {
+    if (!dbP) dbP = new Promise((res, rej) => { const r = indexedDB.open('sakina-lernen', 1); r.onupgradeneeded = () => r.result.createObjectStore('rec'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }).catch(e => { dbP = null; throw e; });
+    return dbP;
+  }
+  async function idb(mode, fn) { const d = await db(); return new Promise((res, rej) => { const tx = d.transaction('rec', mode); const st = tx.objectStore('rec'); const r = fn(st); tx.oncomplete = () => res(r && r.result); tx.onerror = () => rej(tx.error); }); }
+  const recGet = k => idb('readonly', s => s.get(recKey(k))).catch(() => null);
+  const recPut = (k, blob) => idb('readwrite', s => s.put(blob, recKey(k)));
+  const recDel = k => idb('readwrite', s => s.delete(recKey(k)));
+  const recKeys = () => idb('readonly', s => s.getAllKeys()).catch(() => []);
+  let bundledP = null; // mitgelieferte Aufnahmen
+  const bundled = () => bundledP || (bundledP = fetch(`modules/${ID}/audio/index.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})));
+  const urlCache = new Map();
+  async function tileUrl(t) {
+    const b = await recGet(t);
+    if (b) { const old = urlCache.get(t); if (old && old.b === b.size) return old.u; const u = URL.createObjectURL(b); urlCache.set(t, { b: b.size, u }); return u; }
+    const m = await bundled(); const f = m[recKey(t)];
+    return f ? `modules/${ID}/audio/${f}` : null;
+  }
+  const recMode = () => !!st('recMode', false);
+
+  // Aufnahme starten/stoppen (MediaRecorder, iPhone: audio/mp4)
+  let REC = null;
+  async function toggleRecord(btn, t, done) {
+    if (REC) { const r = REC; REC = null; r.stop(); return; }
+    stopAudio();
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { btn.textContent = T('rec_nomic'); return; }
+    const type = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(x => window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x)) || '';
+    const mr = new MediaRecorder(stream, type ? { mimeType: type } : undefined), parts = [];
+    mr.ondataavailable = e => e.data && e.data.size && parts.push(e.data);
+    mr.onstop = async () => { stream.getTracks().forEach(x => x.stop()); btn.classList.remove('on'); const blob = new Blob(parts, { type: mr.mimeType || type || 'audio/mp4' }); if (blob.size > 800) await recPut(t, blob); done && done(); };
+    REC = mr; mr.start(); btn.classList.add('on'); btn.textContent = T('rec_stop');
+  }
+
+  function tileHTML(tile, i) {
+    return `<div class="lernen-qt" data-qi="${i}"><button class="lernen-qbtn" data-qp="${i}"><span lang="ar" dir="rtl">${E(tile.t)}</span><small dir="ltr">${E(tile.lab)}</small><em class="lernen-qsrc" lang="ar" dir="rtl"></em></button>${recMode() ? `<div class="lernen-qrec"><button class="lernen-btn sm" data-qr="${i}">${E(T('rec_start'))}</button><label class="lernen-btn sm ghost">${E(T('rec_file'))}<input type="file" accept="audio/*" data-qf="${i}" hidden></label><button class="lernen-btn sm ghost" data-qd="${i}" hidden>${E(T('rec_del'))}</button></div>` : ''}</div>`;
+  }
+
+  function viewLetter(ctx, x) {
+    const v = ctx.view, l = LETTERS[x.li], lang = L();
+    const fm = formsOf(l.c, l.r);
+    const desc = lang === 'sq' ? (l.sq_n || '') : lang === 'de' ? l.de_d + (l.de_n ? ' ' + l.de_n : '') : l.en_d + (l.en_n ? ' ' + l.en_n : '');
+    const extra = [];
+    if (x.li === 0) extra.push('forms');
+    if (l.r && l.alif) extra.push('rightonly');
+    if (l.h) extra.push('heavy');
+    const secs = variants(l), tiles = [];
+    secs.forEach(s => s.tiles.forEach(t => { t.sec = s.id; tiles.push(t); }));
+    v.innerHTML = `<div class="lernen">
+      <div class="lernen-letter"><span class="lernen-huge" lang="ar">${l.c}</span>
+        <div><b class="lernen-lname">${E(letterName(l))}</b><span class="lernen-lsound">${E(letterSound(l))}</span>
+        ${lang !== 'sq' ? `<span class="lernen-ipa">[${E(l.ipa)}]</span>` : ''}
+        ${l.h ? `<span class="lernen-badge">${E(T('heavy_badge'))}</span>` : ''}${l.r ? `<span class="lernen-badge alt">${E(T('right_badge'))}</span>` : ''}</div></div>
+      ${desc ? `<div class="lernen-text"><p dir="auto"><b>${E(T('sound'))}:</b> ${E(desc)}</p>${lang === 'en' ? `<p class="lernen-src">${E(T('ai_note'))}</p>` : ''}<p class="lernen-src">${E(T('source'))}: ${E((lang === 'sq' ? BOOK.sq : BOOK.de).a)}, «${E((lang === 'sq' ? BOOK.sq : BOOK.de).t)}»</p></div>` : ''}
+      <h3>${E(T('forms'))}</h3>
+      <div class="lernen-forms" dir="rtl">${fm.map((f, i) => `<div class="lernen-form"><span lang="ar">${f}</span><small>${E(T(['f_iso', 'f_ini', 'f_med', 'f_fin'][i]))}</small></div>`).join('')}</div>
+      ${secs.map(s => `<section class="lernen-qsec" data-sec="${s.id}"><h3>${E(T('q_' + s.id))}</h3><p class="lernen-qhint">${E(T('q_' + s.id + '_s'))}</p>
+        <div class="lernen-qgrid${s.tiles.length === 1 ? ' one' : ''}" dir="rtl">${s.tiles.map(t => tileHTML(t, tiles.indexOf(t))).join('')}</div></section>`).join('')}
+      <div class="lernen-ex"></div>
+      <p class="lernen-qnote">${E(T('q_audio_note'))}</p>
+      ${extra.map(k => bookHTML(k)).join('')}
+      ${controlsHTML(true)}
+      <p>${offlineBtn()}</p>
+      ${lessonNav(x)}</div>`;
+    bindDone(v);
+    const els = i => v.querySelector(`[data-qi="${i}"]`);
+    // Tonquelle je Kachel bestimmen
+    const src = tiles.map(() => null);
+    const refresh = async i => {
+      const t = tiles[i], u = await tileUrl(t.t), box = els(i); if (!box) return;
+      src[i] = u ? { url: u } : (t.word ? { w: t.word } : null);
+      box.classList.toggle('own', !!u); box.classList.toggle('mute', !src[i]);
+      box.querySelector('.lernen-qsrc').textContent = !u && t.word ? t.word.t : '';
+      const d = box.querySelector('[data-qd]'); if (d) d.hidden = !(await recGet(t.t));
+      const r = box.querySelector('[data-qr]'); if (r && !REC) r.textContent = T(d && !d.hidden ? 'rec_again' : 'rec_start');
+    };
+    const refreshAll = () => Promise.all(tiles.map((_, i) => refresh(i)));
+    refreshAll();
+    const box = v.querySelector('.lernen-ex');
+    withCorpus(box, W => {
+      box.innerHTML = '';
+      const seen = new Set();
+      tiles.forEach(t => { if (t.k.kind !== 'name') t.word = tileWord(W, l, t.k, seen); });
+      refreshAll();
+      v.querySelector('[data-off]').onclick = async e => saveOffline(e.currentTarget, await itemUrls(tiles.filter(t => t.word).map(t => ({ w: t.word }))));
+    });
+    const mark = el => { v.querySelectorAll('.lernen-qt.on').forEach(b => b.classList.remove('on')); if (el) { el.classList.add('on'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } };
+    const item = i => src[i] && (src[i].url ? { url: src[i].url } : { w: src[i].w });
+    v.querySelectorAll('[data-qp]').forEach(b => b.onclick = () => { const i = +b.dataset.qp, it = item(i); if (it) runSeq([it], k => mark(k < 0 ? null : els(i))); });
+    bindControls(v, allBtn => {
+      if (allBtn.classList.contains('on')) { stopAudio(); return; }
+      const seq = tiles.map((_, i) => i).filter(i => item(i));
+      if (!seq.length) return;
+      label(allBtn, true);
+      runSeq(seq.map(item), k => mark(k < 0 ? null : els(seq[k])), { onStop: () => label(allBtn, false) });
+    });
+    v.querySelectorAll('[data-qr]').forEach(b => b.onclick = () => { const i = +b.dataset.qr; toggleRecord(b, tiles[i].t, () => refresh(i)); });
+    v.querySelectorAll('[data-qf]').forEach(inp => inp.onchange = async () => { const i = +inp.dataset.qf, f = inp.files[0]; if (f) { await recPut(tiles[i].t, f); refresh(i); } });
+    v.querySelectorAll('[data-qd]').forEach(b => b.onclick = async () => { const i = +b.dataset.qd; await recDel(tiles[i].t); refresh(i); });
+  }
+
+  // Übersicht aller Aufnahmen: Fortschritt, Export und Import (Aufnahmen vom Lehrer-Handy auf das iPad bringen)
+  const ALL_TILES = () => LETTERS.flatMap(l => variants(l).flatMap(s => s.tiles.map(t => ({ t: t.t, l }))));
+  async function viewRec(ctx) {
+    C = ctx; stopAudio();
+    ctx.setHeader(T('rec_title'), 'lernen');
+    const v = ctx.view, all = ALL_TILES(), have = new Set((await recKeys()).map(String));
+    const missing = all.filter(x => !have.has(recKey(x.t)));
+    v.innerHTML = `<div class="lernen"><p class="lernen-sub">${E(T('rec_intro'))}</p>
+      <label class="check lernen-recmode"><input type="checkbox" data-rm${recMode() ? ' checked' : ''}> ${E(T('rec_mode'))}</label>
+      <p class="lernen-khbig">${E(T('rec_count').replace('{n}', all.length - missing.length).replace('{m}', all.length))}</p>
+      <span class="lernen-progress"><i style="width:${Math.round((all.length - missing.length) / all.length * 100)}%"></i></span>
+      <div class="lernen-recact"><button class="lernen-btn" data-exp>${E(T('rec_export'))}</button>
+        <label class="lernen-btn">${E(T('rec_import'))}<input type="file" accept="application/json,.json" data-imp hidden></label></div>
+      <p class="lernen-khsmall" data-msg></p>
+      <h3>${E(T('rec_missing'))}</h3>
+      <div class="lernen-list">${LETTERS.map((l, li) => { const n = missing.filter(x => x.l === l).length; return `<a class="lernen-row${n ? '' : ' done'}" href="#lernen-l-L${li}"><span class="lernen-check" lang="ar">${n ? l.c : IC_CHECK}</span><b>${E(letterName(l))}</b><small>${n ? E(T('rec_left').replace('{n}', n)) : ''}</small><span class="lernen-chev">›</span></a>`; }).join('')}</div></div>`;
+    const msg = v.querySelector('[data-msg]');
+    v.querySelector('[data-rm]').onchange = e => sv('recMode', e.target.checked);
+    v.querySelector('[data-exp]').onclick = async () => {
+      const keys = await recKeys(), out = {};
+      for (const k of keys) { const b = await recGet(k); if (b) out[k] = await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(b); }); }
+      const blob = new Blob([JSON.stringify({ sakina: 'lernen-aufnahmen', v: 1, items: out })], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'sakina-lernen-aufnahmen.json'; document.body.appendChild(a); a.click(); a.remove();
+      msg.textContent = T('rec_exported').replace('{n}', keys.length);
+    };
+    v.querySelector('[data-imp]').onchange = async e => {
+      const f = e.target.files[0]; if (!f) return;
+      try {
+        const d = JSON.parse(await f.text()); let n = 0;
+        for (const [k, u] of Object.entries(d.items || {})) { const b = await (await fetch(u)).blob(); await recPut(k, b); n++; }
+        msg.textContent = T('rec_imported').replace('{n}', n); setTimeout(() => viewRec(ctx), 1200);
+      } catch { msg.textContent = T('rec_bad'); }
+    };
+  }
+
   // ---------- Registrierung ----------
   const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6M8 12h4"/><path d="M18 19h2"/></svg>';
   Sakina.register({
@@ -1374,6 +1560,7 @@
       'lernen-wort': (ctx, a) => viewRead(ctx, a, 'wort'),
       'lernen-aya': (ctx, a) => viewRead(ctx, a, 'aya'),
       'lernen-fluss': (ctx, a) => viewFlow(ctx, a),
+      'lernen-aufnahmen': ctx => viewRec(ctx),
       'lernen-quellen': ctx => viewSources(ctx)
     },
     menu: [{ route: 'lernen', icon: ICON, label: 'lernen_title' }],
