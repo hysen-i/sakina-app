@@ -277,7 +277,7 @@
       rec_title: 'Incizimet', rec_intro: 'Këtu mund të incizojë mësuesi çdo rrokje një herë. Ose zgjidhni një skedar zanor nga pajisja. Incizimet mbeten vetëm në këtë pajisje.',
       rec_mode: 'Modaliteti i incizimit (për mësuesin)', rec_count: '{n} nga {m} rrokje të incizuara', rec_missing: 'Sipas shkronjave', rec_left: 'mungojnë {n}',
       rec_start: 'Inçizo', rec_stop: 'Ndalo incizimin', rec_again: 'Inçizo përsëri', rec_del: 'Fshi', rec_file: 'Zgjidh skedar', rec_nomic: 'Mikrofoni nuk u lejua',
-      rec_export: 'Ruaj incizimet si skedar', rec_import: 'Ngarko incizimet nga skedari', rec_exported: '{n} incizime u ruajtën.', rec_imported: '{n} incizime u ngarkuan.', rec_bad: 'Skedari nuk mund të lexohej.',
+      rec_export: 'Ruaj incizimet si skedar', rec_import: 'Ngarko incizimet nga skedari', rec_exported: '{n} incizime u ruajtën.', rec_imported: '{n} incizime u ngarkuan.', rec_bad: 'Skedari nuk mund të lexohej.', rec_unsupported: 'Ky shfletues nuk mund të incizojë.', rec_save_fail: 'Incizimi nuk u ruajt dot (hapësira plot?).', rec_imp_preview: 'Në skedar: {n} incizime të reja, {m} ekzistojnë tashmë në këtë pajisje, {x} u kapërcyen (të panjohura ose jo audio).', rec_imp_add: 'Shto vetëm të rejat', rec_imp_replace: 'Shto dhe zëvendëso ekzistueset', rec_imp_none: 'asnjë incizim i vlefshëm', cancel: 'Anulo',
       kh_title: 'Hatmja', kh_pages: '{n} nga {m} faqe të lexuara', kh_today: 'Sot: {n} nga {m} faqe',
       kh_until: 'Synimi deri më {d} · edhe {n} ditë', kh_none: 'Ende pa synim. Zgjidh për sa ditë dëshiron ta lexosh gjithë Kuranin.',
       kh_goal: 'Synimi: gjithë Kurani brenda', kh_days: '{n} ditë', kh_count: 'Hatme të përfunduara: {n}',
@@ -339,7 +339,7 @@
       rec_title: 'Aufnahmen', rec_intro: 'Hier kann ein Lehrer jede Silbe einmal einsprechen. Oder ihr wählt eine Tondatei vom Gerät. Die Aufnahmen bleiben nur auf diesem Gerät.',
       rec_mode: 'Aufnahme-Modus (für den Lehrer)', rec_count: '{n} von {m} Silben aufgenommen', rec_missing: 'Nach Buchstaben', rec_left: 'noch {n}',
       rec_start: 'Aufnehmen', rec_stop: 'Aufnahme beenden', rec_again: 'Neu aufnehmen', rec_del: 'Löschen', rec_file: 'Datei wählen', rec_nomic: 'Mikrofon nicht erlaubt',
-      rec_export: 'Aufnahmen als Datei sichern', rec_import: 'Aufnahmen aus Datei laden', rec_exported: '{n} Aufnahmen gesichert.', rec_imported: '{n} Aufnahmen geladen.', rec_bad: 'Die Datei konnte nicht gelesen werden.',
+      rec_export: 'Aufnahmen als Datei sichern', rec_import: 'Aufnahmen aus Datei laden', rec_exported: '{n} Aufnahmen gesichert.', rec_imported: '{n} Aufnahmen geladen.', rec_bad: 'Die Datei konnte nicht gelesen werden.', rec_unsupported: 'Dieser Browser kann nicht aufnehmen.', rec_save_fail: 'Die Aufnahme konnte nicht gespeichert werden (Speicher voll?).', rec_imp_preview: 'In der Datei: {n} neue Aufnahmen, {m} gibt es auf diesem Gerät schon, {x} übersprungen (unbekannt oder kein Audio).', rec_imp_add: 'Nur neue übernehmen', rec_imp_replace: 'Übernehmen und vorhandene ersetzen', rec_imp_none: 'keine gültige Aufnahme', cancel: 'Abbrechen',
       kh_title: 'Hatme', kh_pages: '{n} von {m} Seiten gelesen', kh_today: 'Heute: {n} von {m} Seiten',
       kh_until: 'Ziel bis {d} · noch {n} Tage', kh_none: 'Noch kein Ziel. Wähle, in wie vielen Tagen du den ganzen Koran lesen möchtest.',
       kh_goal: 'Ziel: ganzer Koran in', kh_days: '{n} Tagen', kh_count: 'Abgeschlossene Hatme: {n}',
@@ -401,7 +401,7 @@
       rec_title: 'Recordings', rec_intro: 'Here a teacher can record each syllable once. Or choose an audio file from the device. Recordings stay on this device only.',
       rec_mode: 'Recording mode (for the teacher)', rec_count: '{n} of {m} syllables recorded', rec_missing: 'By letter', rec_left: '{n} left',
       rec_start: 'Record', rec_stop: 'Stop recording', rec_again: 'Record again', rec_del: 'Delete', rec_file: 'Choose file', rec_nomic: 'Microphone not allowed',
-      rec_export: 'Save recordings as a file', rec_import: 'Load recordings from a file', rec_exported: '{n} recordings saved.', rec_imported: '{n} recordings loaded.', rec_bad: 'The file could not be read.',
+      rec_export: 'Save recordings as a file', rec_import: 'Load recordings from a file', rec_exported: '{n} recordings saved.', rec_imported: '{n} recordings loaded.', rec_bad: 'The file could not be read.', rec_unsupported: 'This browser cannot record.', rec_save_fail: 'The recording could not be saved (storage full?).', rec_imp_preview: 'In the file: {n} new recordings, {m} already exist on this device, {x} skipped (unknown or not audio).', rec_imp_add: 'Add new ones only', rec_imp_replace: 'Add and replace existing', rec_imp_none: 'no valid recording', cancel: 'Cancel',
       kh_title: 'Khatm', kh_pages: '{n} of {m} pages read', kh_today: 'Today: {n} of {m} pages',
       kh_until: 'Goal by {d} · {n} days left', kh_none: 'No goal yet. Choose in how many days you want to read the whole Quran.',
       kh_goal: 'Goal: whole Quran in', kh_days: '{n} days', kh_count: 'Completed khatms: {n}',
@@ -463,7 +463,7 @@
       rec_title: 'التسجيلات', rec_intro: 'هنا يمكن للمعلم أن يسجل كل مقطع مرة واحدة، فتشغّل كل بطاقة هذا المقطع بعينه.',
       rec_mode: 'وضع التسجيل (للمعلم)', rec_count: 'سُجّل {n} من {m} مقطعًا', rec_missing: 'حسب الحروف', rec_left: 'بقي {n}',
       rec_start: 'سجّل', rec_stop: 'أوقف التسجيل', rec_again: 'سجّل من جديد', rec_del: 'احذف', rec_file: 'اختر ملفًا', rec_nomic: 'الميكروفون غير مسموح',
-      rec_export: 'احفظ التسجيلات في ملف', rec_import: 'حمّل التسجيلات من ملف', rec_exported: 'حُفظ {n} تسجيلًا.', rec_imported: 'حُمّل {n} تسجيلًا.', rec_bad: 'تعذّرت قراءة الملف.',
+      rec_export: 'احفظ التسجيلات في ملف', rec_import: 'حمّل التسجيلات من ملف', rec_exported: 'حُفظ {n} تسجيلًا.', rec_imported: 'حُمّل {n} تسجيلًا.', rec_bad: 'تعذّرت قراءة الملف.', rec_unsupported: 'لا يستطيع هذا المتصفح التسجيل.', rec_save_fail: 'تعذّر حفظ التسجيل (الذاكرة ممتلئة؟).', rec_imp_preview: 'في الملف: {n} تسجيلات جديدة، {m} موجودة على هذا الجهاز، {x} تم تخطيها (غير معروفة أو ليست صوتًا).', rec_imp_add: 'أضف الجديدة فقط', rec_imp_replace: 'أضف واستبدل الموجودة', rec_imp_none: 'لا يوجد تسجيل صالح', cancel: 'إلغاء',
       kh_title: 'الختمة', kh_pages: 'قُرئت {n} من {m} صفحة', kh_today: 'اليوم: {n} من {m} صفحات',
       kh_until: 'الهدف حتى {d} · بقي {n} يومًا', kh_none: 'لا هدف بعد. اختر في كم يومًا تريد قراءة القرآن كاملًا.',
       kh_goal: 'الهدف: القرآن كاملًا في', kh_days: '{n} يومًا', kh_count: 'الختمات المكتملة: {n}',
@@ -1457,18 +1457,64 @@
 
 
   // Aufnahme starten/stoppen (MediaRecorder, iPhone: audio/mp4)
+  // Mikrofon nur nach Antippen; beim Verlassen der Seite, im Hintergrund oder bei Fehlern wird es sofort geschlossen
+  // (die Aufnahme wird dann verworfen, nichts wird gespeichert oder hochgeladen).
   let REC = null;
+  function killRec() {
+    const r = REC; REC = null; if (!r) return;
+    r.discard = true;
+    try { if (r.mr.state !== 'inactive') r.mr.stop(); } catch {}
+    r.stream.getTracks().forEach(x => x.stop());
+    r.btn.classList.remove('on'); r.btn.textContent = T('rec_start');
+  }
+  document.addEventListener('visibilitychange', () => { if (document.hidden) killRec(); });
+  addEventListener('hashchange', killRec);
   async function toggleRecord(btn, t, done) {
-    if (REC) { const r = REC; REC = null; r.stop(); return; }
+    if (REC) { const r = REC; REC = null; try { r.mr.stop(); } catch { r.stream.getTracks().forEach(x => x.stop()); } return; }
     stopAudio();
+    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { btn.textContent = T('rec_unsupported'); return; }
     let stream;
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { btn.textContent = T('rec_nomic'); return; }
-    const type = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(x => window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x)) || '';
-    const mr = new MediaRecorder(stream, type ? { mimeType: type } : undefined), parts = [];
+    if (C && C.isActive && !C.isActive()) { stream.getTracks().forEach(x => x.stop()); return; } // Seite schon verlassen
+    const type = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(x => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x)) || '';
+    let mr;
+    try { mr = new MediaRecorder(stream, type ? { mimeType: type } : undefined); } catch { stream.getTracks().forEach(x => x.stop()); btn.textContent = T('rec_unsupported'); return; }
+    const parts = [], rec = { mr, stream, btn, discard: false };
     mr.ondataavailable = e => e.data && e.data.size && parts.push(e.data);
-    mr.onstop = async () => { stream.getTracks().forEach(x => x.stop()); btn.classList.remove('on'); const blob = new Blob(parts, { type: mr.mimeType || type || 'audio/mp4' }); if (blob.size > 800) await recPut(t, blob); done && done(); };
-    REC = mr; mr.start(); btn.classList.add('on'); btn.textContent = T('rec_stop');
+    mr.onerror = () => killRec();
+    mr.onstop = async () => {
+      stream.getTracks().forEach(x => x.stop()); btn.classList.remove('on');
+      if (rec.discard) return;
+      const blob = new Blob(parts, { type: mr.mimeType || type || 'audio/mp4' });
+      if (blob.size > 800) { try { await recPut(t, blob); } catch { btn.textContent = T('rec_save_fail'); return; } }
+      done && done();
+    };
+    REC = rec;
+    try { mr.start(); } catch { killRec(); btn.textContent = T('rec_unsupported'); return; }
+    btn.classList.add('on'); btn.textContent = T('rec_stop');
   }
+
+  // Prüft eine Export-Datei vollständig, bevor etwas gespeichert wird (rein, ohne Netz). Wirft {why} bei Fehlern.
+  const IMP_MAX = 200 * 1024 * 1024, ITEM_MAX = 15 * 1024 * 1024;
+  function parseImport(text, size, known, have) {
+    const bad = why => { const e = new Error(why); e.why = why; return e; };
+    if (size > IMP_MAX) throw bad('> 200 MB');
+    let d; try { d = JSON.parse(text); } catch { throw bad('JSON'); }
+    if (!d || d.sakina !== 'lernen-aufnahmen' || d.v !== 1 || !d.items || typeof d.items !== 'object' || Array.isArray(d.items)) throw bad('Format');
+    const fresh = [], clash = []; let skipped = 0;
+    for (const [k0, u] of Object.entries(d.items)) {
+      const k = recKey(k0);
+      const m = typeof u === 'string' && /^data:(audio\/[a-z0-9.+-]+)(;[a-z0-9=.-]+)*;base64,([A-Za-z0-9+/=\s]+)$/i.exec(u);
+      if (!known.has(k) || !m) { skipped++; continue; }
+      let bin; try { bin = atob(m[3].replace(/\s/g, '')); } catch { skipped++; continue; }
+      if (bin.length < 800 || bin.length > ITEM_MAX) { skipped++; continue; }
+      const arr = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      (have.has(k) ? clash : fresh).push([k, new Blob([arr], { type: m[1] })]);
+    }
+    if (!fresh.length && !clash.length) throw bad(T('rec_imp_none'));
+    return { fresh, clash, skipped };
+  }
+  window.__sakinaLernenTest = Object.assign(window.__sakinaLernenTest || {}, { parseImport });
 
   function tileHTML(tile, i) {
     return `<div class="lernen-qt" data-qi="${i}"><button class="lernen-qbtn" data-qp="${i}"><span lang="ar" dir="rtl">${E(tile.t)}</span><small dir="ltr">${E(tile.lab)}</small><em class="lernen-qsrc" lang="ar" dir="rtl"></em></button>${recMode() ? `<div class="lernen-qrec"><button class="lernen-btn sm" data-qr="${i}">${E(T('rec_start'))}</button><label class="lernen-btn sm ghost">${E(T('rec_file'))}<input type="file" accept="audio/*" data-qf="${i}" hidden></label><button class="lernen-btn sm ghost" data-qd="${i}" hidden>${E(T('rec_del'))}</button></div>` : ''}</div>`;
@@ -1565,13 +1611,24 @@
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'sakina-lernen-aufnahmen.json'; document.body.appendChild(a); a.click(); a.remove();
       msg.textContent = T('rec_exported').replace('{n}', keys.length);
     };
+    // Import: nur eine lokale Sakina-Datei; alles wird zuerst geprüft (Format, bekannte Kacheln, echte Audiodaten, Grösse),
+    // keine Abrufe fremder Adressen. Vorhandene Aufnahmen bleiben, ausser man wählt ausdrücklich «ersetzen». Gespeichert wird in einem Schritt.
     v.querySelector('[data-imp]').onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      try {
-        const d = JSON.parse(await f.text()); let n = 0;
-        for (const [k, u] of Object.entries(d.items || {})) { const b = await (await fetch(u)).blob(); await recPut(k, b); n++; }
-        msg.textContent = T('rec_imported').replace('{n}', n); setTimeout(() => viewRec(ctx), 1200);
-      } catch { msg.textContent = T('rec_bad'); }
+      const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+      let plan;
+      try { plan = parseImport(await f.text(), f.size, new Set(all.map(x => recKey(x.t))), have); }
+      catch (err) { msg.textContent = T('rec_bad') + (err && err.why ? ' (' + err.why + ')' : ''); return; }
+      msg.innerHTML = `${E(T('rec_imp_preview').replace('{n}', plan.fresh.length).replace('{m}', plan.clash.length).replace('{x}', plan.skipped))}
+        <span class="lernen-recact"><button class="lernen-btn" data-impok>${E(T('rec_imp_add'))}</button>${plan.clash.length ? `<button class="lernen-btn ghost" data-imprep>${E(T('rec_imp_replace'))}</button>` : ''}<button class="lernen-btn ghost" data-impno>${E(T('cancel'))}</button></span>`;
+      const go = async (replace) => {
+        const items = replace ? plan.fresh.concat(plan.clash) : plan.fresh;
+        try { await idb('readwrite', st => { items.forEach(([k, b]) => st.put(b, recKey(k))); }); }
+        catch { msg.textContent = T('rec_save_fail'); return; }
+        msg.textContent = T('rec_imported').replace('{n}', items.length); setTimeout(() => { if (!ctx.isActive || ctx.isActive()) viewRec(ctx); }, 1200);
+      };
+      msg.querySelector('[data-impok]').onclick = () => go(false);
+      const rp = msg.querySelector('[data-imprep]'); if (rp) rp.onclick = () => go(true);
+      msg.querySelector('[data-impno]').onclick = () => { msg.textContent = ''; };
     };
   }
   // ---------- Kurs von quranlesenlernen.de (Ferhat Fidan) ----------
