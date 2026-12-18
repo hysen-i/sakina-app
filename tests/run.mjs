@@ -1,5 +1,5 @@
-// Browser-Tests (Audit T06, T07, T12, T18 teilweise). Aufruf: node run.mjs <url-neu> [<url-alt>]
-import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('/opt/node-tools/node_modules/playwright/index.js'); import assert from 'node:assert/strict'; import { routeApi } from './fixtures.mjs';
+// Browser-Tests (Audit T03, T05, T06, T07, T12, T18 teilweise). Aufruf: node run.mjs <url-neu> [<url-alt>]
+import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || 'playwright'); import assert from 'node:assert/strict'; import { routeApi } from './fixtures.mjs';
 const [NEW, OLD] = process.argv.slice(2);
 const browser = await chromium.launch();
 const results = [];
@@ -100,6 +100,75 @@ await test('T18 20 schnelle Routenwechsel ohne JS-Fehler', async () => {
   await page.waitForTimeout(1500);
   assert.deepEqual(errors, []);
   assert.equal(await page.locator('#view > .vpage').count(), 1);
+  await ctx.close();
+});
+
+await test('T03 Lernkurs V2: Abhängigkeitstest (keine Abfrage vor Einführung, 28 Buchstaben)', async () => {
+  const { page, ctx } = await fresh(NEW);
+  const errs = await page.evaluate(() => window.__sakinaLernenTest.v2.validate());
+  assert.deepEqual(errs, []);
+  const n = await page.evaluate(() => window.__sakinaLernenTest.v2.PATH.length);
+  assert.equal(n, 1 + 28 * 3 + 9 + 2);
+  await ctx.close();
+});
+await test('T03 Lernkurs V2: Neuinstallation -> Jetzt beginnen -> Leserichtung -> Bāʾ, keine Frage zuerst; Gruppe 1 erst nach allen drei Buchstaben', async () => {
+  const { page, ctx, errors } = await fresh(NEW);
+  await page.evaluate(() => location.hash = 'lernen-v2'); await page.waitForSelector('.lv2-hero');
+  assert.match(await page.locator('.lv2-hero').innerText(), /Jetzt beginnen/);
+  await page.click('.lv2-hero'); await page.waitForSelector('.lv2-dir');
+  assert.equal(await page.locator('.lv2-opt').count(), 0);
+  const seen = [];
+  for (let k = 0; k < 10; k++) {
+    await page.click('.lv2-nav .lv2-main'); await page.waitForTimeout(150);
+    const h = await page.evaluate(() => location.hash); seen.push(h);
+    if (h.includes('check')) break;
+    assert.equal(await page.locator('.lv2-opt').count(), 0, 'keine Abfrage in ' + h);
+  }
+  assert.deepEqual(seen, ['#lernen-v2-b-ba-0', '#lernen-v2-b-ba-1', '#lernen-v2-b-ba-2', '#lernen-v2-b-ta-0', '#lernen-v2-b-ta-1', '#lernen-v2-b-ta-2', '#lernen-v2-b-tha-0', '#lernen-v2-b-tha-1', '#lernen-v2-b-tha-2', '#lernen-v2-check-1']);
+  assert.equal(await page.locator('.lv2-card').count(), 3);
+  await page.click('.lv2-startq'); await page.waitForSelector('.lv2-opt');
+  const opts = await page.locator('.lv2-opt').allInnerTexts();
+  assert.deepEqual([...opts].sort(), ['ب', 'ت', 'ث'].sort());
+  // falsche Antwort: freundliche Erklärung mit dem richtigen Buchstaben gross
+  const q = await page.locator('.lv2-q').innerText();
+  const target = { 'Baa‘': 'ب', 'Taa‘': 'ت', 'Thaa‘': 'ث' }[Object.keys({ 'Baa‘': 1, 'Taa‘': 1, 'Thaa‘': 1 }).find(k => q.includes(k))];
+  const wrong = opts.find(o => o !== target);
+  await page.locator('.lv2-opt', { hasText: wrong }).click();
+  assert.equal(await page.locator('.lv2-help .lv2-big').innerText(), target);
+  await page.locator('.lv2-opt', { hasText: target }).click();
+  assert.match(await page.locator('.lv2-fb').innerText(), /Richtig/);
+  // Formen: Bāʾ hat 4, Dāl nur 2
+  await page.evaluate(() => location.hash = 'lernen-v2-b-ba-2-frei'); await page.waitForSelector('.lv2-form');
+  assert.equal(await page.locator('.lv2-form').count(), 4);
+  await page.evaluate(() => location.hash = 'lernen-v2-b-dal-2-frei'); await page.waitForSelector('.lv2-form');
+  assert.equal(await page.locator('.lv2-form').count(), 2);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+await test('T03 Lernkurs V2: Vergleich einer noch nicht gelernten Gruppe ist gesperrt; Wiederholen leer am Anfang', async () => {
+  const { page, ctx } = await fresh(NEW);
+  await page.evaluate(() => location.hash = 'lernen-v2-check-2'); await page.waitForSelector('.lv2');
+  assert.equal(await page.locator('.lv2-startq').count(), 0); assert.match(await text(page), /noch nicht gelernt/);
+  await page.evaluate(() => location.hash = 'lernen-v2-wdh'); await page.waitForTimeout(300);
+  assert.match(await text(page), /später die Buchstaben/);
+  await ctx.close();
+});
+await test('T03 Lernkurs V2: Wiederaufnahme am exakt letzten Schritt nach Neustart', async () => {
+  const { page, ctx } = await fresh(NEW);
+  await page.evaluate(() => location.hash = 'lernen-v2-intro'); await page.waitForTimeout(200);
+  await page.evaluate(() => location.hash = 'lernen-v2-b-ba-0'); await page.waitForTimeout(200);
+  await page.evaluate(() => location.hash = 'lernen-v2-b-ba-1'); await page.waitForTimeout(200);
+  await page.evaluate(() => location.hash = 'lernen-v2-b-dal-0-frei'); await page.waitForTimeout(200); // Nachschlagen ändert den Weg nicht
+  await page.reload(); await page.evaluate(() => location.hash = 'lernen-v2'); await page.waitForSelector('.lv2-hero');
+  assert.match(await page.locator('.lv2-hero').innerText(), /Weiterlernen/);
+  assert.equal(await page.locator('.lv2-hero').getAttribute('href'), '#lernen-v2-b-ba-1');
+  await ctx.close();
+});
+await test('T05 Lernkurs V2: Ton nicht ladbar -> ehrlicher Hinweis, kein Ersatzton', async () => {
+  const { page, ctx } = await fresh(NEW);
+  await page.evaluate(() => location.hash = 'lernen-v2-b-ba-0'); await page.waitForSelector('.lv2-play');
+  await page.click('.lv2-play'); await page.waitForTimeout(800);
+  assert.match(await page.locator('.lv2-anote').first().innerText(), /nicht abgespielt|nicht verfügbar/);
   await ctx.close();
 });
 if (OLD) {
