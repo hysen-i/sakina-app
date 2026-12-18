@@ -277,7 +277,8 @@
       rec_title: 'Incizimet', rec_intro: 'Këtu mund të incizojë mësuesi çdo rrokje një herë. Ose zgjidhni një skedar zanor nga pajisja. Incizimet mbeten vetëm në këtë pajisje.',
       rec_mode: 'Modaliteti i incizimit (për mësuesin)', rec_count: '{n} nga {m} rrokje të incizuara', rec_missing: 'Sipas shkronjave', rec_left: 'mungojnë {n}',
       rec_start: 'Inçizo', rec_stop: 'Ndalo incizimin', rec_again: 'Inçizo përsëri', rec_del: 'Fshi', rec_file: 'Zgjidh skedar', rec_nomic: 'Mikrofoni nuk u lejua',
-      rec_export: 'Ruaj incizimet si skedar', rec_import: 'Ngarko incizimet nga skedari', rec_exported: '{n} incizime u ruajtën.', rec_imported: '{n} incizime u ngarkuan.', rec_bad: 'Skedari nuk mund të lexohej.',
+      rec_export: 'Ruaj incizimet si skedar', rec_import: 'Ngarko incizimet nga skedari', rec_exported: '{n} incizime u ruajtën.', rec_imported: '{n} incizime u ngarkuan.', rec_bad: 'Skedari nuk mund të lexohej.', rec_unsupported: 'Ky shfletues nuk mund të incizojë.', rec_save_fail: 'Incizimi nuk u ruajt dot (hapësira plot?).', rec_imp_preview: 'Në skedar: {n} incizime të reja, {m} ekzistojnë tashmë në këtë pajisje, {x} u kapërcyen (të panjohura ose jo audio).', rec_imp_add: 'Shto vetëm të rejat', rec_imp_replace: 'Shto dhe zëvendëso ekzistueset', rec_imp_none: 'asnjë incizim i vlefshëm', cancel: 'Anulo',
+      v2_title: "Mëso shkronjat", v2_lead: "Fillojmë nga zero. Çdo hap të tregohet dhe të shpjegohet. Së pari mëso, pastaj ushtro.", v2_begin: "Fillo tani", v2_begin_s: "Së pari: si lexohet arabishtja. Pastaj shkronja e parë.", v2_continue: "Vazhdo mësimin", v2_all: "Të gjitha shkronjat", v2_all_s: "28 shkronja, secila veç e veç", v2_path: "Rruga ime e mësimit", v2_path_s: "Nga shkronja e parë deri te sureja e parë", v2_rep: "Përsërit", v2_rep_s: "Vetëm ato që i ke mësuar ({n} shkronja)", v2_page: "Lexo faqe të plota", v2_page_s: "Mënyra e deritanishme e leximit, e pandryshuar", v2_audio_t: "Tingujt dhe kontrolli (për mësuesin)", v2_intro_t: "Hapat e parë", v2_dir_h: "Kështu lexojmë arabisht", v2_dir_p: "Arabishtja lexohet nga e djathta në të majtë. Pra fillojmë djathtas dhe lexojmë majtas, si e tregon shigjeta.", v2_dir_note: "Këto shenja nuk ke nevojë t'i njohësh ende. Do të shpjegohen një nga një.", v2_how_h: "Kështu e mëson çdo shkronjë", v2_how_1: "E sheh shkronjën të madhe dhe dëgjon emrin e saj.", v2_how_2: "E përsërit emrin sa herë të duash.", v2_how_3: "Mëson si ta njohësh dhe si duket në fjalë.", v2_how_4: "Vetëm pasi të mësohet një grup i vogël, i krahasojmë shkronjat.", v2_btn_h: "Butonat", v2_btn_p: "Me «Dëgjo» e dëgjon tingullin. «Edhe një herë» e luan përsëri. Poshtë djathtas vazhdon, poshtë majtas kthehesh. Aplikacioni e mban mend ku je.", v2_first: "Mëso shkronjën e parë", v2_s0: "Njihu me shkronjën", v2_s1: "Shenja dalluese dhe tingulli", v2_s2: "Format e shkrimit", v2_meet: "Kjo është shkronja {name}. Shikoje me qetësi dhe dëgjo emrin e saj.", v2_listen: "Dëgjo", v2_listen_name: "Dëgjo emrin", v2_again: "Edhe një herë", v2_say: "Përsërite emrin. Mund ta dëgjosh dhe ta përsëritësh sa herë të duash.", v2_name_vs_sound_q: "Emri apo tingulli?", v2_name_vs_sound: "Këtu dëgjon emrin e shkronjës. Si tingëllon në fjalë varet nga shenja të vogla mbi ose nën të. Këto shenja i mëson pas alfabetit, hap pas hapi.", v2_alif_note: "Elifi është shkronjë e veçantë: mund të mbajë hemze ose të tregojë një «a» të gjatë. Të dyja shpjegohen më vonë veç e veç.", v2_look: "Si ta njohësh", v2_sound_h: "Si shqiptohet (nga libri)", v2_book_src: "Emri dhe shqiptimi: Abazi & Kastrati, «Abetarja kuranore».", v2_strong: "Kjo është shkronjë e rëndë: shqiptohet fort dhe thellë.", v2_sound_later: "Tingullin e lexuar me zanore e dëgjon në shkallën 2 (zanoret).", v2_dots0: "Nuk ka pikë. Kujdes formën e saj.", v2_dots1u: "Ka një pikë poshtë.", v2_dots1o: "Ka një pikë sipër.", v2_dots2u: "Ka dy pika poshtë.", v2_dots2o: "Ka dy pika sipër.", v2_dots3o: "Ka tri pika sipër.", v2_noleft_short: "Nuk lidhet me shkronjën në të majtë të saj.", v2_forms_p: "Në fjalë një shkronjë duket pak ndryshe, sipas vendit ku qëndron. Këto janë format e saj:", v2_f_iso: "veçmas", v2_f_ini: "në fillim", v2_f_med: "në mes", v2_f_fin: "në fund", v2_stroke: "Viza horizontale tregon ku lidhet shkronja me fqinjën. Ajo nuk është pjesë e shkronjës.", v2_noleft: "Kjo shkronjë lidhet vetëm me shkronjën djathtas para saj, kurrë me të ardhshmen majtas. Prandaj ka vetëm dy forma.", v2_forms_same_name: "Emri mbetet i njëjtë në çdo formë. Prandaj në çdo formë dëgjon të njëjtin emër.", v2_to_s1: "Shenja dalluese dhe tingulli", v2_to_s2: "Shiko format e shkrimit", v2_next_letter: "Shkronja tjetër", v2_to_check: "Krahaso ato që mësove", v2_to_all: "Te pasqyra", v2_back: "Prapa", v2_slow: "Luaj më ngadalë", v2_free_note: "Shikim i lirë: kjo nuk e ndryshon rrugën tënde të mësimit.", v2_check: "Krahasim", v2_checkall: "Përsërit të gjitha shkronjat", v2_check_p: "Këto shkronja i ke mësuar. Shikoji edhe një herë dhe prek secilën për të dëgjuar emrin.", v2_checkall_p: "I ke mësuar të 28 shkronjat. Shikoji edhe një herë. Pastaj vjen një përsëritje e përzier.", v2_check_go: "Jam gati", v2_check_locked: "Këto shkronja nuk i ke mësuar ende. Nuk pyesim për diçka që nuk është shpjeguar.", v2_learn_first: "Së pari mëso", v2_which: "Cila shkronjë është {name}?", v2_right: "Saktë.", v2_next_q: "Vazhdo", v2_wrong: "Kjo ishte {a}. Shiko edhe një herë dhe provo përsëri.", v2_relearn: "Shiko përsëri këtë shkronjë", v2_no_pressure: "Pa ngutje. Gabimet janë normale dhe ndihmojnë në mësim.", v2_check_done: "Të lumtë. E përfundove këtë grup.", v2_weak: "Këto shkronja mund t'i shikosh edhe një herë:", v2_again_check: "Edhe një herë", v2_done_t: "Alfabeti u mësua", v2_done_p: "Tani i njeh të 28 shkronjat, emrat dhe format e tyre.", v2_done_next: "Më pas vijnë zanoret. Kjo shkallë po përgatitet me tinguj të kontrolluar.", v2_all_p: "Prek një shkronjë. Mund ta njohësh me qetësi, edhe nëse nuk e ke parë kurrë.", v2_rep_empty: "Këtu më vonë gjen shkronjat që i ke mësuar.", v2_rep_p: "Ke mësuar {n} shkronja.", v2_rep_weak: "Këto ishin të vështira:", v2_rep_go: "Përsërit shkurt", v2_path_p: "Çdo shkallë ndërtohet mbi të mëparshmen. Fillo me shkallën 1.", v2_p1: "Mëso shkronjat", v2_p1_s: "28 shkronja, emrat dhe format ({n} të mësuara)", v2_p2: "Zanoret e shkurtra", v2_p2_s: "Fet-ha, kesra dhe damme, secila veç", v2_p3: "Rrokjet dhe shenjat", v2_p3_s: "Zanoret e gjata, sukuni, teshdidi, tenvini, hemzja e më shumë", v2_p4: "Lexo fjalë", v2_p4_s: "Fjalë të vërteta nga Kurani, pjesë pas pjese", v2_p5: "Lidh fjalët", v2_p5_s: "Disa fjalë, ajet pas ajeti", v2_p6: "Lexo faqe të plota", v2_p6_s: "Mënyra e deritanishme e leximit", v2_p_after1: "Pas shkallës 1", v2_p_wip: "Në përgatitje: tingujt po kontrollohen", v2_old_course: "Kursi i deritanishëm mbetet në dispozicion:", v2_old_link: "kursi i deritanishëm", v2_no_audio: "Tingulli nuk është ende në dispozicion. Do të shtohet sapo të ketë një incizim të kontrolluar.", v2_audio_offline: "Pa internet ky tingull nuk është ende në dispozicion. Te «Tingujt dhe kontrolli» mund të ngarkohet në pajisje.", v2_audio_fail: "Tingulli nuk u luajt dot. Të lutem prek përsëri.", v2_src_qll: "Tingulli: quranlesenlernen.de (Ferhat Fidan), i lejuar për përdorim privat", v2_src_own: "Tingulli: incizim i yti ose i importuar", v2_src_device: "Tingulli: i ruajtur në këtë pajisje", v2_checked: "i kontrolluar nga mësuesi", v2_unchecked: "ende i pakontrolluar nga mësuesi", v2_audio_p: "Çdo tingull i kursit ka një shenjë të qëndrueshme. Një tingull llogaritet i gatshëm vetëm kur mësuesi e ka dëgjuar dhe e ka konfirmuar.", v2_a_type: "Lloji", v2_a_need: "nevojiten", v2_a_have: "ekzistojnë", v2_a_ok: "të kontrolluar", v2_a_bad: "gabim", v2_a_names: "Emrat e shkronjave (shkalla 1)", v2_audio_rest: "Për shkallët 2 dhe 3 (zanoret, rrokjet, shenjat) mungojnë ende incizime. Burimi i preferuar: Noorani Qaida (i lejuar privatisht), sapo të vijnë skedarët.", v2_review_h: "Dëgjo dhe konfirmo tingujt", v2_review_p: "Për mësuesin: dëgjo çdo emër dhe shëno «në rregull» ose «gabim». Ruhet vetëm në këtë pajisje.", v2_a_fits: "në rregull", v2_a_wrong: "gabim", v2_a_import: "Inçizo, ruaj ose ngarko incizime",
       kh_title: 'Hatmja', kh_pages: '{n} nga {m} faqe të lexuara', kh_today: 'Sot: {n} nga {m} faqe',
       kh_until: 'Synimi deri më {d} · edhe {n} ditë', kh_none: 'Ende pa synim. Zgjidh për sa ditë dëshiron ta lexosh gjithë Kuranin.',
       kh_goal: 'Synimi: gjithë Kurani brenda', kh_days: '{n} ditë', kh_count: 'Hatme të përfunduara: {n}',
@@ -339,7 +340,8 @@
       rec_title: 'Aufnahmen', rec_intro: 'Hier kann ein Lehrer jede Silbe einmal einsprechen. Oder ihr wählt eine Tondatei vom Gerät. Die Aufnahmen bleiben nur auf diesem Gerät.',
       rec_mode: 'Aufnahme-Modus (für den Lehrer)', rec_count: '{n} von {m} Silben aufgenommen', rec_missing: 'Nach Buchstaben', rec_left: 'noch {n}',
       rec_start: 'Aufnehmen', rec_stop: 'Aufnahme beenden', rec_again: 'Neu aufnehmen', rec_del: 'Löschen', rec_file: 'Datei wählen', rec_nomic: 'Mikrofon nicht erlaubt',
-      rec_export: 'Aufnahmen als Datei sichern', rec_import: 'Aufnahmen aus Datei laden', rec_exported: '{n} Aufnahmen gesichert.', rec_imported: '{n} Aufnahmen geladen.', rec_bad: 'Die Datei konnte nicht gelesen werden.',
+      rec_export: 'Aufnahmen als Datei sichern', rec_import: 'Aufnahmen aus Datei laden', rec_exported: '{n} Aufnahmen gesichert.', rec_imported: '{n} Aufnahmen geladen.', rec_bad: 'Die Datei konnte nicht gelesen werden.', rec_unsupported: 'Dieser Browser kann nicht aufnehmen.', rec_save_fail: 'Die Aufnahme konnte nicht gespeichert werden (Speicher voll?).', rec_imp_preview: 'In der Datei: {n} neue Aufnahmen, {m} gibt es auf diesem Gerät schon, {x} übersprungen (unbekannt oder kein Audio).', rec_imp_add: 'Nur neue übernehmen', rec_imp_replace: 'Übernehmen und vorhandene ersetzen', rec_imp_none: 'keine gültige Aufnahme', cancel: 'Abbrechen',
+      v2_title: "Buchstaben lernen", v2_lead: "Wir beginnen bei null. Jeder Schritt wird dir gezeigt und erklärt. Erst lernen, dann üben.", v2_begin: "Jetzt beginnen", v2_begin_s: "Zuerst: wie man Arabisch liest. Dann der erste Buchstabe.", v2_continue: "Weiterlernen", v2_all: "Alle Buchstaben", v2_all_s: "28 Buchstaben einzeln lernen und nachschlagen", v2_path: "Mein Lernweg", v2_path_s: "Vom ersten Buchstaben bis zur ersten Sure", v2_rep: "Wiederholen", v2_rep_s: "Nur was du schon gelernt hast ({n} Buchstaben)", v2_page: "Ganze Seite lesen", v2_page_s: "Der bisherige Lesemodus, unverändert", v2_audio_t: "Töne und Prüfung (für die Lehrperson)", v2_intro_t: "Erste Schritte", v2_dir_h: "So lesen wir Arabisch", v2_dir_p: "Arabisch liest man von rechts nach links. Wir beginnen also rechts und lesen nach links, wie der Pfeil zeigt.", v2_dir_note: "Du musst die Zeichen hier noch nicht kennen. Sie werden gleich einzeln erklärt.", v2_how_h: "So lernst du jeden Buchstaben", v2_how_1: "Du siehst den Buchstaben gross und hörst seinen Namen.", v2_how_2: "Du sprichst den Namen nach, so oft du willst.", v2_how_3: "Du lernst, woran man ihn erkennt, und siehst, wie er im Wort aussieht.", v2_how_4: "Erst wenn eine kleine Gruppe gelernt ist, vergleichen wir die Buchstaben.", v2_btn_h: "Die Knöpfe", v2_btn_p: "Mit «Anhören» hörst du den Ton. «Noch einmal» spielt ihn wieder. Unten rechts geht es weiter, unten links zurück. Die App merkt sich, wo du bist.", v2_first: "Ersten Buchstaben lernen", v2_s0: "Kennenlernen", v2_s1: "Merkmal und Laut", v2_s2: "Schreibformen", v2_meet: "Das ist der Buchstabe {name}. Schau ihn dir in Ruhe an und hör dir seinen Namen an.", v2_listen: "Anhören", v2_listen_name: "Namen anhören", v2_again: "Noch einmal", v2_say: "Sprich den Namen nach. Du kannst so oft hören und nachsprechen, wie du möchtest.", v2_name_vs_sound_q: "Name oder Laut?", v2_name_vs_sound: "Du hörst hier den Namen des Buchstabens. Wie er im Wort klingt, hängt von kleinen Zeichen über oder unter ihm ab. Diese Zeichen lernst du nach dem Alphabet, Schritt für Schritt.", v2_alif_note: "Alif ist ein besonderer Buchstabe: Er kann ein Hamza tragen oder ein langes a anzeigen. Beides wird später einzeln erklärt.", v2_look: "Woran du ihn erkennst", v2_sound_h: "Wie man ihn ausspricht (aus dem Lehrbuch)", v2_book_src: "Name und Lautbeschreibung: Kastrati & Abazi, «Das quranische Alphabet».", v2_strong: "Dies ist ein starker Buchstabe: Er wird kräftig und tief ausgesprochen.", v2_sound_later: "Den gelesenen Laut mit Vokal hörst du in Stufe 2 (Vokale).", v2_dots0: "Er hat keinen Punkt. Achte auf seine Form.", v2_dots1u: "Er hat einen Punkt unten.", v2_dots1o: "Er hat einen Punkt oben.", v2_dots2u: "Er hat zwei Punkte unten.", v2_dots2o: "Er hat zwei Punkte oben.", v2_dots3o: "Er hat drei Punkte oben.", v2_noleft_short: "Er verbindet sich nicht mit dem Buchstaben links von ihm.", v2_forms_p: "Im Wort sieht ein Buchstabe je nach Stelle etwas anders aus. Hier sind seine Formen:", v2_f_iso: "allein", v2_f_ini: "am Anfang", v2_f_med: "in der Mitte", v2_f_fin: "am Ende", v2_stroke: "Der waagrechte Strich zeigt, wo der Buchstabe mit dem Nachbarn verbunden ist. Er gehört nicht zum Buchstaben.", v2_noleft: "Dieser Buchstabe verbindet sich nur mit dem Buchstaben rechts davor, nie mit dem nächsten links. Darum hat er nur zwei Formen.", v2_forms_same_name: "Der Name bleibt in jeder Form gleich. Darum hörst du bei jeder Form denselben Namen.", v2_to_s1: "Merkmal und Laut", v2_to_s2: "Schreibformen ansehen", v2_next_letter: "Nächster Buchstabe", v2_to_check: "Gelerntes vergleichen", v2_to_all: "Zur Übersicht", v2_back: "Zurück", v2_slow: "Langsamer abspielen", v2_free_note: "Nachschlagen: Das ändert deinen Lernweg nicht.", v2_check: "Vergleich", v2_checkall: "Alle Buchstaben wiederholen", v2_check_p: "Du hast diese Buchstaben gelernt. Schau sie dir noch einmal an und tippe sie an, um den Namen zu hören.", v2_checkall_p: "Du hast alle 28 Buchstaben gelernt. Schau sie dir noch einmal an. Danach kommt eine gemischte Wiederholung.", v2_check_go: "Ich bin bereit", v2_check_locked: "Diese Buchstaben hast du noch nicht gelernt. Wir fragen nichts ab, was noch nicht erklärt wurde.", v2_learn_first: "Zuerst lernen", v2_which: "Welcher Buchstabe ist {name}?", v2_right: "Richtig.", v2_next_q: "Weiter", v2_wrong: "Das war {a}. Schau noch einmal hin und versuche es nochmals.", v2_relearn: "Diesen Buchstaben nochmals ansehen", v2_no_pressure: "Kein Zeitdruck. Fehler sind normal und helfen beim Lernen.", v2_check_done: "Gut gemacht. Diese Gruppe hast du abgeschlossen.", v2_weak: "Diese Buchstaben kannst du dir noch einmal ansehen:", v2_again_check: "Noch einmal", v2_done_t: "Alphabet gelernt", v2_done_p: "Du kennst jetzt alle 28 Buchstaben, ihre Namen und Formen.", v2_done_next: "Als Nächstes kommen die Vokale. Diese Stufe wird gerade mit geprüften Tönen vorbereitet.", v2_all_p: "Tippe auf einen Buchstaben. Du kannst ihn in Ruhe kennenlernen, auch wenn du ihn noch nie gesehen hast.", v2_rep_empty: "Hier findest du später die Buchstaben, die du gelernt hast.", v2_rep_p: "Du hast {n} Buchstaben gelernt.", v2_rep_weak: "Diese waren schwierig:", v2_rep_go: "Kurz wiederholen", v2_path_p: "Jede Stufe baut auf der vorherigen auf. Beginne mit Stufe 1.", v2_p1: "Buchstaben lernen", v2_p1_s: "28 Buchstaben, Namen und Formen ({n} gelernt)", v2_p2: "Kurze Vokale", v2_p2_s: "Fatha, Kasra und Damma, einzeln erklärt", v2_p3: "Silben und Lesezeichen", v2_p3_s: "Lange Vokale, Sukun, Schadda, Tanwin, Hamza und mehr", v2_p4: "Wörter lesen", v2_p4_s: "Echte Koranwörter, Teil für Teil", v2_p5: "Wörter verbinden", v2_p5_s: "Mehrere Wörter, Aya für Aya", v2_p6: "Ganze Seite lesen", v2_p6_s: "Der bisherige Lesemodus", v2_p_after1: "Nach Stufe 1", v2_p_wip: "In Vorbereitung: Töne werden geprüft", v2_old_course: "Der bisherige Kurs bleibt verfügbar:", v2_old_link: "bisheriger Kurs", v2_no_audio: "Ton noch nicht verfügbar. Er wird ergänzt, sobald eine geprüfte Aufnahme vorliegt.", v2_audio_offline: "Ohne Internet ist dieser Ton noch nicht verfügbar. Unter «Töne und Prüfung» kann er aufs Gerät geladen werden.", v2_audio_fail: "Der Ton konnte nicht abgespielt werden. Bitte nochmals tippen.", v2_src_qll: "Ton: quranlesenlernen.de (Ferhat Fidan), privat erlaubt", v2_src_own: "Ton: eigene oder importierte Aufnahme", v2_src_device: "Ton: auf diesem Gerät gespeichert", v2_checked: "von Lehrperson geprüft", v2_unchecked: "noch nicht von einer Lehrperson geprüft", v2_audio_p: "Jeder Ton des Kurses hat eine feste Kennung. Ein Ton zählt erst als fertig, wenn eine Lehrperson ihn angehört und bestätigt hat.", v2_a_type: "Art", v2_a_need: "benötigt", v2_a_have: "vorhanden", v2_a_ok: "geprüft", v2_a_bad: "falsch", v2_a_names: "Buchstabennamen (Stufe 1)", v2_audio_rest: "Für Stufe 2 und 3 (Vokale, Silben, Zeichen) fehlen noch Aufnahmen. Bevorzugte Quelle: Noorani Qaida (privat erlaubt), sobald die Dateien vorliegen.", v2_review_h: "Töne anhören und bestätigen", v2_review_p: "Für die Lehrperson: Jeden Namen anhören und mit «passt» oder «falsch» markieren. Das wird nur auf diesem Gerät gespeichert.", v2_a_fits: "passt", v2_a_wrong: "falsch", v2_a_import: "Aufnahmen aufnehmen, sichern oder laden",
       kh_title: 'Hatme', kh_pages: '{n} von {m} Seiten gelesen', kh_today: 'Heute: {n} von {m} Seiten',
       kh_until: 'Ziel bis {d} · noch {n} Tage', kh_none: 'Noch kein Ziel. Wähle, in wie vielen Tagen du den ganzen Koran lesen möchtest.',
       kh_goal: 'Ziel: ganzer Koran in', kh_days: '{n} Tagen', kh_count: 'Abgeschlossene Hatme: {n}',
@@ -401,7 +403,8 @@
       rec_title: 'Recordings', rec_intro: 'Here a teacher can record each syllable once. Or choose an audio file from the device. Recordings stay on this device only.',
       rec_mode: 'Recording mode (for the teacher)', rec_count: '{n} of {m} syllables recorded', rec_missing: 'By letter', rec_left: '{n} left',
       rec_start: 'Record', rec_stop: 'Stop recording', rec_again: 'Record again', rec_del: 'Delete', rec_file: 'Choose file', rec_nomic: 'Microphone not allowed',
-      rec_export: 'Save recordings as a file', rec_import: 'Load recordings from a file', rec_exported: '{n} recordings saved.', rec_imported: '{n} recordings loaded.', rec_bad: 'The file could not be read.',
+      rec_export: 'Save recordings as a file', rec_import: 'Load recordings from a file', rec_exported: '{n} recordings saved.', rec_imported: '{n} recordings loaded.', rec_bad: 'The file could not be read.', rec_unsupported: 'This browser cannot record.', rec_save_fail: 'The recording could not be saved (storage full?).', rec_imp_preview: 'In the file: {n} new recordings, {m} already exist on this device, {x} skipped (unknown or not audio).', rec_imp_add: 'Add new ones only', rec_imp_replace: 'Add and replace existing', rec_imp_none: 'no valid recording', cancel: 'Cancel',
+      v2_title: "Learn the letters", v2_lead: "We start from zero. Every step is shown and explained. First learn, then practise.", v2_begin: "Start now", v2_begin_s: "First: how Arabic is read. Then the first letter.", v2_continue: "Continue learning", v2_all: "All letters", v2_all_s: "Learn and look up the 28 letters one by one", v2_path: "My learning path", v2_path_s: "From the first letter to the first surah", v2_rep: "Review", v2_rep_s: "Only what you have already learned ({n} letters)", v2_page: "Read whole pages", v2_page_s: "The existing reading mode, unchanged", v2_audio_t: "Sounds and review (for the teacher)", v2_intro_t: "First steps", v2_dir_h: "How we read Arabic", v2_dir_p: "Arabic is read from right to left. So we start on the right and read to the left, as the arrow shows.", v2_dir_note: "You do not need to know these signs yet. They are explained one by one.", v2_how_h: "How you learn each letter", v2_how_1: "You see the letter large and hear its name.", v2_how_2: "You repeat the name as often as you like.", v2_how_3: "You learn how to recognise it and see how it looks in a word.", v2_how_4: "Only after a small group is learned do we compare the letters.", v2_btn_h: "The buttons", v2_btn_p: "«Listen» plays the sound. «Again» plays it once more. Bottom right goes on, bottom left goes back. The app remembers where you are.", v2_first: "Learn the first letter", v2_s0: "Meet the letter", v2_s1: "Feature and sound", v2_s2: "Written forms", v2_meet: "This is the letter {name}. Take your time to look at it and listen to its name.", v2_listen: "Listen", v2_listen_name: "Listen to the name", v2_again: "Again", v2_say: "Say the name after it. You can listen and repeat as often as you like.", v2_name_vs_sound_q: "Name or sound?", v2_name_vs_sound: "Here you hear the name of the letter. How it sounds in a word depends on small signs above or below it. You learn these signs after the alphabet, step by step.", v2_alif_note: "Alif is a special letter: it can carry a hamza or show a long a. Both are explained separately later.", v2_look: "How to recognise it", v2_sound_h: "How it is pronounced (from the textbook)", v2_book_src: "Name and sound description: Kastrati & Abazi, “Das quranische Alphabet” (AI translation from German).", v2_strong: "This is a strong letter: it is pronounced firmly and deep.", v2_sound_later: "You hear the read sound with a vowel in stage 2 (vowels).", v2_dots0: "It has no dot. Pay attention to its shape.", v2_dots1u: "It has one dot below.", v2_dots1o: "It has one dot above.", v2_dots2u: "It has two dots below.", v2_dots2o: "It has two dots above.", v2_dots3o: "It has three dots above.", v2_noleft_short: "It does not connect to the letter on its left.", v2_forms_p: "In a word a letter looks a little different depending on its position. These are its forms:", v2_f_iso: "alone", v2_f_ini: "at the start", v2_f_med: "in the middle", v2_f_fin: "at the end", v2_stroke: "The horizontal line shows where the letter joins its neighbour. It is not part of the letter.", v2_noleft: "This letter only connects to the letter on its right, never to the next one on the left. So it has only two forms.", v2_forms_same_name: "The name stays the same in every form. So you hear the same name for every form.", v2_to_s1: "Feature and sound", v2_to_s2: "See the written forms", v2_next_letter: "Next letter", v2_to_check: "Compare what you learned", v2_to_all: "To the overview", v2_back: "Back", v2_slow: "Play more slowly", v2_free_note: "Looking up: this does not change your learning path.", v2_check: "Comparison", v2_checkall: "Review all letters", v2_check_p: "You have learned these letters. Look at them once more and tap them to hear the name.", v2_checkall_p: "You have learned all 28 letters. Look at them once more. Then comes a mixed review.", v2_check_go: "I am ready", v2_check_locked: "You have not learned these letters yet. We never ask about something that was not explained.", v2_learn_first: "Learn first", v2_which: "Which letter is {name}?", v2_right: "Correct.", v2_next_q: "Next", v2_wrong: "That was {a}. Look again and try once more.", v2_relearn: "Look at this letter again", v2_no_pressure: "No time pressure. Mistakes are normal and help you learn.", v2_check_done: "Well done. You finished this group.", v2_weak: "You can look at these letters once more:", v2_again_check: "Again", v2_done_t: "Alphabet learned", v2_done_p: "You now know all 28 letters, their names and forms.", v2_done_next: "Next come the vowels. This stage is being prepared with reviewed sounds.", v2_all_p: "Tap a letter. You can get to know it calmly, even if you have never seen it.", v2_rep_empty: "Here you will later find the letters you have learned.", v2_rep_p: "You have learned {n} letters.", v2_rep_weak: "These were difficult:", v2_rep_go: "Short review", v2_path_p: "Each stage builds on the one before. Start with stage 1.", v2_p1: "Learn the letters", v2_p1_s: "28 letters, names and forms ({n} learned)", v2_p2: "Short vowels", v2_p2_s: "Fatha, kasra and damma, explained one by one", v2_p3: "Syllables and reading signs", v2_p3_s: "Long vowels, sukun, shadda, tanwin, hamza and more", v2_p4: "Reading words", v2_p4_s: "Real Quran words, part by part", v2_p5: "Joining words", v2_p5_s: "Several words, aya by aya", v2_p6: "Read whole pages", v2_p6_s: "The existing reading mode", v2_p_after1: "After stage 1", v2_p_wip: "In preparation: sounds are being reviewed", v2_old_course: "The previous course stays available:", v2_old_link: "previous course", v2_no_audio: "Sound not available yet. It will be added as soon as a reviewed recording exists.", v2_audio_offline: "Without internet this sound is not available yet. It can be saved to the device under “Sounds and review”.", v2_audio_fail: "The sound could not be played. Please tap again.", v2_src_qll: "Sound: quranlesenlernen.de (Ferhat Fidan), allowed for private use", v2_src_own: "Sound: own or imported recording", v2_src_device: "Sound: saved on this device", v2_checked: "reviewed by a teacher", v2_unchecked: "not yet reviewed by a teacher", v2_audio_p: "Every sound of the course has a fixed ID. A sound only counts as ready once a teacher has listened to it and confirmed it.", v2_a_type: "Type", v2_a_need: "needed", v2_a_have: "present", v2_a_ok: "reviewed", v2_a_bad: "wrong", v2_a_names: "Letter names (stage 1)", v2_audio_rest: "Recordings for stages 2 and 3 (vowels, syllables, signs) are still missing. Preferred source: Noorani Qaida (allowed privately), once the files arrive.", v2_review_h: "Listen to and confirm sounds", v2_review_p: "For the teacher: listen to each name and mark it “fits” or “wrong”. This is saved only on this device.", v2_a_fits: "fits", v2_a_wrong: "wrong", v2_a_import: "Record, back up or load recordings",
       kh_title: 'Khatm', kh_pages: '{n} of {m} pages read', kh_today: 'Today: {n} of {m} pages',
       kh_until: 'Goal by {d} · {n} days left', kh_none: 'No goal yet. Choose in how many days you want to read the whole Quran.',
       kh_goal: 'Goal: whole Quran in', kh_days: '{n} days', kh_count: 'Completed khatms: {n}',
@@ -463,7 +466,7 @@
       rec_title: 'التسجيلات', rec_intro: 'هنا يمكن للمعلم أن يسجل كل مقطع مرة واحدة، فتشغّل كل بطاقة هذا المقطع بعينه.',
       rec_mode: 'وضع التسجيل (للمعلم)', rec_count: 'سُجّل {n} من {m} مقطعًا', rec_missing: 'حسب الحروف', rec_left: 'بقي {n}',
       rec_start: 'سجّل', rec_stop: 'أوقف التسجيل', rec_again: 'سجّل من جديد', rec_del: 'احذف', rec_file: 'اختر ملفًا', rec_nomic: 'الميكروفون غير مسموح',
-      rec_export: 'احفظ التسجيلات في ملف', rec_import: 'حمّل التسجيلات من ملف', rec_exported: 'حُفظ {n} تسجيلًا.', rec_imported: 'حُمّل {n} تسجيلًا.', rec_bad: 'تعذّرت قراءة الملف.',
+      rec_export: 'احفظ التسجيلات في ملف', rec_import: 'حمّل التسجيلات من ملف', rec_exported: 'حُفظ {n} تسجيلًا.', rec_imported: 'حُمّل {n} تسجيلًا.', rec_bad: 'تعذّرت قراءة الملف.', rec_unsupported: 'لا يستطيع هذا المتصفح التسجيل.', rec_save_fail: 'تعذّر حفظ التسجيل (الذاكرة ممتلئة؟).', rec_imp_preview: 'في الملف: {n} تسجيلات جديدة، {m} موجودة على هذا الجهاز، {x} تم تخطيها (غير معروفة أو ليست صوتًا).', rec_imp_add: 'أضف الجديدة فقط', rec_imp_replace: 'أضف واستبدل الموجودة', rec_imp_none: 'لا يوجد تسجيل صالح', cancel: 'إلغاء',
       kh_title: 'الختمة', kh_pages: 'قُرئت {n} من {m} صفحة', kh_today: 'اليوم: {n} من {m} صفحات',
       kh_until: 'الهدف حتى {d} · بقي {n} يومًا', kh_none: 'لا هدف بعد. اختر في كم يومًا تريد قراءة القرآن كاملًا.',
       kh_goal: 'الهدف: القرآن كاملًا في', kh_days: '{n} يومًا', kh_count: 'الختمات المكتملة: {n}',
@@ -934,6 +937,7 @@
     const last = st('last', null);
     ctx.view.innerHTML = `<div class="lernen">
       <p class="lernen-sub">${E(T('sub'))}</p>
+      <a class="lv2-hero" href="#lernen-v2"><span class="lv2-hero-ar" lang="ar">ب</span><span><b>${E(T('v2_title'))}</b><small>${E(T('v2_lead'))}</small></span></a>
       ${last ? `<a class="lernen-big lernen-cont" href="${E(last.hash)}">${IC_PLAY} ${E(T('continue'))}<small dir="auto">${E(last.label || '')}</small></a>` : ''}
       <a class="lernen-level lernen-kursbtn" href="#lernen-kurs"><span class="lernen-lvnum">${IC_PLAY}</span><span class="lernen-lvmain"><b>${E(T('k_title'))}</b><small>${E(T('k_home'))}</small></span><span class="lernen-chev">›</span></a>
       <div class="lernen-levels">${[1, 2, 3, 4, 5, 6].map(lv => {
@@ -1457,18 +1461,64 @@
 
 
   // Aufnahme starten/stoppen (MediaRecorder, iPhone: audio/mp4)
+  // Mikrofon nur nach Antippen; beim Verlassen der Seite, im Hintergrund oder bei Fehlern wird es sofort geschlossen
+  // (die Aufnahme wird dann verworfen, nichts wird gespeichert oder hochgeladen).
   let REC = null;
+  function killRec() {
+    const r = REC; REC = null; if (!r) return;
+    r.discard = true;
+    try { if (r.mr.state !== 'inactive') r.mr.stop(); } catch {}
+    r.stream.getTracks().forEach(x => x.stop());
+    r.btn.classList.remove('on'); r.btn.textContent = T('rec_start');
+  }
+  document.addEventListener('visibilitychange', () => { if (document.hidden) killRec(); });
+  addEventListener('hashchange', killRec);
   async function toggleRecord(btn, t, done) {
-    if (REC) { const r = REC; REC = null; r.stop(); return; }
+    if (REC) { const r = REC; REC = null; try { r.mr.stop(); } catch { r.stream.getTracks().forEach(x => x.stop()); } return; }
     stopAudio();
+    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { btn.textContent = T('rec_unsupported'); return; }
     let stream;
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { btn.textContent = T('rec_nomic'); return; }
-    const type = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(x => window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x)) || '';
-    const mr = new MediaRecorder(stream, type ? { mimeType: type } : undefined), parts = [];
+    if (C && C.isActive && !C.isActive()) { stream.getTracks().forEach(x => x.stop()); return; } // Seite schon verlassen
+    const type = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].find(x => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(x)) || '';
+    let mr;
+    try { mr = new MediaRecorder(stream, type ? { mimeType: type } : undefined); } catch { stream.getTracks().forEach(x => x.stop()); btn.textContent = T('rec_unsupported'); return; }
+    const parts = [], rec = { mr, stream, btn, discard: false };
     mr.ondataavailable = e => e.data && e.data.size && parts.push(e.data);
-    mr.onstop = async () => { stream.getTracks().forEach(x => x.stop()); btn.classList.remove('on'); const blob = new Blob(parts, { type: mr.mimeType || type || 'audio/mp4' }); if (blob.size > 800) await recPut(t, blob); done && done(); };
-    REC = mr; mr.start(); btn.classList.add('on'); btn.textContent = T('rec_stop');
+    mr.onerror = () => killRec();
+    mr.onstop = async () => {
+      stream.getTracks().forEach(x => x.stop()); btn.classList.remove('on');
+      if (rec.discard) return;
+      const blob = new Blob(parts, { type: mr.mimeType || type || 'audio/mp4' });
+      if (blob.size > 800) { try { await recPut(t, blob); } catch { btn.textContent = T('rec_save_fail'); return; } }
+      done && done();
+    };
+    REC = rec;
+    try { mr.start(); } catch { killRec(); btn.textContent = T('rec_unsupported'); return; }
+    btn.classList.add('on'); btn.textContent = T('rec_stop');
   }
+
+  // Prüft eine Export-Datei vollständig, bevor etwas gespeichert wird (rein, ohne Netz). Wirft {why} bei Fehlern.
+  const IMP_MAX = 200 * 1024 * 1024, ITEM_MAX = 15 * 1024 * 1024;
+  function parseImport(text, size, known, have) {
+    const bad = why => { const e = new Error(why); e.why = why; return e; };
+    if (size > IMP_MAX) throw bad('> 200 MB');
+    let d; try { d = JSON.parse(text); } catch { throw bad('JSON'); }
+    if (!d || d.sakina !== 'lernen-aufnahmen' || d.v !== 1 || !d.items || typeof d.items !== 'object' || Array.isArray(d.items)) throw bad('Format');
+    const fresh = [], clash = []; let skipped = 0;
+    for (const [k0, u] of Object.entries(d.items)) {
+      const k = recKey(k0);
+      const m = typeof u === 'string' && /^data:(audio\/[a-z0-9.+-]+)(;[a-z0-9=.-]+)*;base64,([A-Za-z0-9+/=\s]+)$/i.exec(u);
+      if (!known.has(k) || !m) { skipped++; continue; }
+      let bin; try { bin = atob(m[3].replace(/\s/g, '')); } catch { skipped++; continue; }
+      if (bin.length < 800 || bin.length > ITEM_MAX) { skipped++; continue; }
+      const arr = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      (have.has(k) ? clash : fresh).push([k, new Blob([arr], { type: m[1] })]);
+    }
+    if (!fresh.length && !clash.length) throw bad(T('rec_imp_none'));
+    return { fresh, clash, skipped };
+  }
+  window.__sakinaLernenTest = Object.assign(window.__sakinaLernenTest || {}, { parseImport });
 
   function tileHTML(tile, i) {
     return `<div class="lernen-qt" data-qi="${i}"><button class="lernen-qbtn" data-qp="${i}"><span lang="ar" dir="rtl">${E(tile.t)}</span><small dir="ltr">${E(tile.lab)}</small><em class="lernen-qsrc" lang="ar" dir="rtl"></em></button>${recMode() ? `<div class="lernen-qrec"><button class="lernen-btn sm" data-qr="${i}">${E(T('rec_start'))}</button><label class="lernen-btn sm ghost">${E(T('rec_file'))}<input type="file" accept="audio/*" data-qf="${i}" hidden></label><button class="lernen-btn sm ghost" data-qd="${i}" hidden>${E(T('rec_del'))}</button></div>` : ''}</div>`;
@@ -1565,13 +1615,24 @@
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'sakina-lernen-aufnahmen.json'; document.body.appendChild(a); a.click(); a.remove();
       msg.textContent = T('rec_exported').replace('{n}', keys.length);
     };
+    // Import: nur eine lokale Sakina-Datei; alles wird zuerst geprüft (Format, bekannte Kacheln, echte Audiodaten, Grösse),
+    // keine Abrufe fremder Adressen. Vorhandene Aufnahmen bleiben, ausser man wählt ausdrücklich «ersetzen». Gespeichert wird in einem Schritt.
     v.querySelector('[data-imp]').onchange = async e => {
-      const f = e.target.files[0]; if (!f) return;
-      try {
-        const d = JSON.parse(await f.text()); let n = 0;
-        for (const [k, u] of Object.entries(d.items || {})) { const b = await (await fetch(u)).blob(); await recPut(k, b); n++; }
-        msg.textContent = T('rec_imported').replace('{n}', n); setTimeout(() => viewRec(ctx), 1200);
-      } catch { msg.textContent = T('rec_bad'); }
+      const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+      let plan;
+      try { plan = parseImport(await f.text(), f.size, new Set(all.map(x => recKey(x.t))), have); }
+      catch (err) { msg.textContent = T('rec_bad') + (err && err.why ? ' (' + err.why + ')' : ''); return; }
+      msg.innerHTML = `${E(T('rec_imp_preview').replace('{n}', plan.fresh.length).replace('{m}', plan.clash.length).replace('{x}', plan.skipped))}
+        <span class="lernen-recact"><button class="lernen-btn" data-impok>${E(T('rec_imp_add'))}</button>${plan.clash.length ? `<button class="lernen-btn ghost" data-imprep>${E(T('rec_imp_replace'))}</button>` : ''}<button class="lernen-btn ghost" data-impno>${E(T('cancel'))}</button></span>`;
+      const go = async (replace) => {
+        const items = replace ? plan.fresh.concat(plan.clash) : plan.fresh;
+        try { await idb('readwrite', st => { items.forEach(([k, b]) => st.put(b, recKey(k))); }); }
+        catch { msg.textContent = T('rec_save_fail'); return; }
+        msg.textContent = T('rec_imported').replace('{n}', items.length); setTimeout(() => { if (!ctx.isActive || ctx.isActive()) viewRec(ctx); }, 1200);
+      };
+      msg.querySelector('[data-impok]').onclick = () => go(false);
+      const rp = msg.querySelector('[data-imprep]'); if (rp) rp.onclick = () => go(true);
+      msg.querySelector('[data-impno]').onclick = () => { msg.textContent = ''; };
     };
   }
   // ---------- Kurs von quranlesenlernen.de (Ferhat Fidan) ----------
@@ -1844,6 +1905,355 @@
     show();
   }
 
+  // ---------- Lernkurs V2, Stufe 1: Buchstaben lernen (Konzept «Sakina-Lernkurs V2», 18.12.2026) ----------
+  // Grundregel: Nichts wird abgefragt, bevor es einzeln erklärt, gezeigt und vorgespielt wurde.
+  // Reihenfolge im geführten Weg: Formfamilien (Konzept §3, fachlich noch freizugeben). Übersicht: Alphabet-Reihenfolge.
+  // Texte: Buchstabenname und Lautbeschreibung aus dem Lehrbuch (LETTERS, siehe QUELLEN.md). Punkte/Form und Bedienung sind
+  // eigene Formulierungen der Oberfläche (keine Übersetzung religiöser Inhalte).
+  // Ton: nur echte Aufnahmen. Reihenfolge: eigene/importierte Aufnahme (Lehrperson, Noorani-Import) → quranlesenlernen.de
+  // (Ferhat Fidan, privat erlaubt, nur auf dem Gerät). Fehlt ein Ton, sagt die App das. Kein Ersatzton, keine Computerstimme.
+  const V2 = (() => {
+    const KEY = { 'ا': 'alif', 'ب': 'ba', 'ت': 'ta', 'ث': 'tha', 'ج': 'jim', 'ح': 'ha', 'خ': 'kha', 'د': 'dal', 'ذ': 'dhal', 'ر': 'ra', 'ز': 'zay', 'س': 'sin',
+      'ش': 'shin', 'ص': 'sad', 'ض': 'dad', 'ط': 'taa', 'ظ': 'zaa', 'ع': 'ayn', 'غ': 'ghayn', 'ف': 'fa', 'ق': 'qaf', 'ك': 'kaf', 'ل': 'lam', 'م': 'mim',
+      'ن': 'nun', 'ه': 'he', 'و': 'waw', 'ي': 'ya' };
+    const TRAD = [...'ابتثجحخدذرزسشصضطظعغفقكلمنهوي'];
+    const GROUPS = [['ب', 'ت', 'ث'], ['ن', 'ي'], ['ج', 'ح', 'خ'], ['د', 'ذ', 'ر', 'ز'], ['س', 'ش', 'ص', 'ض'], ['ط', 'ظ', 'ع', 'غ'], ['ف', 'ق', 'ك'], ['ل', 'م', 'ه'], ['و', 'ا']];
+    // Punkte: Anzahl und Lage (sichtbares Merkmal der Schrift)
+    const DOTS = { 'ب': [1, 'u'], 'ت': [2, 'o'], 'ث': [3, 'o'], 'ج': [1, 'u'], 'ح': [0], 'خ': [1, 'o'], 'د': [0], 'ذ': [1, 'o'], 'ر': [0], 'ز': [1, 'o'], 'س': [0], 'ش': [3, 'o'],
+      'ص': [0], 'ض': [1, 'o'], 'ط': [0], 'ظ': [1, 'o'], 'ع': [0], 'غ': [1, 'o'], 'ف': [1, 'o'], 'ق': [2, 'o'], 'ك': [0], 'ل': [0], 'م': [0], 'ن': [1, 'o'], 'ه': [0],
+      'و': [0], 'ي': [2, 'u'], 'ا': [0] };
+    const NOLEFT = new Set(['ا', 'د', 'ذ', 'ر', 'ز', 'و']);
+    const TW = '\u0640';
+    const forms = c => NOLEFT.has(c) ? [['iso', c], ['fin', TW + c]] : [['iso', c], ['ini', c + TW], ['med', TW + c + TW], ['fin', TW + c]];
+    // Geführter Weg: Einführung → je Buchstabe Kennenlernen (0), Merkmal & Laut (1), Schreibformen (2) → Gruppenvergleich → Alphabet-Wiederholung
+    const PATH = ['intro'];
+    GROUPS.forEach((g, gi) => { g.forEach(c => { for (let s = 0; s < 3; s++) PATH.push(`b-${KEY[c]}-${s}`); }); PATH.push(`check-${gi + 1}`); });
+    PATH.push('check-all', 'fertig');
+    const byKey = Object.fromEntries(Object.entries(KEY).map(([c, k]) => [k, c]));
+    const groupOf = c => GROUPS.findIndex(g => g.includes(c)) + 1;
+    // Abhängigkeitstest (Abnahme 1/6): jede Abfrage nur mit vorher eingeführten Buchstaben und Formen
+    function validate() {
+      const seen = new Set(), errs = [];
+      for (const step of PATH) {
+        const p = step.split('-');
+        if (p[0] === 'b') { if (p[2] === '2' && !seen.has('l:' + p[1])) errs.push(step + ': Formen vor Buchstabe'); seen.add((p[2] === '2' ? 'f:' : 'l:') + p[1]); }
+        if (p[0] === 'check') {
+          const need = p[1] === 'all' ? TRAD : GROUPS[+p[1] - 1];
+          for (const c of need) if (!seen.has('l:' + KEY[c]) || !seen.has('f:' + KEY[c])) errs.push(step + ': ' + c + ' noch nicht eingeführt');
+        }
+      }
+      if (new Set(Object.values(KEY)).size !== 28 || TRAD.length !== 28 || GROUPS.flat().length !== 28) errs.push('28 Buchstaben');
+      return errs;
+    }
+    return { KEY, TRAD, GROUPS, DOTS, NOLEFT, forms, PATH, byKey, groupOf, validate };
+  })();
+  window.__sakinaLernenTest = Object.assign(window.__sakinaLernenTest || {}, { v2: V2 });
+
+  const LBY = Object.fromEntries(LETTERS.map(l => [l.c, l]));
+  const v2st = () => Object.assign({ ver: 1, pos: null, intro: 0, l: {}, f: {}, chk: {}, miss: {}, slow: false }, st('v2', {}));
+  const v2sv = p => sv('v2', p);
+  const v2name = c => letterName(LBY[c]);
+
+  // --- Ton: Name des Buchstabens (Audio-ID name.<key>) ---
+  const V2A = new Audio(); V2A.preload = 'auto';
+  let v2url = null;
+  function v2stop() { try { V2A.pause(); } catch {} }
+  addEventListener('hashchange', v2stop);
+  async function nameAudio(c) {
+    // 1. eigene oder importierte Aufnahme unter der neuen ID, 2. ältere Aufnahme unter dem arabischen Namen (Gerät),
+    // 3. quranlesenlernen.de direkt (nur mit Internet). Ergebnis mit Herkunft, damit die App sie ehrlich nennt.
+    const id = 'v2:name.' + V2.KEY[c];
+    let b = await recGet(id); if (b) return { blob: b, src: 'own' };
+    b = await recGet(AR_NAME[c]); if (b) return { blob: b, src: 'device' };
+    const f = QLL.names[c]; if (f) return { url: QLL.base + '2020_03_' + f + '.mp3', src: 'qll' };
+    return null;
+  }
+  const v2audit = () => st('v2audit', {});
+  async function playName(c, btn) {
+    v2stop();
+    const box = btn && btn.closest('[data-v2audio]'), note = box && box.querySelector('.lv2-anote');
+    const a = await nameAudio(c).catch(() => null);
+    if (!a) { if (note) note.textContent = T('v2_no_audio'); return; }
+    if (v2url) { URL.revokeObjectURL(v2url); v2url = null; }
+    V2A.src = a.blob ? (v2url = URL.createObjectURL(a.blob)) : a.url;
+    V2A.preservesPitch = true; V2A.playbackRate = v2st().slow ? 0.75 : 1;
+    btn && btn.classList.add('on');
+    V2A.onended = V2A.onpause = () => btn && btn.classList.remove('on');
+    try { await V2A.play(); if (note) note.textContent = srcNote(c, a.src); }
+    catch (e) { btn && btn.classList.remove('on'); if (note) note.textContent = T(navigator.onLine === false ? 'v2_audio_offline' : 'v2_audio_fail'); }
+  }
+  function srcNote(c, src) {
+    const ok = v2audit()['name.' + V2.KEY[c]] === 'ok';
+    const s = src === 'qll' ? T('v2_src_qll') : src === 'own' ? T('v2_src_own') : T('v2_src_device');
+    return s + ' · ' + T(ok ? 'v2_checked' : 'v2_unchecked');
+  }
+  const audioBtn = (c, label) => `<div class="lv2-audio" data-v2audio><button class="lv2-play" data-v2play="${E(c)}">${IC_PLAY}<span>${E(label || T('v2_listen'))}</span></button>
+    <button class="lv2-again" data-v2play="${E(c)}">${E(T('v2_again'))}</button><p class="lv2-anote" aria-live="polite"></p></div>`;
+  function bindAudio(root) {
+    // Knöpfe ausserhalb eines Hörblocks (Formen, Karten) melden über den ersten Hörblock der Seite
+    root.querySelectorAll('[data-v2play]').forEach(b => b.onclick = () => { const box = b.closest('[data-v2audio]') || root.querySelector('[data-v2audio]'); playName(b.dataset.v2play, box && box.querySelector('.lv2-play')); });
+    const sl = root.querySelector('[data-v2slow]');
+    if (sl) sl.onchange = () => { const p = v2st(); p.slow = sl.checked; v2sv(p); };
+  }
+  const slowBox = () => `<label class="check lv2-slow"><input type="checkbox" data-v2slow${v2st().slow ? ' checked' : ''}> ${E(T('v2_slow'))}</label>`;
+
+  // --- Bausteine ---
+  const nav = (back, next, nextLabel) => `<div class="lv2-nav">${back ? `<a class="lv2-back" href="${back}">‹ ${E(T('v2_back'))}</a>` : '<span></span>'}
+    ${next ? `<a class="lv2-main" href="${next}">${E(nextLabel)} ›</a>` : ''}</div>`;
+  const big = c => `<div class="lv2-big" lang="ar" dir="rtl">${E(c)}</div>`;
+  function dotsText(c) {
+    const [n, pos] = V2.DOTS[c];
+    if (!n) return T('v2_dots0');
+    return T('v2_dots' + n + (pos === 'u' ? 'u' : 'o'));
+  }
+  const stepHref = s => '#lernen-v2-' + s;
+  function nextOf(step) { const i = V2.PATH.indexOf(step); return i >= 0 && i < V2.PATH.length - 1 ? V2.PATH[i + 1] : null; }
+  function prevOf(step) { const i = V2.PATH.indexOf(step); return i > 0 ? V2.PATH[i - 1] : null; }
+  function stepLabel(step) {
+    const p = step.split('-');
+    if (p[0] === 'b') { const c = V2.byKey[p[1]]; return `${v2name(c)} · ${T(['v2_s0', 'v2_s1', 'v2_s2'][+p[2]])}`; }
+    if (p[0] === 'check') return p[1] === 'all' ? T('v2_checkall') : T('v2_check') + ' ' + p[1];
+    return T(step === 'intro' ? 'v2_intro_t' : 'v2_done_t');
+  }
+  function setPos(step, free) {
+    const p = v2st();
+    if (!free && V2.PATH.includes(step)) {
+      // Weiterlernen zeigt immer den weitesten erreichten Schritt des geführten Wegs
+      if (!p.pos || V2.PATH.indexOf(step) >= V2.PATH.indexOf(p.pos)) p.pos = step;
+    }
+    p.last = step; v2sv(p);
+    remember('#lernen-v2-' + step, stepLabel(step));
+  }
+  const learnedList = () => { const p = v2st(); return V2.TRAD.filter(c => p.l[V2.KEY[c]] && p.f[V2.KEY[c]]); };
+
+  // --- Ansichten ---
+  function vStart(ctx) {
+    const p = v2st();
+    ctx.setHeader(T('v2_title'), 'lernen');
+    const cont = p.pos && p.pos !== 'intro';
+    ctx.view.innerHTML = `<div class="lernen lv2">
+      <p class="lv2-lead">${E(T('v2_lead'))}</p>
+      <a class="lv2-hero" href="${stepHref(p.pos || 'intro')}"><span class="lv2-hero-ar" lang="ar">ب</span>
+        <span><b>${E(T(cont ? 'v2_continue' : 'v2_begin'))}</b><small>${E(cont ? stepLabel(p.pos) : T('v2_begin_s'))}</small></span></a>
+      <div class="lv2-menu">
+        <a class="lernen-level" href="#lernen-v2-alle"><span class="lernen-lvnum" lang="ar">أ</span><span class="lernen-lvmain"><b>${E(T('v2_all'))}</b><small>${E(T('v2_all_s'))}</small></span><span class="lernen-chev">›</span></a>
+        <a class="lernen-level" href="#lernen-v2-weg"><span class="lernen-lvnum">1–6</span><span class="lernen-lvmain"><b>${E(T('v2_path'))}</b><small>${E(T('v2_path_s'))}</small></span><span class="lernen-chev">›</span></a>
+        <a class="lernen-level" href="#lernen-v2-wdh"><span class="lernen-lvnum">↻</span><span class="lernen-lvmain"><b>${E(T('v2_rep'))}</b><small>${E(T('v2_rep_s').replace('{n}', learnedList().length))}</small></span><span class="lernen-chev">›</span></a>
+        <a class="lernen-level" href="#lernen-stufe-6"><span class="lernen-lvnum">▤</span><span class="lernen-lvmain"><b>${E(T('v2_page'))}</b><small>${E(T('v2_page_s'))}</small></span><span class="lernen-chev">›</span></a>
+      </div>
+      <p class="lernen-links"><a href="#lernen-v2-audio">${E(T('v2_audio_t'))}</a> · <a href="#lernen-quellen">${E(T('sources'))}</a></p>
+    </div>`;
+  }
+  function vIntro(ctx) {
+    ctx.setHeader(T('v2_intro_t'), 'lernen-v2');
+    setPos('intro');
+    const p = v2st(); p.intro = Date.now(); v2sv(p);
+    ctx.view.innerHTML = `<div class="lernen lv2">
+      <h2 class="lv2-h">${E(T('v2_dir_h'))}</h2><p class="lv2-p">${E(T('v2_dir_p'))}</p>
+      <div class="lv2-dir" aria-hidden="true"><span class="lv2-arrow">←</span><span lang="ar" dir="rtl">ث ت ب</span></div>
+      <p class="lv2-small">${E(T('v2_dir_note'))}</p>
+      <h2 class="lv2-h">${E(T('v2_how_h'))}</h2>
+      <ol class="lv2-steps"><li>${E(T('v2_how_1'))}</li><li>${E(T('v2_how_2'))}</li><li>${E(T('v2_how_3'))}</li><li>${E(T('v2_how_4'))}</li></ol>
+      <h2 class="lv2-h">${E(T('v2_btn_h'))}</h2><p class="lv2-p">${E(T('v2_btn_p'))}</p>
+      ${nav('#lernen-v2', stepHref(nextOf('intro')), T('v2_first'))}</div>`;
+  }
+  function vLetter(ctx, key, s, free) {
+    const c = V2.byKey[key]; if (!c) return ctx.go('#lernen-v2');
+    const l = LBY[c], step = `b-${key}-${s}`;
+    ctx.setHeader(v2name(c), free ? 'lernen-v2-alle' : 'lernen-v2');
+    setPos(step, free);
+    const p = v2st();
+    const nxt = free ? (s < 2 ? `#lernen-v2-b-${key}-${s + 1}-frei` : '#lernen-v2-alle') : stepHref(nextOf(step));
+    const prv = free ? (s > 0 ? `#lernen-v2-b-${key}-${s - 1}-frei` : '#lernen-v2-alle') : stepHref(prevOf(step));
+    const nextLabel = free ? (s < 2 ? T(['v2_to_s1', 'v2_to_s2'][s]) : T('v2_to_all')) : (() => {
+      const n = nextOf(step), q = n.split('-');
+      return q[0] === 'b' ? (q[2] === '0' ? T('v2_next_letter') : T(['', 'v2_to_s1', 'v2_to_s2'][+q[2]])) : q[0] === 'check' ? T('v2_to_check') : T('v2_continue'); })();
+    let body = '';
+    if (s === 0) {
+      body = `${big(c)}<p class="lv2-name">${E(v2name(c))}</p>
+        <p class="lv2-p">${E(T('v2_meet').replace('{name}', v2name(c)))}</p>
+        ${audioBtn(c, T('v2_listen_name'))}
+        <p class="lv2-say">${E(T('v2_say'))}</p>
+        <details class="lv2-why"><summary>${E(T('v2_name_vs_sound_q'))}</summary><p>${E(T('v2_name_vs_sound'))}</p></details>
+        ${l.alif ? `<p class="lv2-note">${E(T('v2_alif_note'))}</p>` : ''}`;
+      if (!free) { p.l[key] = p.l[key] || Date.now(); v2sv(p); }
+    } else if (s === 1) {
+      const snd = L() === 'sq' ? l.sq[1] : L() === 'de' ? l.de[1] : letterSound(l);
+      const desc = L() === 'de' ? l.de_d : L() === 'sq' ? '' : l.en_d;
+      const note = L() === 'sq' ? l.sq_n : L() === 'de' ? l.de_n : l.en_n;
+      body = `${big(c)}<p class="lv2-name">${E(v2name(c))}</p>
+        <h2 class="lv2-h">${E(T('v2_look'))}</h2><p class="lv2-p">${E(dotsText(c))}${V2.NOLEFT.has(c) ? ' ' + E(T('v2_noleft_short')) : ''}</p>
+        <h2 class="lv2-h">${E(T('v2_sound_h'))}</h2>
+        <p class="lv2-p"><b>${E(snd)}</b>${desc ? ' – ' + E(desc) : ''}</p>
+        ${note ? `<p class="lv2-p">${E(note)}</p>` : ''}
+        ${L() === 'en' || C.lang === 'ar' ? `<p class="lv2-small">${E(T('ai_note'))}</p>` : ''}
+        <p class="lv2-src">${E(T('v2_book_src'))}</p>
+        ${l.h ? `<p class="lv2-note">${E(T('v2_strong'))}</p>` : ''}
+        ${audioBtn(c, T('v2_listen_name'))}<p class="lv2-say">${E(T('v2_say'))}</p>
+        <p class="lv2-small">${E(T('v2_sound_later'))}</p>`;
+    } else {
+      const fs = V2.forms(c);
+      body = `<p class="lv2-p">${E(T('v2_forms_p'))}</p>
+        <div class="lv2-forms">${fs.map(([k, t]) => `<div class="lv2-form"><span class="lv2-fchar" lang="ar" dir="rtl">${E(t)}</span><small>${E(T('v2_f_' + k))}</small>
+          <button class="lv2-fplay" data-v2play="${E(c)}" aria-label="${E(T('v2_listen_name') + ': ' + T('v2_f_' + k))}">${IC_PLAY}</button></div>`).join('')}</div>
+        <div data-v2audio class="lv2-audio lv2-audio-sm"><span class="lv2-play" hidden></span><p class="lv2-anote" aria-live="polite"></p></div>
+        <p class="lv2-p">${E(T('v2_stroke'))}</p>
+        ${V2.NOLEFT.has(c) ? `<p class="lv2-note">${E(T('v2_noleft'))}</p>` : ''}
+        <p class="lv2-small">${E(T('v2_forms_same_name'))}</p>`;
+      if (!free) { p.f[key] = p.f[key] || Date.now(); v2sv(p); }
+    }
+    const pct = free ? null : Math.round(V2.PATH.indexOf(step) / (V2.PATH.length - 1) * 100);
+    ctx.view.innerHTML = `<div class="lernen lv2">
+      ${pct != null ? `<div class="lv2-prog" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>` : `<p class="lv2-small">${E(T('v2_free_note'))}</p>`}
+      <p class="lv2-kicker">${E(T(['v2_s0', 'v2_s1', 'v2_s2'][s]))}</p>
+      ${body}${slowBox()}
+      ${nav(prv, nxt, nextLabel)}</div>`;
+    bindAudio(ctx.view);
+  }
+  // Vergleich: zuerst alle gelernten Buchstaben der Gruppe noch einmal ansehen, dann «Welcher ist …?»
+  function vCheck(ctx, g) {
+    const all = g === 'all';
+    const letters = all ? V2.TRAD : V2.GROUPS[+g - 1];
+    if (!letters) return ctx.go('#lernen-v2');
+    const step = 'check-' + g;
+    ctx.setHeader(all ? T('v2_checkall') : T('v2_check'), 'lernen-v2');
+    const p = v2st();
+    const missing = letters.filter(c => !p.l[V2.KEY[c]] || !p.f[V2.KEY[c]]);
+    if (missing.length) {
+      // Nicht abfragen, was noch nicht gelernt wurde: zurück zum ersten fehlenden Schritt
+      ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-p">${E(T('v2_check_locked'))}</p>
+        <div class="lv2-cards">${missing.map(c => `<a class="lv2-card" href="#lernen-v2-b-${V2.KEY[c]}-0"><span lang="ar">${E(c)}</span><small>${E(v2name(c))}</small></a>`).join('')}</div>
+        ${nav('#lernen-v2', '#lernen-v2-b-' + V2.KEY[missing[0]] + '-0', T('v2_learn_first'))}</div>`;
+      return;
+    }
+    setPos(step);
+    ctx.view.innerHTML = `<div class="lernen lv2">
+      <p class="lv2-p">${E(T(all ? 'v2_checkall_p' : 'v2_check_p'))}</p>
+      <div class="lv2-cards">${letters.map(c => `<button class="lv2-card" data-v2play="${E(c)}"><span lang="ar">${E(c)}</span><small>${E(v2name(c))}</small></button>`).join('')}</div>
+      <div data-v2audio class="lv2-audio lv2-audio-sm"><span class="lv2-play" hidden></span><p class="lv2-anote" aria-live="polite"></p></div>
+      <button class="lv2-main lv2-startq">${E(T('v2_check_go'))}</button></div>`;
+    bindAudio(ctx.view);
+    ctx.view.querySelector('.lv2-startq').onclick = () => quiz(ctx, letters, step, all ? 12 : Math.max(4, letters.length * 2));
+  }
+  // Kleine Lernkontrolle ohne Zeitdruck und ohne Punkte. Antworten nur aus der gezeigten, schon gelernten Auswahl.
+  function quiz(ctx, letters, step, n) {
+    const order = []; while (order.length < n) order.push(...shuffle(letters)); order.length = n;
+    let i = 0, wrong = 0;
+    const p0 = v2st();
+    const ask = () => {
+      if (ctx.isActive && !ctx.isActive()) return;
+      if (i >= order.length) return finish();
+      const target = order[i];
+      const opts = letters.length <= 4 ? shuffle(letters) : shuffle([target, ...shuffle(letters.filter(x => x !== target)).slice(0, 3)]);
+      ctx.view.innerHTML = `<div class="lernen lv2">
+        <div class="lv2-prog"><i style="width:${Math.round(i / order.length * 100)}%"></i></div>
+        <p class="lv2-q">${E(T('v2_which').replace('{name}', v2name(target)))}</p>
+        ${audioBtn(target, T('v2_listen_name'))}
+        <div class="lv2-opts">${opts.map(c => `<button class="lv2-opt" data-c="${E(c)}" lang="ar">${E(c)}</button>`).join('')}</div>
+        <div class="lv2-fb" aria-live="polite"></div>
+        <p class="lv2-small">${E(T('v2_no_pressure'))}</p></div>`;
+      bindAudio(ctx.view);
+      ctx.view.querySelectorAll('.lv2-opt').forEach(b => b.onclick = () => {
+        const fb = ctx.view.querySelector('.lv2-fb');
+        if (b.dataset.c === target) {
+          b.classList.add('ok'); ctx.view.querySelectorAll('.lv2-opt').forEach(x => x.disabled = true);
+          fb.innerHTML = `<p class="lv2-good">${E(T('v2_right'))}</p><button class="lv2-main" data-n>${E(T('v2_next_q'))}</button>`;
+          fb.querySelector('[data-n]').onclick = () => { i++; ask(); };
+        } else {
+          wrong++; b.classList.add('no'); b.disabled = true;
+          const p = v2st(); p.miss[V2.KEY[target]] = (p.miss[V2.KEY[target]] || 0) + 1; v2sv(p);
+          // Freundlich erklären: richtigen Buchstaben gross zeigen, Merkmal nennen, Name hörbar, neuer Versuch
+          fb.innerHTML = `<div class="lv2-help">${big(target)}<p class="lv2-name">${E(v2name(target))}</p>
+            <p class="lv2-p">${E(dotsText(target))}</p><p class="lv2-p">${E(T('v2_wrong').replace('{a}', v2name(b.dataset.c)))}</p>
+            <a class="lv2-back" href="#lernen-v2-b-${V2.KEY[target]}-1">${E(T('v2_relearn'))}</a></div>`;
+        }
+      });
+    };
+    const finish = () => {
+      const p = v2st(); p.chk[step.slice(6)] = Date.now(); v2sv(p);
+      const nx = nextOf(step);
+      const weak = letters.filter(c => v2st().miss[V2.KEY[c]] > (p0.miss[V2.KEY[c]] || 0));
+      ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-good">${E(T('v2_check_done'))}</p>
+        ${weak.length ? `<p class="lv2-p">${E(T('v2_weak'))}</p><div class="lv2-cards">${weak.map(c => `<a class="lv2-card" href="#lernen-v2-b-${V2.KEY[c]}-1"><span lang="ar">${E(c)}</span><small>${E(v2name(c))}</small></a>`).join('')}</div>` : ''}
+        <div class="lv2-nav"><button class="lv2-back" data-again>↻ ${E(T('v2_again_check'))}</button>${nx ? `<a class="lv2-main" href="${stepHref(nx)}">${E(T('v2_continue'))} ›</a>` : ''}</div></div>`;
+      ctx.view.querySelector('[data-again]').onclick = () => quiz(ctx, letters, step, n);
+      setPos(nx || step);
+    };
+    ask();
+  }
+  function vDone(ctx) {
+    ctx.setHeader(T('v2_done_t'), 'lernen-v2'); setPos('fertig');
+    ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-good">${E(T('v2_done_p'))}</p><p class="lv2-p">${E(T('v2_done_next'))}</p>
+      ${nav('#lernen-v2', '#lernen-v2-weg', T('v2_path'))}</div>`;
+  }
+  function vAll(ctx) {
+    ctx.setHeader(T('v2_all'), 'lernen-v2');
+    const p = v2st();
+    ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-p">${E(T('v2_all_p'))}</p>
+      <div class="lv2-cards lv2-alpha">${V2.TRAD.map(c => { const k = V2.KEY[c], d = p.l[k] && p.f[k];
+        return `<a class="lv2-card${d ? ' done' : ''}" href="#lernen-v2-b-${k}-0-frei"><span lang="ar">${E(c)}</span><small>${E(v2name(c))}</small>${d ? IC_CHECK : ''}</a>`; }).join('')}</div>
+      ${nav('#lernen-v2', stepHref(p.pos || 'intro'), T(p.pos ? 'v2_continue' : 'v2_begin'))}</div>`;
+  }
+  function vRepeat(ctx) {
+    ctx.setHeader(T('v2_rep'), 'lernen-v2');
+    const L2 = learnedList();
+    if (L2.length < 2) { ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-p">${E(T('v2_rep_empty'))}</p>${nav('#lernen-v2', stepHref(v2st().pos || 'intro'), T('v2_continue'))}</div>`; return; }
+    const p = v2st();
+    const weak = L2.filter(c => p.miss[V2.KEY[c]]).sort((a, b) => p.miss[V2.KEY[b]] - p.miss[V2.KEY[a]]);
+    ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-p">${E(T('v2_rep_p').replace('{n}', L2.length))}</p>
+      <div class="lv2-cards">${L2.map(c => `<a class="lv2-card" href="#lernen-v2-b-${V2.KEY[c]}-0-frei"><span lang="ar">${E(c)}</span><small>${E(v2name(c))}</small></a>`).join('')}</div>
+      ${weak.length ? `<p class="lv2-small">${E(T('v2_rep_weak'))} <span lang="ar">${weak.map(E).join(' ')}</span></p>` : ''}
+      <button class="lv2-main lv2-startq">${E(T('v2_rep_go'))}</button></div>`;
+    ctx.view.querySelector('.lv2-startq').onclick = () => quiz(ctx, weak.length >= 2 ? [...new Set([...weak, ...shuffle(L2)])].slice(0, 6) : shuffle(L2).slice(0, 6), 'check-wdh', 8);
+  }
+  function vPath(ctx) {
+    ctx.setHeader(T('v2_path'), 'lernen-v2');
+    const p = v2st(), done1 = !!p.chk.all;
+    const L2 = learnedList().length;
+    const rows = [1, 2, 3, 4, 5, 6].map(n => {
+      const href = n === 1 ? stepHref(p.pos || 'intro') : n === 6 ? '#lernen-stufe-6' : null;
+      const s = n === 1 ? T('v2_p1_s').replace('{n}', L2) : T('v2_p' + n + '_s');
+      return `<${href ? `a href="${href}"` : 'div'} class="lernen-level${href ? '' : ' lv2-later'}"><span class="lernen-lvnum">${n}</span><span class="lernen-lvmain"><b>${E(T('v2_p' + n))}</b><small>${E(s)}</small>
+        ${n > 1 && n < 6 ? `<small class="lv2-state">${E(T(done1 ? 'v2_p_wip' : 'v2_p_after1'))}</small>` : ''}</span>${href ? '<span class="lernen-chev">›</span>' : ''}</${href ? 'a' : 'div'}>`;
+    }).join('');
+    ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-p">${E(T('v2_path_p'))}</p><div class="lv2-menu">${rows}</div>
+      <p class="lv2-small">${E(T('v2_old_course'))} <a href="#lernen-stufe-1">${E(T('v2_old_link'))}</a></p></div>`;
+  }
+  // Audio-Übersicht und Prüfmodus für die Lehrperson: benötigt / vorhanden / geprüft (Abnahme 2, Audit A02)
+  async function vAudio(ctx) {
+    ctx.setHeader(T('v2_audio_t'), 'lernen-v2');
+    const au = v2audit();
+    const rows = [];
+    for (const c of V2.TRAD) { const a = await nameAudio(c).catch(() => null); rows.push({ c, a, id: 'name.' + V2.KEY[c] }); }
+    if (ctx.isActive && !ctx.isActive()) return;
+    const n = rows.length, have = rows.filter(r => r.a).length, ok = rows.filter(r => au[r.id] === 'ok').length, bad = rows.filter(r => au[r.id] === 'bad').length;
+    ctx.view.innerHTML = `<div class="lernen lv2"><p class="lv2-p">${E(T('v2_audio_p'))}</p>
+      <table class="lv2-table"><thead><tr><th>${E(T('v2_a_type'))}</th><th>${E(T('v2_a_need'))}</th><th>${E(T('v2_a_have'))}</th><th>${E(T('v2_a_ok'))}</th><th>${E(T('v2_a_bad'))}</th></tr></thead>
+      <tbody><tr><td>${E(T('v2_a_names'))}</td><td>${n}</td><td>${have}</td><td>${ok}</td><td>${bad}</td></tr></tbody></table>
+      <p class="lv2-small">${E(T('v2_audio_rest'))}</p>
+      <h2 class="lv2-h">${E(T('v2_review_h'))}</h2><p class="lv2-small">${E(T('v2_review_p'))}</p>
+      <div class="lv2-review">${rows.map(r => `<div class="lv2-rrow" data-v2audio><span lang="ar" class="lv2-rc">${E(r.c)}</span><span class="lv2-rn">${E(v2name(r.c))}<small>${E(r.a ? (r.a.src === 'qll' ? T('v2_src_qll') : r.a.src === 'own' ? T('v2_src_own') : T('v2_src_device')) : T('v2_no_audio'))}</small><small class="lv2-anote"></small></span>
+        ${r.a ? `<button class="lv2-fplay lv2-play" data-v2play="${E(r.c)}" aria-label="${E(T('v2_listen'))}">${IC_PLAY}</button>
+        <button class="lv2-ok${au[r.id] === 'ok' ? ' on' : ''}" data-rv="${r.id}" data-v="ok">${E(T('v2_a_fits'))}</button><button class="lv2-ok${au[r.id] === 'bad' ? ' on' : ''}" data-rv="${r.id}" data-v="bad">${E(T('v2_a_wrong'))}</button>` : ''}</div>`).join('')}</div>
+      <p class="lernen-links"><a href="#lernen-aufnahmen">${E(T('v2_a_import'))}</a></p></div>`;
+    bindAudio(ctx.view);
+    ctx.view.querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { const m = v2audit(); m[b.dataset.rv] = m[b.dataset.rv] === b.dataset.v ? undefined : b.dataset.v; sv('v2audit', m); vAudio(ctx); });
+  }
+  function viewV2(ctx, args) {
+    C = ctx; stopAudio(); v2stop();
+    const [a, b, s, f] = args;
+    if (!a) return vStart(ctx);
+    if (a === 'intro') return vIntro(ctx);
+    if (a === 'b') return vLetter(ctx, b, Math.min(2, Math.max(0, +s || 0)), f === 'frei');
+    if (a === 'check') return vCheck(ctx, b);
+    if (a === 'fertig') return vDone(ctx);
+    if (a === 'alle') return vAll(ctx);
+    if (a === 'wdh') return vRepeat(ctx);
+    if (a === 'weg') return vPath(ctx);
+    if (a === 'audio') return vAudio(ctx);
+    ctx.go('#lernen-v2');
+  }
+
   // ---------- Registrierung ----------
   const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6M8 12h4"/><path d="M18 19h2"/></svg>';
   Sakina.register({
@@ -1858,6 +2268,7 @@
       'lernen-fluss': (ctx, a) => viewFlow(ctx, a),
       'lernen-aufnahmen': ctx => viewRec(ctx),
       'lernen-kurs': (ctx, a) => viewKurs(ctx, a),
+      'lernen-v2': (ctx, a) => viewV2(ctx, a),
       'lernen-quellen': ctx => viewSources(ctx)
     },
     menu: [{ route: 'lernen', icon: ICON, label: 'lernen_title' }],

@@ -29,7 +29,8 @@
       else if (/^(bukhari|muslim)\/\d+\.json$/.test(path) && p.books[path.replace('.json', '')]) mem[path] = p.books[path.replace('.json', '')];
       else if (/^search-/.test(path)) {
         const c = path.slice(7, -5);
-        mem[path] = Object.entries(p.books).filter(([k]) => k.startsWith(c + '/')).flatMap(([k, rows]) => rows.map(r => [r[0], +k.split('/')[1], r[2]]));
+        mem[path] = Object.entries(p.books).filter(([k]) => k.startsWith(c + '/')).flatMap(([k, rows]) => rows.map(r => [r[0], +k.split('/')[1], r[2], r[1]]));
+        mem[path].partial = true;
       } else throw e;
     }
     return mem[path];
@@ -39,7 +40,12 @@
   // ---------- Einstellungen / Favoriten ----------
   const opt = (ctx) => ({ ar: ctx.store.get('showAr', true), en: ctx.store.get('showEn', true) });
   const favs = (ctx) => ctx.store.get('favs', []);
-  const favKey = (c, b, n) => `${c}|${b}|${n}`;
+  // Eindeutige interne ID: Sammlung | Buch | sichtbare Nummer | Nr. im Buch (inbook).
+  // Grund: In Bukhari gibt es 25 Fälle, in denen dieselbe Nummer im selben Buch für zwei verschiedene Texte steht.
+  // Alte Favoriten (ohne inbook) werden in favorites() eindeutig zugeordnet oder zur Auswahl angezeigt, nie geraten.
+  const favKey = (c, b, n, i) => `${c}|${b}|${n}|${i}`;
+  const rowsFor = (rows, n, i) => (rows || []).filter(r => r[0] === n && (i == null || i === '' || r[1] === +i));
+  const hRoute = (c, b, n, i) => `#hadith-h-${c}-${b}-${encodeURIComponent(n)}-${i}`;
   function toggleFav(ctx, k) {
     const f = favs(ctx); const i = f.indexOf(k);
     if (i >= 0) f.splice(i, 1); else f.unshift(k);
@@ -66,7 +72,7 @@
   }
   function card(ctx, col, b, row, o) {
     const [n, inbook, en, ar] = row;
-    const k = favKey(col.id, b, n); const isF = favs(ctx).includes(k);
+    const k = favKey(col.id, b, n, inbook); const isF = favs(ctx).includes(k);
     return `<article class="hadith-card" data-k="${ctx.esc(k)}">
       <div class="hadith-head">
         <span class="hadith-no">${ctx.esc(n)}</span>
@@ -91,6 +97,8 @@
       const art = btn.closest('.hadith-card'); const k = art.dataset.k;
       if (btn.dataset.act === 'fav') {
         const on = toggleFav(ctx, k); btn.classList.toggle('on', on); btn.innerHTML = on ? STAR : STAR_O;
+        // Auswahl bei altem, mehrdeutigem Favoriten: alter Eintrag wird durch den gewählten ersetzt
+        if (on && art.dataset.legacy) { ctx.store.set('favs', favs(ctx).filter(x => x !== art.dataset.legacy)); root.querySelectorAll(`[data-legacy="${CSS.escape(art.dataset.legacy)}"]`).forEach(a => a.removeAttribute('data-legacy')); }
       } else if (btn.dataset.act === 'share') {
         const r = lookup(k); if (!r) return;
         const txt = r.cite || citeText(ctx, r.col, r.b, r.row);
@@ -159,7 +167,7 @@
   }
 
   async function book(ctx, args) {
-    const [cid, bs, jump] = args; const b = +bs;
+    const [cid, bs, jump, ji] = args; const b = +bs;
     const v = ctx.view;
     v.innerHTML = `<div class="hadith-wrap"><p class="note">${ctx.esc(ctx.t('hadith_loading'))}</p></div>`;
     let idx, rows;
@@ -177,7 +185,7 @@
     const list = v.querySelector('.hadith-list'); const more = v.querySelector('.hadith-more');
     let shown = 0;
     let start = 0;
-    if (jump) { const i = rows.findIndex(r => r[0] === jump); if (i >= 0) start = Math.max(0, i); }
+    if (jump) { const i = rows.findIndex(r => r[0] === jump && (ji == null || r[1] === +ji)); if (i >= 0) start = Math.max(0, i); }
     shown = start;
     const step = () => {
       const end = Math.min(rows.length, shown + PAGE);
@@ -189,20 +197,23 @@
       list.insertAdjacentHTML('afterbegin', `<button class="btn ghost hadith-prev">${ctx.esc(ctx.t('hadith_show_from_start'))}</button>`);
       list.querySelector('.hadith-prev').onclick = () => ctx.go(`#hadith-book-${cid}-${b}`);
     }
-    bindCards(ctx, list, (k) => { const [, , n] = k.split('|'); const row = rows.find(r => r[0] === n); return row && { col, b, row }; });
+    bindCards(ctx, list, (k) => { const [, , n, i] = k.split('|'); const row = rowsFor(rows, n, i)[0]; return row && { col, b, row }; });
   }
 
   async function single(ctx, args) {
-    const [cid, bs, n] = args; const b = +bs;
+    const [cid, bs, n, i] = args; const b = +bs;
     const v = ctx.view;
     let idx, rows;
     try { idx = await data(ctx, 'index.json'); rows = await data(ctx, `${cid}/${b}.json`); } catch (e) { return errorBox(ctx, v, () => single(ctx, args)); }
-    const col = colOf(idx, cid); const row = rows && rows.find(r => r[0] === n);
-    if (!col || !row) return ctx.go('#hadith');
+    const col = colOf(idx, cid); const found = rowsFor(rows, n, i);
+    if (!col || !found.length) { v.innerHTML = `<div class="hadith-wrap"><p class="note">${ctx.esc(ctx.t('hadith_not_found'))}</p><a class="btn ghost" href="#hadith">${ctx.esc(ctx.t('hadith_title'))}</a></div>`; return; }
     ctx.setHeader(`${col.name} ${n}`, '#hadith');
-    v.innerHTML = `<div class="hadith-wrap">${langNote(ctx)}<div class="hadith-list">${card(ctx, col, b, row, opt(ctx))}</div>
-      <a class="btn ghost" href="#hadith-book-${cid}-${b}-${encodeURIComponent(n)}">${ctx.esc(ctx.t('hadith_open_book'))}</a></div>`;
-    bindCards(ctx, v.querySelector('.hadith-list'), () => ({ col, b, row }));
+    // Alter Link ohne Nr. im Buch und mehrere Texte mit dieser Nummer: alle zeigen, nicht raten
+    const amb = found.length > 1 ? `<p class="note">${ctx.esc(ctx.t('hadith_ambig'))}</p>` : '';
+    const row = found[0];
+    v.innerHTML = `<div class="hadith-wrap">${langNote(ctx)}${amb}<div class="hadith-list">${found.map(r => card(ctx, col, b, r, opt(ctx))).join('')}</div>
+      <a class="btn ghost" href="#hadith-book-${cid}-${b}-${encodeURIComponent(n)}-${row[1]}">${ctx.esc(ctx.t('hadith_open_book'))}</a></div>`;
+    bindCards(ctx, v.querySelector('.hadith-list'), (k) => { const [, , kn, ki] = k.split('|'); const r = rowsFor(found, kn, ki)[0]; return r && { col, b, row: r }; });
   }
 
   async function search(ctx) {
@@ -224,11 +235,12 @@
       ctx.store.set('searchCols', s); run();
     });
     let hits = [], shown = 0, token = 0, target = null;
+    const alive = ctx.isActive || (() => true);
     const page = () => {
       const end = Math.min(hits.length, shown + PAGE);
       target.insertAdjacentHTML('beforeend', hits.slice(shown, end).map(h => {
         const col = colOf(idx, h.c);
-        return `<a class="row hadith-hit" href="#hadith-h-${h.c}-${h.b}-${encodeURIComponent(h.n)}">
+        return `<a class="row hadith-hit" href="${hRoute(h.c, h.b, h.n, h.i)}">
           <span class="main"><span class="t">${ctx.esc(col.name)} ${ctx.esc(h.n)}</span><span class="s" lang="en" dir="ltr">${h.snip}</span></span></a>`;
       }).join(''));
       shown = end; more.hidden = shown >= hits.length;
@@ -242,22 +254,27 @@
       const cols = [...v.querySelectorAll('.chip.on')].map(x => x.dataset.c);
       const numQ = /^\d+[a-z]?$/i.test(q) ? q.toLowerCase() : null;
       const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-      const out = [];
+      const out = [], missing = [], partial = [];
       for (const c of cols) {
-        let rows; try { rows = await data(ctx, `search-${c}.json`); } catch (e) { continue; }
-        if (my !== token) return;
-        for (const [n, b, en] of rows) {
+        let rows; try { rows = await data(ctx, `search-${c}.json`); } catch (e) { missing.push(c); continue; }
+        if (my !== token || !alive()) return;
+        if (rows.partial) partial.push(c);
+        for (const [n, b, en, i] of rows) {
           if (numQ) {
-            if (n.toLowerCase() === numQ || (/^\d+$/.test(numQ) && n.replace(/[a-z]+$/, '') === numQ)) out.push({ c, n, b, snip: ctx.esc(en.slice(0, 160)) + (en.length > 160 ? '…' : '') });
+            if (n.toLowerCase() === numQ || (/^\d+$/.test(numQ) && n.replace(/[a-z]+$/, '') === numQ)) out.push({ c, n, b, i, snip: ctx.esc(en.slice(0, 160)) + (en.length > 160 ? '…' : '') });
             continue;
           }
           const low = en.toLowerCase();
-          if (words.every(w => low.includes(w))) out.push({ c, n, b, snip: snippet(ctx, en, low, words[0]) });
+          if (words.every(w => low.includes(w))) out.push({ c, n, b, i, snip: snippet(ctx, en, low, words[0]) });
         }
       }
-      if (my !== token) return;
+      if (my !== token || !alive()) return;
       hits = out;
-      res.innerHTML = `<p class="meta">${out.length} ${ctx.esc(ctx.t('hadith_hits'))}</p><div class="list"></div>`;
+      // Ehrlich anzeigen, wenn nicht alles durchsucht werden konnte (offline / nur Vorschau)
+      const colName = id => (colOf(idx, id) || { name: id }).name;
+      const warn = (missing.length ? `<p class="note">${ctx.esc(ctx.t('hadith_search_missing'))}: ${missing.map(colName).map(ctx.esc).join(', ')}</p>` : '')
+        + (partial.length ? `<p class="note">${ctx.esc(ctx.t('hadith_search_partial'))}: ${partial.map(colName).map(ctx.esc).join(', ')}</p>` : '');
+      res.innerHTML = `${warn}<p class="meta">${out.length} ${ctx.esc(ctx.t('hadith_hits'))}</p><div class="list"></div>`;
       target = res.querySelector('.list');
       page();
     }
@@ -276,17 +293,35 @@
     const v = ctx.view; const f = favs(ctx);
     if (!f.length) { v.innerHTML = `<div class="hadith-wrap"><p class="note">${ctx.esc(ctx.t('hadith_no_favs'))}</p></div>`; return; }
     let idx; try { idx = await data(ctx, 'index.json'); } catch (e) { return errorBox(ctx, v, () => favorites(ctx)); }
-    const o = opt(ctx); const items = []; const encs = {};
+    const o = opt(ctx); const items = []; const encs = {}; let failed = 0;
+    const out = f.slice(); let changed = false;
     for (const k of f) {
-      const [c, b, n] = k.split('|');
-      if (c === 'enc') { try { const h = await encOne(ctx, n, b); if (h) { encs[k] = h; items.push({ enc: true, k, h, lang: b }); } } catch (e) { /* offline */ } continue; }
-      const col = colOf(idx, c); if (!col) continue;
-      try { const rows = await data(ctx, `${c}/${b}.json`); const row = rows.find(r => r[0] === n); if (row) items.push({ col, b: +b, row }); } catch (e) { /* offline */ }
+      const [c, b, n, i] = k.split('|');
+      if (c === 'enc') { try { const h = await encOne(ctx, n, b); if (h) { encs[k] = h; items.push({ enc: true, k, h, lang: b }); } else failed++; } catch (e) { failed++; } continue; }
+      const col = colOf(idx, c); if (!col) { failed++; continue; }
+      let rows; try { rows = await data(ctx, `${c}/${b}.json`); } catch (e) { failed++; continue; }
+      const found = rowsFor(rows, n, i);
+      if (!found.length) { failed++; continue; }
+      if (i == null && found.length === 1) {
+        // alter Favorit, eindeutig: auf neue ID umstellen
+        const nk = favKey(c, b, n, found[0][1]); out[out.indexOf(k)] = nk; changed = true;
+        items.push({ col, b: +b, row: found[0] });
+      } else if (i == null) {
+        items.push({ ambig: k, col, b: +b, rows: found });
+      } else items.push({ col, b: +b, row: found[0] });
     }
-    v.innerHTML = `<div class="hadith-wrap">${langNote(ctx)}<div class="hadith-list">${items.map(x => x.enc ? encCard(ctx, x.h, x.lang, false) : card(ctx, x.col, x.b, x.row, o)).join('')}</div></div>`;
+    if (changed && ctx.isActive && !ctx.isActive()) return;
+    if (changed) ctx.store.set('favs', out.filter((x, j) => out.indexOf(x) === j));
+    const cardOf = x => x.enc ? encCard(ctx, x.h, x.lang, false)
+      : x.ambig ? `<div class="hadith-ambig"><p class="note">${ctx.esc(ctx.t('hadith_ambig_fav'))}</p>${x.rows.map(r => card(ctx, x.col, x.b, r, o).replace('<article class="hadith-card"', `<article class="hadith-card" data-legacy="${ctx.esc(x.ambig)}"`)).join('')}</div>`
+      : card(ctx, x.col, x.b, x.row, o);
+    v.innerHTML = `<div class="hadith-wrap">${langNote(ctx)}${failed ? `<p class="note">${ctx.esc(ctx.t('hadith_favs_unavailable').replace('{n}', failed))}</p><button class="btn ghost hadith-retry">${ctx.esc(ctx.t('hadith_retry'))}</button>` : ''}<div class="hadith-list">${items.map(cardOf).join('')}</div></div>`;
+    const rb = v.querySelector('.hadith-retry'); if (rb) rb.onclick = () => favorites(ctx);
     bindCards(ctx, v.querySelector('.hadith-list'), (k) => {
       if (encs[k]) return { cite: encCite(ctx, encs[k], k.split('|')[1]) };
-      const [c, b, n] = k.split('|'); return items.find(x => !x.enc && x.col.id === c && x.b === +b && x.row[0] === n);
+      const [c, b, n, i] = k.split('|');
+      for (const x of items) { if (x.enc || x.col.id !== c || x.b !== +b) continue; const r = rowsFor(x.ambig ? x.rows : [x.row], n, i)[0]; if (r) return { col: x.col, b: x.b, row: r }; }
+      return null;
     });
   }
 
@@ -452,7 +487,7 @@
     try { h = await ofDay(ctx); idx = await data(ctx, 'index.json'); } catch (e) { el.innerHTML = `<div class="hadith-widget"><p class="note">${ctx.esc(ctx.t('hadith_error'))}</p></div>`; return; }
     if (!h) { el.innerHTML = ''; return; }
     const col = colOf(idx, h.c); const o = opt(ctx);
-    el.innerHTML = `<a class="hadith-widget" href="#hadith-h-${h.c}-${h.b}-${encodeURIComponent(h.n)}">
+    el.innerHTML = `<a class="hadith-widget" href="${hRoute(h.c, h.b, h.n, h.i)}">
       <div class="hadith-wlabel">${ctx.esc(ctx.t('hadith_widget_day'))}</div>
       ${o.ar ? `<p class="arabic hadith-ar hadith-clamp" dir="rtl" lang="ar">${ctx.esc(h.ar)}</p>` : ''}
       <p class="tr hadith-en hadith-clamp" lang="en" dir="ltr">${ctx.esc(h.en)}</p>
@@ -488,7 +523,8 @@
       hadith_title: 'Hadith', hadith_widget_day: 'Hadith des Tages', hadith_search: 'Hadith-Suche',
       hadith_search_ph: 'Suchen (Englisch) oder Nummer, z. B. 1 oder 8a', hadith_search_hint: 'Die Suche durchsucht den englischen Text. Eine Nummer findet den Hadith direkt.',
       hadith_count: 'Hadithe', hadith_books: 'Bücher', hadith_book: 'Buch', hadith_nr: 'Nr.', hadith_intro: 'Einleitung',
-      hadith_grade_sahih: 'Sahih', hadith_favs: 'Gemerkte Hadithe', hadith_no_favs: 'Noch keine Hadithe gemerkt. Tippe auf den Stern bei einem Hadith.',
+      hadith_grade_sahih: 'Sahih', hadith_not_found: 'Dieser Hadith wurde nicht gefunden.', hadith_ambig: 'Diese Nummer steht in der Quelle für mehrere Texte. Alle werden gezeigt.', hadith_ambig_fav: 'Früher gemerkt, aber die Nummer steht für mehrere Texte. Bitte tippe beim richtigen Text auf den Stern.', hadith_favs_unavailable: '{n} gemerkte Einträge können gerade nicht geladen werden (zum Beispiel ohne Internet). Sie bleiben gespeichert.', hadith_search_missing: 'Nicht durchsucht (nicht geladen)', hadith_search_partial: 'Nur teilweise durchsucht (nur Vorschau)',
+      hadith_favs: 'Gemerkte Hadithe', hadith_no_favs: 'Noch keine Hadithe gemerkt. Tippe auf den Stern bei einem Hadith.',
       hadith_fav: 'Merken', hadith_copy: 'Teilen oder kopieren', hadith_more: 'Mehr laden', hadith_loading: 'Wird geladen …',
       hadith_searching: 'Suche läuft …', hadith_hits: 'Treffer', hadith_error: 'Daten konnten nicht geladen werden.', hadith_retry: 'Erneut versuchen',
       hadith_filter_books: 'Buch filtern', hadith_open_book: 'Im Buch weiterlesen', hadith_show_from_start: 'Buch von Anfang an zeigen',
@@ -505,7 +541,8 @@
       hadith_title: 'Hadith', hadith_widget_day: 'Hadith of the day', hadith_search: 'Hadith search',
       hadith_search_ph: 'Search (English) or number, e.g. 1 or 8a', hadith_search_hint: 'Search looks through the English text. A number opens the hadith directly.',
       hadith_count: 'hadiths', hadith_books: 'books', hadith_book: 'Book', hadith_nr: 'No.', hadith_intro: 'Introduction',
-      hadith_grade_sahih: 'Sahih', hadith_favs: 'Saved hadiths', hadith_no_favs: 'No saved hadiths yet. Tap the star on a hadith.',
+      hadith_grade_sahih: 'Sahih', hadith_not_found: 'This hadith was not found.', hadith_ambig: 'The source uses this number for several texts. All are shown.', hadith_ambig_fav: 'Saved earlier, but this number stands for several texts. Please tap the star on the right one.', hadith_favs_unavailable: '{n} saved entries cannot be loaded right now (for example without internet). They stay saved.', hadith_search_missing: 'Not searched (not loaded)', hadith_search_partial: 'Only partly searched (preview only)',
+      hadith_favs: 'Saved hadiths', hadith_no_favs: 'No saved hadiths yet. Tap the star on a hadith.',
       hadith_fav: 'Save', hadith_copy: 'Share or copy', hadith_more: 'Load more', hadith_loading: 'Loading …',
       hadith_searching: 'Searching …', hadith_hits: 'results', hadith_error: 'Could not load data.', hadith_retry: 'Try again',
       hadith_filter_books: 'Filter books', hadith_open_book: 'Continue reading in the book', hadith_show_from_start: 'Show book from the beginning',
@@ -523,7 +560,8 @@
       hadith_title: 'Hadith', hadith_widget_day: 'Hadithi i ditës', hadith_search: 'Kërkim hadithi',
       hadith_search_ph: 'Kërko (anglisht) ose numër, p.sh. 1 ose 8a', hadith_search_hint: 'Kërkimi bëhet në tekstin anglisht. Një numër e hap hadithin direkt.',
       hadith_count: 'hadithe', hadith_books: 'libra', hadith_book: 'Libri', hadith_nr: 'Nr.', hadith_intro: 'Hyrje',
-      hadith_grade_sahih: 'Sahih', hadith_favs: 'Hadithet e ruajtura', hadith_no_favs: 'Ende asnjë hadith i ruajtur. Prek yllin te një hadith.',
+      hadith_grade_sahih: 'Sahih', hadith_not_found: 'Ky hadith nuk u gjet.', hadith_ambig: 'Burimi e përdor këtë numër për disa tekste. Shfaqen të gjitha.', hadith_ambig_fav: 'I ruajtur më herët, por ky numër vlen për disa tekste. Të lutem prek yllin te teksti i duhur.', hadith_favs_unavailable: '{n} hyrje të ruajtura nuk mund të ngarkohen tani (p.sh. pa internet). Ato mbeten të ruajtura.', hadith_search_missing: 'Nuk u kërkua (nuk u ngarkua)', hadith_search_partial: 'U kërkua vetëm pjesërisht (vetëm parapamje)',
+      hadith_favs: 'Hadithet e ruajtura', hadith_no_favs: 'Ende asnjë hadith i ruajtur. Prek yllin te një hadith.',
       hadith_fav: 'Ruaj', hadith_copy: 'Ndaj ose kopjo', hadith_more: 'Shfaq më shumë', hadith_loading: 'Duke u ngarkuar …',
       hadith_searching: 'Duke kërkuar …', hadith_hits: 'rezultate', hadith_error: 'Të dhënat nuk u ngarkuan.', hadith_retry: 'Provo përsëri',
       hadith_filter_books: 'Filtro librat', hadith_open_book: 'Vazhdo leximin në libër', hadith_show_from_start: 'Shfaq librin nga fillimi',
@@ -540,7 +578,8 @@
       hadith_title: 'الحديث', hadith_widget_day: 'حديث اليوم', hadith_search: 'البحث في الحديث',
       hadith_search_ph: 'ابحث (بالإنجليزية) أو برقم مثل 1 أو 8a', hadith_search_hint: 'البحث في النص الإنجليزي. الرقم يفتح الحديث مباشرة.',
       hadith_count: 'حديث', hadith_books: 'كتاب', hadith_book: 'كتاب', hadith_nr: 'رقم', hadith_intro: 'المقدمة',
-      hadith_grade_sahih: 'صحيح', hadith_favs: 'الأحاديث المحفوظة', hadith_no_favs: 'لا توجد أحاديث محفوظة بعد. اضغط على النجمة عند الحديث.',
+      hadith_grade_sahih: 'صحيح', hadith_not_found: 'لم يتم العثور على هذا الحديث.', hadith_ambig: 'يستخدم المصدر هذا الرقم لعدة نصوص. تُعرض جميعها.', hadith_ambig_fav: 'محفوظ سابقًا، لكن هذا الرقم يخص عدة نصوص. اضغط النجمة عند النص الصحيح.', hadith_favs_unavailable: 'تعذّر تحميل {n} من المحفوظات الآن (مثلًا بدون إنترنت). تبقى محفوظة.', hadith_search_missing: 'لم يتم البحث (غير محمّل)', hadith_search_partial: 'بحث جزئي فقط (معاينة)',
+      hadith_favs: 'الأحاديث المحفوظة', hadith_no_favs: 'لا توجد أحاديث محفوظة بعد. اضغط على النجمة عند الحديث.',
       hadith_fav: 'حفظ', hadith_copy: 'مشاركة أو نسخ', hadith_more: 'تحميل المزيد', hadith_loading: 'جارٍ التحميل …',
       hadith_searching: 'جارٍ البحث …', hadith_hits: 'نتيجة', hadith_error: 'تعذر تحميل البيانات.', hadith_retry: 'إعادة المحاولة',
       hadith_filter_books: 'تصفية الكتب', hadith_open_book: 'متابعة القراءة في الكتاب', hadith_show_from_start: 'عرض الكتاب من البداية',
