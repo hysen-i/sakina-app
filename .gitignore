@@ -1,0 +1,9 @@
+# Private Audio-Bibliothek: geschützte Aufnahmen nie ins öffentliche Repository
+sakina-audio/
+modules/lernen/audio-bibliothek/audio/
+modules/lernen/audio-bibliothek/**/*.mp3
+modules/lernen/audio-bibliothek/**/*.m4a
+modules/lernen/audio-bibliothek/**/*.wav
+modules/lernen/audio-bibliothek/audio-manifest.lokal.json
+modules/lernen/audio-bibliothek/audio-manifest-woerter.json
+__pycache__/

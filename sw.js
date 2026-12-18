@@ -1,5 +1,5 @@
 // Offline: App-Dateien beim Installieren speichern, Daten beim Abruf merken, heruntergeladene MP3s ausliefern.
-const V = 'sakina-v17';
+const V = 'sakina-v18';
 // Nur eigene App-Versionen (sakina-v…) werden gelöscht. Downloads (sakina-data/-files/-audio) und fremde Caches derselben Domain bleiben.
 const OWN_VERSION = /^sakina-v\d+$/;
 const SHELL = ['./', 'index.html', 'styles.css', 'design.css', 'app.js', 'i18n.js', 'duas.js', 'prayer.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon.svg'];

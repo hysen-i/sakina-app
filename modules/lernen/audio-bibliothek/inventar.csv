@@ -1,0 +1,932 @@
+﻿id;kategorie;arabisch;bezeichnung;lernstufe;lektion;webseite;audio_url;dateiname;zielordner;verfuegbarkeit;downloadstatus;technisch;fachlich;hinweis
+alif-name;alphabet/names;ا;Buchstabenname alif;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_alif.mp3;alif-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+alif-laut;alphabet/sounds;أَ;Lautwert alif;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+alif-isolated;alphabet/isolated;ا;Form isolated von alif;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+alif-final;alphabet/final;ـا;Form final von alif;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ba-name;alphabet/names;ب;Buchstabenname ba;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ba.mp3;ba-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ba-name-nq;alphabet/names;ب;Buchstabenname ba (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-002.mp3;ba-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+ba-laut;alphabet/sounds;بَ;Lautwert ba;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ba-isolated;alphabet/isolated;ب;Form isolated von ba;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ba-initial;alphabet/initial;بـ;Form initial von ba;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ba-medial;alphabet/medial;ـبـ;Form medial von ba;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ba-final;alphabet/final;ـب;Form final von ba;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ta-name;alphabet/names;ت;Buchstabenname ta;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ta.mp3;ta-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ta-name-nq;alphabet/names;ت;Buchstabenname ta (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-003.mp3;ta-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+ta-laut;alphabet/sounds;تَ;Lautwert ta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ta-isolated;alphabet/isolated;ت;Form isolated von ta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ta-initial;alphabet/initial;تـ;Form initial von ta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ta-medial;alphabet/medial;ـتـ;Form medial von ta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ta-final;alphabet/final;ـت;Form final von ta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tha-name;alphabet/names;ث;Buchstabenname tha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_thaa.mp3;tha-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+tha-name-nq;alphabet/names;ث;Buchstabenname tha (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-004.mp3;tha-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+tha-laut;alphabet/sounds;ثَ;Lautwert tha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+tha-isolated;alphabet/isolated;ث;Form isolated von tha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tha-initial;alphabet/initial;ثـ;Form initial von tha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tha-medial;alphabet/medial;ـثـ;Form medial von tha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tha-final;alphabet/final;ـث;Form final von tha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+jim-name;alphabet/names;ج;Buchstabenname jim;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_jim.mp3;jim-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+jim-name-nq;alphabet/names;ج;Buchstabenname jim (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-005.mp3;jim-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+jim-laut;alphabet/sounds;جَ;Lautwert jim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+jim-isolated;alphabet/isolated;ج;Form isolated von jim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+jim-initial;alphabet/initial;جـ;Form initial von jim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+jim-medial;alphabet/medial;ـجـ;Form medial von jim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+jim-final;alphabet/final;ـج;Form final von jim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+hha-name;alphabet/names;ح;Buchstabenname hha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ha.mp3;hha-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+hha-laut;alphabet/sounds;حَ;Lautwert hha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+hha-isolated;alphabet/isolated;ح;Form isolated von hha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+hha-initial;alphabet/initial;حـ;Form initial von hha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+hha-medial;alphabet/medial;ـحـ;Form medial von hha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+hha-final;alphabet/final;ـح;Form final von hha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kha-name;alphabet/names;خ;Buchstabenname kha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_kha.mp3;kha-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+kha-laut;alphabet/sounds;خَ;Lautwert kha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+kha-isolated;alphabet/isolated;خ;Form isolated von kha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kha-initial;alphabet/initial;خـ;Form initial von kha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kha-medial;alphabet/medial;ـخـ;Form medial von kha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kha-final;alphabet/final;ـخ;Form final von kha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dal-name;alphabet/names;د;Buchstabenname dal;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_dal.mp3;dal-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+dal-name-nq;alphabet/names;د;Buchstabenname dal (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-008.mp3;dal-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+dal-laut;alphabet/sounds;دَ;Lautwert dal;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+dal-isolated;alphabet/isolated;د;Form isolated von dal;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dal-final;alphabet/final;ـد;Form final von dal;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dhal-name;alphabet/names;ذ;Buchstabenname dhal;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_dhal.mp3;dhal-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+dhal-name-nq;alphabet/names;ذ;Buchstabenname dhal (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-009.mp3;dhal-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+dhal-laut;alphabet/sounds;ذَ;Lautwert dhal;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+dhal-isolated;alphabet/isolated;ذ;Form isolated von dhal;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dhal-final;alphabet/final;ـذ;Form final von dhal;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ra-name;alphabet/names;ر;Buchstabenname ra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ra.mp3;ra-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ra-name-nq;alphabet/names;ر;Buchstabenname ra (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-010.mp3;ra-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+ra-laut;alphabet/sounds;رَ;Lautwert ra;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ra-isolated;alphabet/isolated;ر;Form isolated von ra;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ra-final;alphabet/final;ـر;Form final von ra;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zay-name;alphabet/names;ز;Buchstabenname zay;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_za.mp3;zay-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zay-name-nq;alphabet/names;ز;Buchstabenname zay (zweite Stimme, Noorani Qaida);1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/01-011.mp3;zay-name-nq.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 1).
+zay-laut;alphabet/sounds;زَ;Lautwert zay;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+zay-isolated;alphabet/isolated;ز;Form isolated von zay;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zay-final;alphabet/final;ـز;Form final von zay;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sin-name;alphabet/names;س;Buchstabenname sin;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_sin.mp3;sin-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+sin-laut;alphabet/sounds;سَ;Lautwert sin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+sin-isolated;alphabet/isolated;س;Form isolated von sin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sin-initial;alphabet/initial;سـ;Form initial von sin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sin-medial;alphabet/medial;ـسـ;Form medial von sin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sin-final;alphabet/final;ـس;Form final von sin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+shin-name;alphabet/names;ش;Buchstabenname shin;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_shin.mp3;shin-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+shin-laut;alphabet/sounds;شَ;Lautwert shin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+shin-isolated;alphabet/isolated;ش;Form isolated von shin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+shin-initial;alphabet/initial;شـ;Form initial von shin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+shin-medial;alphabet/medial;ـشـ;Form medial von shin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+shin-final;alphabet/final;ـش;Form final von shin;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sad-name;alphabet/names;ص;Buchstabenname sad;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_sad.mp3;sad-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+sad-laut;alphabet/sounds;صَ;Lautwert sad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+sad-isolated;alphabet/isolated;ص;Form isolated von sad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sad-initial;alphabet/initial;صـ;Form initial von sad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sad-medial;alphabet/medial;ـصـ;Form medial von sad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+sad-final;alphabet/final;ـص;Form final von sad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dad-name;alphabet/names;ض;Buchstabenname dad;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_dad.mp3;dad-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+dad-laut;alphabet/sounds;ضَ;Lautwert dad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+dad-isolated;alphabet/isolated;ض;Form isolated von dad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dad-initial;alphabet/initial;ضـ;Form initial von dad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dad-medial;alphabet/medial;ـضـ;Form medial von dad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dad-final;alphabet/final;ـض;Form final von dad;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tta-name;alphabet/names;ط;Buchstabenname tta;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_taa.mp3;tta-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+tta-laut;alphabet/sounds;طَ;Lautwert tta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+tta-isolated;alphabet/isolated;ط;Form isolated von tta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tta-initial;alphabet/initial;طـ;Form initial von tta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tta-medial;alphabet/medial;ـطـ;Form medial von tta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+tta-final;alphabet/final;ـط;Form final von tta;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zza-name;alphabet/names;ظ;Buchstabenname zza;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_dhaa.mp3;zza-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zza-laut;alphabet/sounds;ظَ;Lautwert zza;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+zza-isolated;alphabet/isolated;ظ;Form isolated von zza;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zza-initial;alphabet/initial;ظـ;Form initial von zza;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zza-medial;alphabet/medial;ـظـ;Form medial von zza;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zza-final;alphabet/final;ـظ;Form final von zza;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ain-name;alphabet/names;ع;Buchstabenname ain;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ayin.mp3;ain-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ain-laut;alphabet/sounds;عَ;Lautwert ain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ain-isolated;alphabet/isolated;ع;Form isolated von ain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ain-initial;alphabet/initial;عـ;Form initial von ain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ain-medial;alphabet/medial;ـعـ;Form medial von ain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ain-final;alphabet/final;ـع;Form final von ain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ghain-name;alphabet/names;غ;Buchstabenname ghain;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ghayin.mp3;ghain-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ghain-laut;alphabet/sounds;غَ;Lautwert ghain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ghain-isolated;alphabet/isolated;غ;Form isolated von ghain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ghain-initial;alphabet/initial;غـ;Form initial von ghain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ghain-medial;alphabet/medial;ـغـ;Form medial von ghain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ghain-final;alphabet/final;ـغ;Form final von ghain;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+fa-name;alphabet/names;ف;Buchstabenname fa;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_fa.mp3;fa-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+fa-laut;alphabet/sounds;فَ;Lautwert fa;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+fa-isolated;alphabet/isolated;ف;Form isolated von fa;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+fa-initial;alphabet/initial;فـ;Form initial von fa;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+fa-medial;alphabet/medial;ـفـ;Form medial von fa;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+fa-final;alphabet/final;ـف;Form final von fa;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+qaf-name;alphabet/names;ق;Buchstabenname qaf;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_qaf.mp3;qaf-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qaf-laut;alphabet/sounds;قَ;Lautwert qaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+qaf-isolated;alphabet/isolated;ق;Form isolated von qaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+qaf-initial;alphabet/initial;قـ;Form initial von qaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+qaf-medial;alphabet/medial;ـقـ;Form medial von qaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+qaf-final;alphabet/final;ـق;Form final von qaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kaf-name;alphabet/names;ك;Buchstabenname kaf;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_kaf.mp3;kaf-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+kaf-laut;alphabet/sounds;كَ;Lautwert kaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+kaf-isolated;alphabet/isolated;ك;Form isolated von kaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kaf-initial;alphabet/initial;كـ;Form initial von kaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kaf-medial;alphabet/medial;ـكـ;Form medial von kaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kaf-final;alphabet/final;ـك;Form final von kaf;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+lam-name;alphabet/names;ل;Buchstabenname lam;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_lam.mp3;lam-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+lam-laut;alphabet/sounds;لَ;Lautwert lam;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+lam-isolated;alphabet/isolated;ل;Form isolated von lam;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+lam-initial;alphabet/initial;لـ;Form initial von lam;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+lam-medial;alphabet/medial;ـلـ;Form medial von lam;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+lam-final;alphabet/final;ـل;Form final von lam;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+mim-name;alphabet/names;م;Buchstabenname mim;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_mim.mp3;mim-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+mim-laut;alphabet/sounds;مَ;Lautwert mim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+mim-isolated;alphabet/isolated;م;Form isolated von mim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+mim-initial;alphabet/initial;مـ;Form initial von mim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+mim-medial;alphabet/medial;ـمـ;Form medial von mim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+mim-final;alphabet/final;ـم;Form final von mim;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+nun-name;alphabet/names;ن;Buchstabenname nun;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_nun.mp3;nun-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+nun-laut;alphabet/sounds;نَ;Lautwert nun;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+nun-isolated;alphabet/isolated;ن;Form isolated von nun;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+nun-initial;alphabet/initial;نـ;Form initial von nun;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+nun-medial;alphabet/medial;ـنـ;Form medial von nun;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+nun-final;alphabet/final;ـن;Form final von nun;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ha-name;alphabet/names;ه;Buchstabenname ha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_he.mp3;ha-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ha-laut;alphabet/sounds;هَ;Lautwert ha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ha-isolated;alphabet/isolated;ه;Form isolated von ha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ha-initial;alphabet/initial;هـ;Form initial von ha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ha-medial;alphabet/medial;ـهـ;Form medial von ha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ha-final;alphabet/final;ـه;Form final von ha;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+waw-name;alphabet/names;و;Buchstabenname waw;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_waw.mp3;waw-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+waw-laut;alphabet/sounds;وَ;Lautwert waw;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+waw-isolated;alphabet/isolated;و;Form isolated von waw;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+waw-final;alphabet/final;ـو;Form final von waw;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ya-name;alphabet/names;ي;Buchstabenname ya;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_ya.mp3;ya-name.mp3;audio/alphabet/names;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ya-laut;alphabet/sounds;يَ;Lautwert ya;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;"Ein Konsonant ist allein nicht sprechbar; der Laut wird wie in der Qaida mit Fatha gehört."
+ya-isolated;alphabet/isolated;ي;Form isolated von ya;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ya-initial;alphabet/initial;يـ;Form initial von ya;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ya-medial;alphabet/medial;ـيـ;Form medial von ya;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ya-final;alphabet/final;ـي;Form final von ya;1;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+lam-alif;special-signs;لا;Lâmalif (Buchstabenverbindung Lam + Alif);1;QLL Kapitel 1, Lektion 8;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_03_lamalif.mp3;lam-alif.mp3;audio/special-signs;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-fatha;harakat/fatha;ـَ;Erklärung Fatha (Zeichen über «Buchstabe»);1;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_fatha.mp3;zeichen-fatha.mp3;audio/harakat/fatha;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-kasra;harakat/kasra;ـِ;Erklärung Kasra;1;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_kasra.mp3;zeichen-kasra.mp3;audio/harakat/kasra;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-damma;harakat/damma;ـُ;Erklärung Damma;1;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_damma.mp3;zeichen-damma.mp3;audio/harakat/damma;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-sukun;sukun;ـْ;Erklärung Sukun;2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_sukun.mp3;zeichen-sukun.mp3;audio/sukun;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-shadda;shadda;ـّ;Erklärung Schadda;2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_shadda.mp3;zeichen-shadda.mp3;audio/shadda;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-fathatan;tanwin;ـً;Erklärung Tanwin «an»;2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_an.mp3;zeichen-fathatan.mp3;audio/tanwin;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-kasratan;tanwin;ـٍ;Erklärung Tanwin «in»;2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_in.mp3;zeichen-kasratan.mp3;audio/tanwin;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zeichen-dammatan;tanwin;ـٌ;Erklärung Tanwin «un»;2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_un.mp3;zeichen-dammatan.mp3;audio/tanwin;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-man;words;مَنْ;Beispiel Sukun «man» (wer);2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l1a.mp3;qll-man.mp3;audio/words;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-rabbu;words;رَبُّ;Beispiel Schadda «rabbu» (Herr);2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l1b.mp3;qll-rabbu.mp3;audio/words;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-qalamun;words;قَلَمٌ;Beispiel Tanwin «qalamun» (Stift);2;QLL Kapitel 2, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l1c.mp3;qll-qalamun.mp3;audio/words;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+ba-reihe;harakat/reihen;بَ بِ بُ;Silbenreihe Ba mit Fatha, Kasra, Damma;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a1-1.mp3;ba-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ta-reihe;harakat/reihen;تَ تِ تُ;Silbenreihe Ta;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a2.mp3;ta-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+waw-reihe;harakat/reihen;وَ وِ وُ;Silbenreihe Waw;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a3.mp3;waw-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ra-reihe;harakat/reihen;رَ رِ رُ;Silbenreihe Ra;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a4.mp3;ra-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ain-reihe;harakat/reihen;عَ عِ عُ;Silbenreihe Ain;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a5.mp3;ain-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+zza-reihe;harakat/reihen;ظَ ظِ ظُ;Silbenreihe Zza;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a6.mp3;zza-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qaf-reihe;harakat/reihen;قَ قِ قُ;Silbenreihe Qaf;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a7.mp3;qaf-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+sad-reihe;harakat/reihen;صَ صِ صُ;Silbenreihe Sad;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a8.mp3;sad-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+nun-reihe;harakat/reihen;نَ نِ نُ;Silbenreihe Nun;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a9.mp3;nun-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+mim-reihe;harakat/reihen;مَ مِ مُ;Silbenreihe Mim;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2a.mp3;mim-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+hha-reihe;harakat/reihen;حَ حِ حُ;Silbenreihe Hha;1;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2b.mp3;hha-reihe.mp3;audio/harakat/reihen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-alfi;exercises;اَلْفِ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a10.mp3;qll-k2l2-alfi.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-k2l2-r01;exercises;حَجَّ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r01.mp3;qll-k2l2-r01.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r02;exercises;حِلُّ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r02.mp3;qll-k2l2-r02.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r03;exercises;لَمْ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r03.mp3;qll-k2l2-r03.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r04;exercises;مُلْكُ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r04.mp3;qll-k2l2-r04.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r05;exercises;حَقُّ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r05.mp3;qll-k2l2-r05.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r06;exercises;نَصْرُ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r06.mp3;qll-k2l2-r06.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r07;exercises;عِلْمٍ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r07.mp3;qll-k2l2-r07.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-r08;exercises;حَيُّ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2r08.mp3;qll-k2l2-r08.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l2-qalbun;exercises;قَلْبٌ;Leseübung;3;QLL Kapitel 2, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2c.mp3;qll-k2l2-qalbun.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+ha-madd-alif;madd;هَا;Madd Alif, Beispiel 1;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a19.mp3;ha-madd-alif.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ra-madd-alif;madd;رَا;Madd Alif, Beispiel 2;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a20.mp3;ra-madd-alif.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+jim-madd-alif;madd;جَا;Madd Alif, Beispiel 3;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a21.mp3;jim-madd-alif.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+mim-madd-alif;madd;مَا;Madd Alif, Beispiel 4;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l3a.mp3;mim-madd-alif.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+waw-madd-ya;madd;وِي;Madd Ya, Beispiel 1;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a22.mp3;waw-madd-ya.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+lam-madd-ya;madd;لِي;Madd Ya, Beispiel 2;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a23.mp3;lam-madd-ya.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+shin-madd-ya;madd;شِي;Madd Ya, Beispiel 3;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a24.mp3;shin-madd-ya.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+fa-madd-ya;madd;فِي;Madd Ya, Beispiel 4;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l3b.mp3;fa-madd-ya.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+hha-madd-waw;madd;حُو;Madd Waw, Beispiel 1;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a25.mp3;hha-madd-waw.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+dal-madd-waw;madd;دُو;Madd Waw, Beispiel 2;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a26.mp3;dal-madd-waw.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+ra-madd-waw;madd;رُو;Madd Waw, Beispiel 3;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a27.mp3;ra-madd-waw.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+nun-madd-waw;madd;نُو;Madd Waw, Beispiel 4;2;QLL Kapitel 2, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l3c.mp3;nun-madd-waw.mp3;audio/madd;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r01;exercises;يَدْعُو;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r01.mp3;qll-k2l4-r01.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r02;exercises;يُهَاجِرْ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r02.mp3;qll-k2l4-r02.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r03;exercises;مِيثَاقَ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r03.mp3;qll-k2l4-r03.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r04;exercises;تَضِلَّ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r04.mp3;qll-k2l4-r04.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r05;exercises;لَهُمَا;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r05.mp3;qll-k2l4-r05.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r06;exercises;اِبْنِي;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r06.mp3;qll-k2l4-r06.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r07;exercises;قُولُوا;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r07.mp3;qll-k2l4-r07.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r08;exercises;صَدْرِي;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r08.mp3;qll-k2l4-r08.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r09;exercises;هَارُونْ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r09.mp3;qll-k2l4-r09.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r10;exercises;فَانٍ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r10.mp3;qll-k2l4-r10.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r11;exercises;نُوحِيهْ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r11.mp3;qll-k2l4-r11.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r12;exercises;رِيحٌ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r12.mp3;qll-k2l4-r12.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r13;exercises;تُكِنُّ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r13.mp3;qll-k2l4-r13.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r14;exercises;بَنُو;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r14.mp3;qll-k2l4-r14.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-r15;exercises;دُخَانٍ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4r15.mp3;qll-k2l4-r15.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-kitabun;exercises;كِتَابٌ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4a.mp3;qll-k2l4-kitabun.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-rasulun;exercises;رَسُولٌ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4b.mp3;qll-k2l4-rasulun.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-k2l4-karimun;exercises;كَرِيمٌ;Leseübung;3;QLL Kapitel 2, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l4c.mp3;qll-k2l4-karimun.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-sonne-shin;tajwid/sonnen-mond;;Sonnenbuchstabe Shin (Beispielwort im Bild);3;QLL Kapitel 3, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-sonnenbuchstabe.mp3;qll-sonne-shin.mp3;audio/tajwid/sonnen-mond;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-mond-qaf;tajwid/sonnen-mond;;Mondbuchstabe Qaf (Beispielwort im Bild);3;QLL Kapitel 3, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-mondbuchstabe.mp3;qll-mond-qaf.mp3;audio/tajwid/sonnen-mond;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-sonne-an-nur;tajwid/sonnen-mond;النُّور;Sonnenbuchstabe Nun «an-nur»;3;QLL Kapitel 3, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l1a.mp3;qll-sonne-an-nur.mp3;audio/tajwid/sonnen-mond;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-sonne-as-salam;tajwid/sonnen-mond;السَّلَام;Sonnenbuchstabe Sin «as-salam»;3;QLL Kapitel 3, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l1b.mp3;qll-sonne-as-salam.mp3;audio/tajwid/sonnen-mond;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-mond-al-kitab;tajwid/sonnen-mond;الْكِتَاب;Mondbuchstabe Kaf «al-kitab»;3;QLL Kapitel 3, Lektion 1;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l1c.mp3;qll-mond-al-kitab.mp3;audio/tajwid/sonnen-mond;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+hamza-zeichen;special-signs/hamza;ء;Das Zeichen Hamza;3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_hamza.mp3;hamza-zeichen.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-t1;special-signs/hamza;;Bâ mit Fatha + Hamza (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t1.mp3;qll-hamza-t1.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-t2;special-signs/hamza;;Bâ mit Kasra + Hamza (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t2.mp3;qll-hamza-t2.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-t3;special-signs/hamza;;Bâ mit Damma + Hamza (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t3.mp3;qll-hamza-t3.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-t4;special-signs/hamza;;Bâ Fatha + Hamza + Sîn Fatha (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t4.mp3;qll-hamza-t4.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-t5;special-signs/hamza;;Bâ Kasra + Hamza + Sîn Fatha (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t5.mp3;qll-hamza-t5.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-t6;special-signs/hamza;;Bâ Damma + Hamza + Sîn Fatha (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t6.mp3;qll-hamza-t6.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-fuad;special-signs/hamza;فُؤَاد;Vorname Fouad;3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t7.mp3;qll-hamza-fuad.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-weil;special-signs/hamza;;Wort «weil» (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t8.mp3;qll-hamza-weil.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-frage;special-signs/hamza;;Wort «Frage» (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t9.mp3;qll-hamza-frage.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-perle;special-signs/hamza;;Wort «Perle» (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t10.mp3;qll-hamza-perle.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-glaeubiger;special-signs/hamza;;Wort «Gläubiger» (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t11.mp3;qll-hamza-glaeubiger.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-ansicht;special-signs/hamza;;Wort «Ansicht» (Bild);3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t12.mp3;qll-hamza-ansicht.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hamza-saala;special-signs/hamza;سَأَلَ;Wort «er fragte»;3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l2a.mp3;qll-hamza-saala.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-hamza-bir;special-signs/hamza;بِئْر;Wort «Brunnen»;3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l2b.mp3;qll-hamza-bir.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-hamza-ras;special-signs/hamza;رَأْس;Wort «Kopf»;3;QLL Kapitel 3, Lektion 2;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l2c.mp3;qll-hamza-ras.mp3;audio/special-signs/hamza;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+wasla-zeichen;special-signs/hamzat-al-wasl;ٱ;Das Zeichen Wasla;3;QLL Kapitel 3, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-wasla.mp3;wasla-zeichen.mp3;audio/special-signs/hamzat-al-wasl;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-basmala;special-signs/hamzat-al-wasl;بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ;Basmala (ganzer Vers 1:1);3;QLL Kapitel 3, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-basmala.mp3;qll-basmala.mp3;audio/special-signs/hamzat-al-wasl;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-wasla-abdullah;special-signs/hamzat-al-wasl;عَبْدُ ٱللَّه;ʿAbdullâh;3;QLL Kapitel 3, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l3a.mp3;qll-wasla-abdullah.mp3;audio/special-signs/hamzat-al-wasl;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-wasla-wal-asr;special-signs/hamzat-al-wasl;وَٱلْعَصْرِ;Sure 103, Vers 1;3;QLL Kapitel 3, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l3b.mp3;qll-wasla-wal-asr.mp3;audio/special-signs/hamzat-al-wasl;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-wasla-wal-fajr;special-signs/hamzat-al-wasl;وَٱلْفَجْرِ;Sure 89, Vers 1;3;QLL Kapitel 3, Lektion 3;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l3c.mp3;qll-wasla-wal-fajr.mp3;audio/special-signs/hamzat-al-wasl;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+alif-maqsura-zeichen;special-signs/alif-maqsura;ى;Das Zeichen Alif Maqsura;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_alifmaqsura.mp3;alif-maqsura-zeichen.mp3;audio/special-signs/alif-maqsura;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-musa;special-signs/alif-maqsura;مُوسَى;Mûsâ;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_musa.mp3;qll-musa.mp3;audio/special-signs/alif-maqsura;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-isa;special-signs/alif-maqsura;عِيسَى;ʿÎsâ;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l4a.mp3;qll-isa.mp3;audio/special-signs/alif-maqsura;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-ala;special-signs/alif-maqsura;عَلَى;«auf»;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l4b.mp3;qll-ala.mp3;audio/special-signs/alif-maqsura;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+madd-zeichen;special-signs/madd-zeichen;ـٓ;Das Madd-Zeichen;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_madd.mp3;madd-zeichen.mp3;audio/special-signs/madd-zeichen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-madd-wa-la-ddallin;special-signs/madd-zeichen;وَلَا ٱلضَّآلِّينَ;Madd-Beispiel aus 1:7;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l4madd_e.mp3;qll-madd-wa-la-ddallin.mp3;audio/special-signs/madd-zeichen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-madd-jaa;special-signs/madd-zeichen;جَآءَ;«er kam»;3;QLL Kapitel 3, Lektion 4;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l4c.mp3;qll-madd-jaa.mp3;audio/special-signs/madd-zeichen;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-ar-rahman;special-signs/kleines-alif;ٱلرَّحْمَٰن;Kleines Alif: Ar-Rahman;3;QLL Kapitel 3, Lektion 5;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t15.mp3;qll-ar-rahman.mp3;audio/special-signs/kleines-alif;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-hadha;special-signs/kleines-alif;هَٰذَا;«dies»;3;QLL Kapitel 3, Lektion 5;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l5a.mp3;qll-hadha.mp3;audio/special-signs/kleines-alif;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-dhalika;special-signs/kleines-alif;ذَٰلِكَ;«jenes»;3;QLL Kapitel 3, Lektion 5;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l5b.mp3;qll-dhalika.mp3;audio/special-signs/kleines-alif;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-lakin;special-signs/kleines-alif;لَٰكِنْ;«aber»;3;QLL Kapitel 3, Lektion 5;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l5c.mp3;qll-lakin.mp3;audio/special-signs/kleines-alif;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+ta-marbuta-zeichen;special-signs/ta-marbuta;ة;Das Zeichen Ta Marbuta;3;QLL Kapitel 3, Lektion 6;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t16.mp3;ta-marbuta-zeichen.mp3;audio/special-signs/ta-marbuta;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-al-kura;special-signs/ta-marbuta;أَلْكُرَة;«der Ball»;3;QLL Kapitel 3, Lektion 6;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t17.mp3;qll-al-kura.mp3;audio/special-signs/ta-marbuta;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-al-janna;special-signs/ta-marbuta;;«das Paradies» (Bild);3;QLL Kapitel 3, Lektion 6;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t18.mp3;qll-al-janna.mp3;audio/special-signs/ta-marbuta;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-rahma;special-signs/ta-marbuta;رَحْمَة;«Barmherzigkeit»;3;QLL Kapitel 3, Lektion 6;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l6a.mp3;qll-rahma.mp3;audio/special-signs/ta-marbuta;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-madrasa;special-signs/ta-marbuta;مَدْرَسَة;«Schule»;3;QLL Kapitel 3, Lektion 6;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l6b.mp3;qll-madrasa.mp3;audio/special-signs/ta-marbuta;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-salah;special-signs/ta-marbuta;صَلَاة;«Gebet»;3;QLL Kapitel 3, Lektion 6;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l6c.mp3;qll-salah.mp3;audio/special-signs/ta-marbuta;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-waqf-pause;tajwid/waqf-ibtida;;Pause am Versende, dann nächster Vers (Bild);3;QLL Kapitel 3, Lektion 7;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t19.mp3;qll-waqf-pause.mp3;audio/tajwid/waqf-ibtida;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-waqf-verbunden;tajwid/waqf-ibtida;;Ohne Pause, Verse verbunden (Bild);3;QLL Kapitel 3, Lektion 7;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k3-t20.mp3;qll-waqf-verbunden.mp3;audio/tajwid/waqf-ibtida;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+qll-fatiha-2-3-pause;tajwid/waqf-ibtida;ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ۝ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ;Al-Fatiha 2–3, Methode 1 (Pause);3;QLL Kapitel 3, Lektion 7;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l7a.mp3;qll-fatiha-2-3-pause.mp3;audio/tajwid/waqf-ibtida;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-fatiha-2-3-verbunden;tajwid/waqf-ibtida;ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ;Al-Fatiha 2–3, Methode 2 (verbunden);3;QLL Kapitel 3, Lektion 7;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l7b.mp3;qll-fatiha-2-3-verbunden.mp3;audio/tajwid/waqf-ibtida;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+qll-nas-1-2-verbunden;tajwid/waqf-ibtida;قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ;An-Nas 1–2, Methode 2 (verbunden);3;QLL Kapitel 3, Lektion 7;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k3l7c.mp3;qll-nas-1-2-verbunden.mp3;audio/tajwid/waqf-ibtida;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Datei vom Dez. 2026 (andere Kodierung als die 2020er-Aufnahmen): Herkunft und Sprecher beim Anbieter bestätigen lassen.
+nq-uebung-17-001;exercises;جَزَآءً;Noorani Qaida Lektion 17 (Schlussübung);3;Noorani Qaida Lektion 17;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/17-001.mp3;nq-uebung-17-001.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;
+nq-uebung-17-002;exercises;الْمَلَٰٓئِكَةُ;Noorani Qaida Lektion 17 (Schlussübung);3;Noorani Qaida Lektion 17;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/17-002.mp3;nq-uebung-17-002.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Dauer passt nicht sicher zum gezeigten Text (evtl. ganze Zeile/Aya): fachlich prüfen.
+nq-uebung-17-003;exercises;إِنَّآ أَعْطَيْنَٰكَ;Noorani Qaida Lektion 17 (Schlussübung);3;Noorani Qaida Lektion 17;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/17-003.mp3;nq-uebung-17-003.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Dauer passt nicht sicher zum gezeigten Text (evtl. ganze Zeile/Aya): fachlich prüfen.
+nq-uebung-17-005;exercises;خَيْرًا يَرَهُۥ;Noorani Qaida Lektion 17 (Schlussübung);3;Noorani Qaida Lektion 17;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/17-005.mp3;nq-uebung-17-005.mp3;audio/exercises;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Dauer passt nicht sicher zum gezeigten Text (evtl. ganze Zeile/Aya): fachlich prüfen.
+alif-fatha;harakat/fatha;أَ;alif mit fatha;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-001.mp3;alif-fatha.mp3;audio/harakat/fatha;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+alif-kasra;harakat/kasra;إِ;alif mit kasra;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-002.mp3;alif-kasra.mp3;audio/harakat/kasra;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+alif-damma;harakat/damma;أُ;alif mit damma;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-003.mp3;alif-damma.mp3;audio/harakat/damma;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+alif-madd-a;madd;آ;Alif/Hamza lang a;2;;Noorani Qaida (App, Lektion 6);;alif-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+alif-madd-i;madd;إِي;Alif/Hamza lang i;2;;Noorani Qaida (App, Lektion 6);;alif-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+alif-madd-u;madd;أُو;Alif/Hamza lang u;2;;Noorani Qaida (App, Lektion 6);;alif-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-fatha;harakat/fatha;بَ;ba mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a1-1.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ba-kasra;harakat/kasra;بِ;ba mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a1-1.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ba-damma;harakat/damma;بُ;ba mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a1-1.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ba-fathatan;tanwin;بًا;ba mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ba-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-kasratan;tanwin;بٍ;ba mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ba-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-dammatan;tanwin;بٌ;ba mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ba-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-sukun-a;sukun;أَبْ;ba mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ba-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-sukun-i;sukun;إِبْ;ba mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ba-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-sukun-u;sukun;أُبْ;ba mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ba-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-shadda-fatha;shadda;أَبَّ;ba mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ba-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-shadda-kasra;shadda;أَبِّ;ba mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ba-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-shadda-damma;shadda;أَبُّ;ba mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ba-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-shadda-fathatan;shadda;أَبًّا;ba mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ba-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-shadda-kasratan;shadda;أَبٍّ;ba mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ba-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-shadda-dammatan;shadda;أَبٌّ;ba mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ba-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-madd-a;madd;بَا;ba lang a;2;;Noorani Qaida (App, Lektion 6);;ba-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-madd-i;madd;بِي;ba lang i;2;;Noorani Qaida (App, Lektion 6);;ba-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ba-madd-u;madd;بُو;ba lang u;2;;Noorani Qaida (App, Lektion 6);;ba-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-fatha;harakat/fatha;تَ;ta mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ta-kasra;harakat/kasra;تِ;ta mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ta-damma;harakat/damma;تُ;ta mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ta-fathatan;tanwin;تًا;ta mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ta-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-kasratan;tanwin;تٍ;ta mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ta-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-dammatan;tanwin;تٌ;ta mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ta-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-sukun-a;sukun;أَتْ;ta mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ta-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-sukun-i;sukun;إِتْ;ta mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ta-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-sukun-u;sukun;أُتْ;ta mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ta-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-shadda-fatha;shadda;أَتَّ;ta mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ta-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-shadda-kasra;shadda;أَتِّ;ta mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ta-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-shadda-damma;shadda;أَتُّ;ta mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ta-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-shadda-fathatan;shadda;أَتًّا;ta mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ta-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-shadda-kasratan;shadda;أَتٍّ;ta mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ta-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-shadda-dammatan;shadda;أَتٌّ;ta mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ta-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-madd-a;madd;تَا;ta lang a;2;;Noorani Qaida (App, Lektion 6);;ta-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-madd-i;madd;تِي;ta lang i;2;;Noorani Qaida (App, Lektion 6);;ta-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ta-madd-u;madd;تُو;ta lang u;2;;Noorani Qaida (App, Lektion 6);;ta-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-fatha;harakat/fatha;ثَ;tha mit fatha;1;;Noorani Qaida (App, Lektion 4);;tha-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-kasra;harakat/kasra;ثِ;tha mit kasra;1;;Noorani Qaida (App, Lektion 4);;tha-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-damma;harakat/damma;ثُ;tha mit damma;1;;Noorani Qaida (App, Lektion 4);;tha-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-fathatan;tanwin;ثًا;tha mit fathatan;2;;Noorani Qaida (App, Lektion 5);;tha-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-kasratan;tanwin;ثٍ;tha mit kasratan;2;;Noorani Qaida (App, Lektion 5);;tha-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-dammatan;tanwin;ثٌ;tha mit dammatan;2;;Noorani Qaida (App, Lektion 5);;tha-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-sukun-a;sukun;أَثْ;tha mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;tha-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-sukun-i;sukun;إِثْ;tha mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;tha-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-sukun-u;sukun;أُثْ;tha mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;tha-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-shadda-fatha;shadda;أَثَّ;tha mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;tha-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-shadda-kasra;shadda;أَثِّ;tha mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;tha-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-shadda-damma;shadda;أَثُّ;tha mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;tha-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-shadda-fathatan;shadda;أَثًّا;tha mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;tha-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-shadda-kasratan;shadda;أَثٍّ;tha mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;tha-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-shadda-dammatan;shadda;أَثٌّ;tha mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;tha-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-madd-a;madd;ثَا;tha lang a;2;;Noorani Qaida (App, Lektion 6);;tha-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-madd-i;madd;ثِي;tha lang i;2;;Noorani Qaida (App, Lektion 6);;tha-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tha-madd-u;madd;ثُو;tha lang u;2;;Noorani Qaida (App, Lektion 6);;tha-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-fatha;harakat/fatha;جَ;jim mit fatha;1;;Noorani Qaida (App, Lektion 4);;jim-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-kasra;harakat/kasra;جِ;jim mit kasra;1;;Noorani Qaida (App, Lektion 4);;jim-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-damma;harakat/damma;جُ;jim mit damma;1;;Noorani Qaida (App, Lektion 4);;jim-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-fathatan;tanwin;جًا;jim mit fathatan;2;;Noorani Qaida (App, Lektion 5);;jim-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-kasratan;tanwin;جٍ;jim mit kasratan;2;;Noorani Qaida (App, Lektion 5);;jim-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-dammatan;tanwin;جٌ;jim mit dammatan;2;;Noorani Qaida (App, Lektion 5);;jim-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-sukun-a;sukun;أَجْ;jim mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;jim-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-sukun-i;sukun;إِجْ;jim mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;jim-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-sukun-u;sukun;أُجْ;jim mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;jim-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-shadda-fatha;shadda;أَجَّ;jim mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;jim-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-shadda-kasra;shadda;أَجِّ;jim mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;jim-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-shadda-damma;shadda;أَجُّ;jim mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;jim-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-shadda-fathatan;shadda;أَجًّا;jim mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;jim-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-shadda-kasratan;shadda;أَجٍّ;jim mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;jim-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-shadda-dammatan;shadda;أَجٌّ;jim mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;jim-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-madd-a;madd;جَا;jim lang a;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+jim-madd-i;madd;جِي;jim lang i;2;;Noorani Qaida (App, Lektion 6);;jim-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+jim-madd-u;madd;جُو;jim lang u;2;;Noorani Qaida (App, Lektion 6);;jim-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-fatha;harakat/fatha;حَ;hha mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2b.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+hha-kasra;harakat/kasra;حِ;hha mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2b.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+hha-damma;harakat/damma;حُ;hha mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2b.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+hha-fathatan;tanwin;حًا;hha mit fathatan;2;;Noorani Qaida (App, Lektion 5);;hha-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-kasratan;tanwin;حٍ;hha mit kasratan;2;;Noorani Qaida (App, Lektion 5);;hha-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-dammatan;tanwin;حٌ;hha mit dammatan;2;;Noorani Qaida (App, Lektion 5);;hha-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-sukun-a;sukun;أَحْ;hha mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;hha-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-sukun-i;sukun;إِحْ;hha mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;hha-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-sukun-u;sukun;أُحْ;hha mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;hha-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-shadda-fatha;shadda;أَحَّ;hha mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;hha-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-shadda-kasra;shadda;أَحِّ;hha mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;hha-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-shadda-damma;shadda;أَحُّ;hha mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;hha-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-shadda-fathatan;shadda;أَحًّا;hha mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;hha-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-shadda-kasratan;shadda;أَحٍّ;hha mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;hha-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-shadda-dammatan;shadda;أَحٌّ;hha mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;hha-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-madd-a;madd;حَا;hha lang a;2;;Noorani Qaida (App, Lektion 6);;hha-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-madd-i;madd;حِي;hha lang i;2;;Noorani Qaida (App, Lektion 6);;hha-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+hha-madd-u;madd;حُو;hha lang u;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+kha-fatha;harakat/fatha;خَ;kha mit fatha;1;;Noorani Qaida (App, Lektion 4);;kha-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-kasra;harakat/kasra;خِ;kha mit kasra;1;;Noorani Qaida (App, Lektion 4);;kha-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-damma;harakat/damma;خُ;kha mit damma;1;;Noorani Qaida (App, Lektion 4);;kha-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-fathatan;tanwin;خًا;kha mit fathatan;2;;Noorani Qaida (App, Lektion 5);;kha-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-kasratan;tanwin;خٍ;kha mit kasratan;2;;Noorani Qaida (App, Lektion 5);;kha-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-dammatan;tanwin;خٌ;kha mit dammatan;2;;Noorani Qaida (App, Lektion 5);;kha-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-sukun-a;sukun;أَخْ;kha mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;kha-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-sukun-i;sukun;إِخْ;kha mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;kha-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-sukun-u;sukun;أُخْ;kha mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;kha-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-shadda-fatha;shadda;أَخَّ;kha mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;kha-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-shadda-kasra;shadda;أَخِّ;kha mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;kha-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-shadda-damma;shadda;أَخُّ;kha mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;kha-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-shadda-fathatan;shadda;أَخًّا;kha mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;kha-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-shadda-kasratan;shadda;أَخٍّ;kha mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;kha-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-shadda-dammatan;shadda;أَخٌّ;kha mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;kha-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-madd-a;madd;خَا;kha lang a;2;;Noorani Qaida (App, Lektion 6);;kha-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-madd-i;madd;خِي;kha lang i;2;;Noorani Qaida (App, Lektion 6);;kha-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kha-madd-u;madd;خُو;kha lang u;2;;Noorani Qaida (App, Lektion 6);;kha-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-fatha;harakat/fatha;دَ;dal mit fatha;1;;Noorani Qaida (App, Lektion 4);;dal-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-kasra;harakat/kasra;دِ;dal mit kasra;1;;Noorani Qaida (App, Lektion 4);;dal-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-damma;harakat/damma;دُ;dal mit damma;1;;Noorani Qaida (App, Lektion 4);;dal-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-fathatan;tanwin;دًا;dal mit fathatan;2;;Noorani Qaida (App, Lektion 5);;dal-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-kasratan;tanwin;دٍ;dal mit kasratan;2;;Noorani Qaida (App, Lektion 5);;dal-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-dammatan;tanwin;دٌ;dal mit dammatan;2;;Noorani Qaida (App, Lektion 5);;dal-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-sukun-a;sukun;أَدْ;dal mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;dal-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-sukun-i;sukun;إِدْ;dal mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;dal-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-sukun-u;sukun;أُدْ;dal mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;dal-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-shadda-fatha;shadda;أَدَّ;dal mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;dal-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-shadda-kasra;shadda;أَدِّ;dal mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;dal-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-shadda-damma;shadda;أَدُّ;dal mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;dal-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-shadda-fathatan;shadda;أَدًّا;dal mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;dal-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-shadda-kasratan;shadda;أَدٍّ;dal mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;dal-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-shadda-dammatan;shadda;أَدٌّ;dal mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;dal-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-madd-a;madd;دَا;dal lang a;2;;Noorani Qaida (App, Lektion 6);;dal-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-madd-i;madd;دِي;dal lang i;2;;Noorani Qaida (App, Lektion 6);;dal-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dal-madd-u;madd;دُو;dal lang u;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+dhal-fatha;harakat/fatha;ذَ;dhal mit fatha;1;;Noorani Qaida (App, Lektion 4);;dhal-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-kasra;harakat/kasra;ذِ;dhal mit kasra;1;;Noorani Qaida (App, Lektion 4);;dhal-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-damma;harakat/damma;ذُ;dhal mit damma;1;;Noorani Qaida (App, Lektion 4);;dhal-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-fathatan;tanwin;ذًا;dhal mit fathatan;2;;Noorani Qaida (App, Lektion 5);;dhal-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-kasratan;tanwin;ذٍ;dhal mit kasratan;2;;Noorani Qaida (App, Lektion 5);;dhal-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-dammatan;tanwin;ذٌ;dhal mit dammatan;2;;Noorani Qaida (App, Lektion 5);;dhal-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-sukun-a;sukun;أَذْ;dhal mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;dhal-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-sukun-i;sukun;إِذْ;dhal mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;dhal-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-sukun-u;sukun;أُذْ;dhal mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;dhal-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-shadda-fatha;shadda;أَذَّ;dhal mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;dhal-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-shadda-kasra;shadda;أَذِّ;dhal mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;dhal-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-shadda-damma;shadda;أَذُّ;dhal mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;dhal-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-shadda-fathatan;shadda;أَذًّا;dhal mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;dhal-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-shadda-kasratan;shadda;أَذٍّ;dhal mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;dhal-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-shadda-dammatan;shadda;أَذٌّ;dhal mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;dhal-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-madd-a;madd;ذَا;dhal lang a;2;;Noorani Qaida (App, Lektion 6);;dhal-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-madd-i;madd;ذِي;dhal lang i;2;;Noorani Qaida (App, Lektion 6);;dhal-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dhal-madd-u;madd;ذُو;dhal lang u;2;;Noorani Qaida (App, Lektion 6);;dhal-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-fatha;harakat/fatha;رَ;ra mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a4.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ra-kasra;harakat/kasra;رِ;ra mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a4.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ra-damma;harakat/damma;رُ;ra mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a4.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ra-fathatan;tanwin;رًا;ra mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ra-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-kasratan;tanwin;رٍ;ra mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ra-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-dammatan;tanwin;رٌ;ra mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ra-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-sukun-a;sukun;أَرْ;ra mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ra-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-sukun-i;sukun;إِرْ;ra mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ra-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-sukun-u;sukun;أُرْ;ra mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ra-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-shadda-fatha;shadda;أَرَّ;ra mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ra-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-shadda-kasra;shadda;أَرِّ;ra mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ra-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-shadda-damma;shadda;أَرُّ;ra mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ra-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-shadda-fathatan;shadda;أَرًّا;ra mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ra-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-shadda-kasratan;shadda;أَرٍّ;ra mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ra-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-shadda-dammatan;shadda;أَرٌّ;ra mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ra-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-madd-a;madd;رَا;ra lang a;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ra-madd-i;madd;رِي;ra lang i;2;;Noorani Qaida (App, Lektion 6);;ra-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ra-madd-u;madd;رُو;ra lang u;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+zay-fatha;harakat/fatha;زَ;zay mit fatha;1;;Noorani Qaida (App, Lektion 4);;zay-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-kasra;harakat/kasra;زِ;zay mit kasra;1;;Noorani Qaida (App, Lektion 4);;zay-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-damma;harakat/damma;زُ;zay mit damma;1;;Noorani Qaida (App, Lektion 4);;zay-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-fathatan;tanwin;زًا;zay mit fathatan;2;;Noorani Qaida (App, Lektion 5);;zay-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-kasratan;tanwin;زٍ;zay mit kasratan;2;;Noorani Qaida (App, Lektion 5);;zay-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-dammatan;tanwin;زٌ;zay mit dammatan;2;;Noorani Qaida (App, Lektion 5);;zay-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-sukun-a;sukun;أَزْ;zay mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;zay-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-sukun-i;sukun;إِزْ;zay mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;zay-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-sukun-u;sukun;أُزْ;zay mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;zay-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-shadda-fatha;shadda;أَزَّ;zay mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;zay-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-shadda-kasra;shadda;أَزِّ;zay mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;zay-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-shadda-damma;shadda;أَزُّ;zay mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;zay-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-shadda-fathatan;shadda;أَزًّا;zay mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;zay-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-shadda-kasratan;shadda;أَزٍّ;zay mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;zay-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-shadda-dammatan;shadda;أَزٌّ;zay mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;zay-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-madd-a;madd;زَا;zay lang a;2;;Noorani Qaida (App, Lektion 6);;zay-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-madd-i;madd;زِي;zay lang i;2;;Noorani Qaida (App, Lektion 6);;zay-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zay-madd-u;madd;زُو;zay lang u;2;;Noorani Qaida (App, Lektion 6);;zay-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-fatha;harakat/fatha;سَ;sin mit fatha;1;;Noorani Qaida (App, Lektion 4);;sin-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-kasra;harakat/kasra;سِ;sin mit kasra;1;;Noorani Qaida (App, Lektion 4);;sin-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-damma;harakat/damma;سُ;sin mit damma;1;;Noorani Qaida (App, Lektion 4);;sin-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-fathatan;tanwin;سًا;sin mit fathatan;2;;Noorani Qaida (App, Lektion 5);;sin-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-kasratan;tanwin;سٍ;sin mit kasratan;2;;Noorani Qaida (App, Lektion 5);;sin-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-dammatan;tanwin;سٌ;sin mit dammatan;2;;Noorani Qaida (App, Lektion 5);;sin-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-sukun-a;sukun;أَسْ;sin mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;sin-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-sukun-i;sukun;إِسْ;sin mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;sin-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-sukun-u;sukun;أُسْ;sin mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;sin-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-shadda-fatha;shadda;أَسَّ;sin mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;sin-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-shadda-kasra;shadda;أَسِّ;sin mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;sin-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-shadda-damma;shadda;أَسُّ;sin mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;sin-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-shadda-fathatan;shadda;أَسًّا;sin mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;sin-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-shadda-kasratan;shadda;أَسٍّ;sin mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;sin-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-shadda-dammatan;shadda;أَسٌّ;sin mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;sin-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-madd-a;madd;سَا;sin lang a;2;;Noorani Qaida (App, Lektion 6);;sin-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-madd-i;madd;سِي;sin lang i;2;;Noorani Qaida (App, Lektion 6);;sin-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sin-madd-u;madd;سُو;sin lang u;2;;Noorani Qaida (App, Lektion 6);;sin-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-fatha;harakat/fatha;شَ;shin mit fatha;1;;Noorani Qaida (App, Lektion 4);;shin-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-kasra;harakat/kasra;شِ;shin mit kasra;1;;Noorani Qaida (App, Lektion 4);;shin-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-damma;harakat/damma;شُ;shin mit damma;1;;Noorani Qaida (App, Lektion 4);;shin-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-fathatan;tanwin;شًا;shin mit fathatan;2;;Noorani Qaida (App, Lektion 5);;shin-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-kasratan;tanwin;شٍ;shin mit kasratan;2;;Noorani Qaida (App, Lektion 5);;shin-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-dammatan;tanwin;شٌ;shin mit dammatan;2;;Noorani Qaida (App, Lektion 5);;shin-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-sukun-a;sukun;أَشْ;shin mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;shin-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-sukun-i;sukun;إِشْ;shin mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;shin-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-sukun-u;sukun;أُشْ;shin mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;shin-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-shadda-fatha;shadda;أَشَّ;shin mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;shin-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-shadda-kasra;shadda;أَشِّ;shin mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;shin-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-shadda-damma;shadda;أَشُّ;shin mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;shin-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-shadda-fathatan;shadda;أَشًّا;shin mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;shin-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-shadda-kasratan;shadda;أَشٍّ;shin mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;shin-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-shadda-dammatan;shadda;أَشٌّ;shin mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;shin-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-madd-a;madd;شَا;shin lang a;2;;Noorani Qaida (App, Lektion 6);;shin-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+shin-madd-i;madd;شِي;shin lang i;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+shin-madd-u;madd;شُو;shin lang u;2;;Noorani Qaida (App, Lektion 6);;shin-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-fatha;harakat/fatha;صَ;sad mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a8.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+sad-kasra;harakat/kasra;صِ;sad mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a8.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+sad-damma;harakat/damma;صُ;sad mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a8.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+sad-fathatan;tanwin;صًا;sad mit fathatan;2;;Noorani Qaida (App, Lektion 5);;sad-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-kasratan;tanwin;صٍ;sad mit kasratan;2;;Noorani Qaida (App, Lektion 5);;sad-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-dammatan;tanwin;صٌ;sad mit dammatan;2;;Noorani Qaida (App, Lektion 5);;sad-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-sukun-a;sukun;أَصْ;sad mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;sad-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-sukun-i;sukun;إِصْ;sad mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;sad-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-sukun-u;sukun;أُصْ;sad mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;sad-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-shadda-fatha;shadda;أَصَّ;sad mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;sad-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-shadda-kasra;shadda;أَصِّ;sad mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;sad-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-shadda-damma;shadda;أَصُّ;sad mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;sad-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-shadda-fathatan;shadda;أَصًّا;sad mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;sad-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-shadda-kasratan;shadda;أَصٍّ;sad mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;sad-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-shadda-dammatan;shadda;أَصٌّ;sad mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;sad-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-madd-a;madd;صَا;sad lang a;2;;Noorani Qaida (App, Lektion 6);;sad-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-madd-i;madd;صِي;sad lang i;2;;Noorani Qaida (App, Lektion 6);;sad-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+sad-madd-u;madd;صُو;sad lang u;2;;Noorani Qaida (App, Lektion 6);;sad-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-fatha;harakat/fatha;ضَ;dad mit fatha;1;;Noorani Qaida (App, Lektion 4);;dad-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-kasra;harakat/kasra;ضِ;dad mit kasra;1;;Noorani Qaida (App, Lektion 4);;dad-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-damma;harakat/damma;ضُ;dad mit damma;1;;Noorani Qaida (App, Lektion 4);;dad-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-fathatan;tanwin;ضًا;dad mit fathatan;2;;Noorani Qaida (App, Lektion 5);;dad-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-kasratan;tanwin;ضٍ;dad mit kasratan;2;;Noorani Qaida (App, Lektion 5);;dad-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-dammatan;tanwin;ضٌ;dad mit dammatan;2;;Noorani Qaida (App, Lektion 5);;dad-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-sukun-a;sukun;أَضْ;dad mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;dad-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-sukun-i;sukun;إِضْ;dad mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;dad-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-sukun-u;sukun;أُضْ;dad mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;dad-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-shadda-fatha;shadda;أَضَّ;dad mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;dad-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-shadda-kasra;shadda;أَضِّ;dad mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;dad-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-shadda-damma;shadda;أَضُّ;dad mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;dad-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-shadda-fathatan;shadda;أَضًّا;dad mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;dad-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-shadda-kasratan;shadda;أَضٍّ;dad mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;dad-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-shadda-dammatan;shadda;أَضٌّ;dad mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;dad-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-madd-a;madd;ضَا;dad lang a;2;;Noorani Qaida (App, Lektion 6);;dad-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-madd-i;madd;ضِي;dad lang i;2;;Noorani Qaida (App, Lektion 6);;dad-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+dad-madd-u;madd;ضُو;dad lang u;2;;Noorani Qaida (App, Lektion 6);;dad-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-fatha;harakat/fatha;طَ;tta mit fatha;1;;Noorani Qaida (App, Lektion 4);;tta-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-kasra;harakat/kasra;طِ;tta mit kasra;1;;Noorani Qaida (App, Lektion 4);;tta-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-damma;harakat/damma;طُ;tta mit damma;1;;Noorani Qaida (App, Lektion 4);;tta-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-fathatan;tanwin;طًا;tta mit fathatan;2;;Noorani Qaida (App, Lektion 5);;tta-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-kasratan;tanwin;طٍ;tta mit kasratan;2;;Noorani Qaida (App, Lektion 5);;tta-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-dammatan;tanwin;طٌ;tta mit dammatan;2;;Noorani Qaida (App, Lektion 5);;tta-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-sukun-a;sukun;أَطْ;tta mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;tta-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-sukun-i;sukun;إِطْ;tta mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;tta-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-sukun-u;sukun;أُطْ;tta mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;tta-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-shadda-fatha;shadda;أَطَّ;tta mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;tta-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-shadda-kasra;shadda;أَطِّ;tta mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;tta-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-shadda-damma;shadda;أَطُّ;tta mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;tta-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-shadda-fathatan;shadda;أَطًّا;tta mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;tta-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-shadda-kasratan;shadda;أَطٍّ;tta mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;tta-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-shadda-dammatan;shadda;أَطٌّ;tta mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;tta-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-madd-a;madd;طَا;tta lang a;2;;Noorani Qaida (App, Lektion 6);;tta-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-madd-i;madd;طِي;tta lang i;2;;Noorani Qaida (App, Lektion 6);;tta-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tta-madd-u;madd;طُو;tta lang u;2;;Noorani Qaida (App, Lektion 6);;tta-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-fatha;harakat/fatha;ظَ;zza mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a6.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+zza-kasra;harakat/kasra;ظِ;zza mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a6.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+zza-damma;harakat/damma;ظُ;zza mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a6.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+zza-fathatan;tanwin;ظًا;zza mit fathatan;2;;Noorani Qaida (App, Lektion 5);;zza-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-kasratan;tanwin;ظٍ;zza mit kasratan;2;;Noorani Qaida (App, Lektion 5);;zza-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-dammatan;tanwin;ظٌ;zza mit dammatan;2;;Noorani Qaida (App, Lektion 5);;zza-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-sukun-a;sukun;أَظْ;zza mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;zza-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-sukun-i;sukun;إِظْ;zza mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;zza-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-sukun-u;sukun;أُظْ;zza mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;zza-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-shadda-fatha;shadda;أَظَّ;zza mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;zza-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-shadda-kasra;shadda;أَظِّ;zza mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;zza-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-shadda-damma;shadda;أَظُّ;zza mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;zza-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-shadda-fathatan;shadda;أَظًّا;zza mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;zza-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-shadda-kasratan;shadda;أَظٍّ;zza mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;zza-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-shadda-dammatan;shadda;أَظٌّ;zza mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;zza-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-madd-a;madd;ظَا;zza lang a;2;;Noorani Qaida (App, Lektion 6);;zza-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-madd-i;madd;ظِي;zza lang i;2;;Noorani Qaida (App, Lektion 6);;zza-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+zza-madd-u;madd;ظُو;zza lang u;2;;Noorani Qaida (App, Lektion 6);;zza-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-fatha;harakat/fatha;عَ;ain mit fatha;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-007.mp3;ain-fatha.mp3;audio/harakat/fatha;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+ain-kasra;harakat/kasra;عِ;ain mit kasra;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-008.mp3;ain-kasra.mp3;audio/harakat/kasra;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+ain-damma;harakat/damma;عُ;ain mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a5.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+ain-fathatan;tanwin;عًا;ain mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ain-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-kasratan;tanwin;عٍ;ain mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ain-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-dammatan;tanwin;عٌ;ain mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ain-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-sukun-a;sukun;أَعْ;ain mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ain-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-sukun-i;sukun;إِعْ;ain mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ain-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-sukun-u;sukun;أُعْ;ain mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ain-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-shadda-fatha;shadda;أَعَّ;ain mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ain-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-shadda-kasra;shadda;أَعِّ;ain mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ain-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-shadda-damma;shadda;أَعُّ;ain mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ain-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-shadda-fathatan;shadda;أَعًّا;ain mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ain-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-shadda-kasratan;shadda;أَعٍّ;ain mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ain-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-shadda-dammatan;shadda;أَعٌّ;ain mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ain-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-madd-a;madd;عَا;ain lang a;2;;Noorani Qaida (App, Lektion 6);;ain-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-madd-i;madd;عِي;ain lang i;2;;Noorani Qaida (App, Lektion 6);;ain-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ain-madd-u;madd;عُو;ain lang u;2;;Noorani Qaida (App, Lektion 6);;ain-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-fatha;harakat/fatha;غَ;ghain mit fatha;1;;Noorani Qaida (App, Lektion 4);;ghain-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-kasra;harakat/kasra;غِ;ghain mit kasra;1;;Noorani Qaida (App, Lektion 4);;ghain-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-damma;harakat/damma;غُ;ghain mit damma;1;;Noorani Qaida (App, Lektion 4);;ghain-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-fathatan;tanwin;غًا;ghain mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ghain-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-kasratan;tanwin;غٍ;ghain mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ghain-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-dammatan;tanwin;غٌ;ghain mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ghain-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-sukun-a;sukun;أَغْ;ghain mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ghain-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-sukun-i;sukun;إِغْ;ghain mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ghain-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-sukun-u;sukun;أُغْ;ghain mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ghain-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-shadda-fatha;shadda;أَغَّ;ghain mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ghain-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-shadda-kasra;shadda;أَغِّ;ghain mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ghain-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-shadda-damma;shadda;أَغُّ;ghain mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ghain-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-shadda-fathatan;shadda;أَغًّا;ghain mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ghain-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-shadda-kasratan;shadda;أَغٍّ;ghain mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ghain-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-shadda-dammatan;shadda;أَغٌّ;ghain mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ghain-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-madd-a;madd;غَا;ghain lang a;2;;Noorani Qaida (App, Lektion 6);;ghain-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-madd-i;madd;غِي;ghain lang i;2;;Noorani Qaida (App, Lektion 6);;ghain-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ghain-madd-u;madd;غُو;ghain lang u;2;;Noorani Qaida (App, Lektion 6);;ghain-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-fatha;harakat/fatha;فَ;fa mit fatha;1;;Noorani Qaida (App, Lektion 4);;fa-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-kasra;harakat/kasra;فِ;fa mit kasra;1;;Noorani Qaida (App, Lektion 4);;fa-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-damma;harakat/damma;فُ;fa mit damma;1;;Noorani Qaida (App, Lektion 4);;fa-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-fathatan;tanwin;فًا;fa mit fathatan;2;;Noorani Qaida (App, Lektion 5);;fa-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-kasratan;tanwin;فٍ;fa mit kasratan;2;;Noorani Qaida (App, Lektion 5);;fa-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-dammatan;tanwin;فٌ;fa mit dammatan;2;;Noorani Qaida (App, Lektion 5);;fa-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-sukun-a;sukun;أَفْ;fa mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;fa-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-sukun-i;sukun;إِفْ;fa mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;fa-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-sukun-u;sukun;أُفْ;fa mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;fa-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-shadda-fatha;shadda;أَفَّ;fa mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;fa-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-shadda-kasra;shadda;أَفِّ;fa mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;fa-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-shadda-damma;shadda;أَفُّ;fa mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;fa-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-shadda-fathatan;shadda;أَفًّا;fa mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;fa-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-shadda-kasratan;shadda;أَفٍّ;fa mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;fa-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-shadda-dammatan;shadda;أَفٌّ;fa mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;fa-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-madd-a;madd;فَا;fa lang a;2;;Noorani Qaida (App, Lektion 6);;fa-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+fa-madd-i;madd;فِي;fa lang i;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+fa-madd-u;madd;فُو;fa lang u;2;;Noorani Qaida (App, Lektion 6);;fa-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-fatha;harakat/fatha;قَ;qaf mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a7.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+qaf-kasra;harakat/kasra;قِ;qaf mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a7.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+qaf-damma;harakat/damma;قُ;qaf mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a7.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+qaf-fathatan;tanwin;قًا;qaf mit fathatan;2;;Noorani Qaida (App, Lektion 5);;qaf-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-kasratan;tanwin;قٍ;qaf mit kasratan;2;;Noorani Qaida (App, Lektion 5);;qaf-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-dammatan;tanwin;قٌ;qaf mit dammatan;2;;Noorani Qaida (App, Lektion 5);;qaf-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-sukun-a;sukun;أَقْ;qaf mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;qaf-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-sukun-i;sukun;إِقْ;qaf mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;qaf-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-sukun-u;sukun;أُقْ;qaf mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;qaf-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-shadda-fatha;shadda;أَقَّ;qaf mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;qaf-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-shadda-kasra;shadda;أَقِّ;qaf mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;qaf-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-shadda-damma;shadda;أَقُّ;qaf mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;qaf-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-shadda-fathatan;shadda;أَقًّا;qaf mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;qaf-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-shadda-kasratan;shadda;أَقٍّ;qaf mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;qaf-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-shadda-dammatan;shadda;أَقٌّ;qaf mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;qaf-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-madd-a;madd;قَا;qaf lang a;2;;Noorani Qaida (App, Lektion 6);;qaf-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-madd-i;madd;قِي;qaf lang i;2;;Noorani Qaida (App, Lektion 6);;qaf-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+qaf-madd-u;madd;قُو;qaf lang u;2;;Noorani Qaida (App, Lektion 6);;qaf-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-fatha;harakat/fatha;كَ;kaf mit fatha;1;;Noorani Qaida (App, Lektion 4);;kaf-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-kasra;harakat/kasra;كِ;kaf mit kasra;1;;Noorani Qaida (App, Lektion 4);;kaf-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-damma;harakat/damma;كُ;kaf mit damma;1;;Noorani Qaida (App, Lektion 4);;kaf-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-fathatan;tanwin;كًا;kaf mit fathatan;2;;Noorani Qaida (App, Lektion 5);;kaf-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-kasratan;tanwin;كٍ;kaf mit kasratan;2;;Noorani Qaida (App, Lektion 5);;kaf-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-dammatan;tanwin;كٌ;kaf mit dammatan;2;;Noorani Qaida (App, Lektion 5);;kaf-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-sukun-a;sukun;أَكْ;kaf mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;kaf-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-sukun-i;sukun;إِكْ;kaf mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;kaf-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-sukun-u;sukun;أُكْ;kaf mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;kaf-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-shadda-fatha;shadda;أَكَّ;kaf mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;kaf-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-shadda-kasra;shadda;أَكِّ;kaf mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;kaf-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-shadda-damma;shadda;أَكُّ;kaf mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;kaf-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-shadda-fathatan;shadda;أَكًّا;kaf mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;kaf-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-shadda-kasratan;shadda;أَكٍّ;kaf mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;kaf-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-shadda-dammatan;shadda;أَكٌّ;kaf mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;kaf-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-madd-a;madd;كَا;kaf lang a;2;;Noorani Qaida (App, Lektion 6);;kaf-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-madd-i;madd;كِي;kaf lang i;2;;Noorani Qaida (App, Lektion 6);;kaf-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+kaf-madd-u;madd;كُو;kaf lang u;2;;Noorani Qaida (App, Lektion 6);;kaf-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-fatha;harakat/fatha;لَ;lam mit fatha;1;;Noorani Qaida (App, Lektion 4);;lam-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-kasra;harakat/kasra;لِ;lam mit kasra;1;;Noorani Qaida (App, Lektion 4);;lam-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-damma;harakat/damma;لُ;lam mit damma;1;;Noorani Qaida (App, Lektion 4);;lam-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-fathatan;tanwin;لًا;lam mit fathatan;2;;Noorani Qaida (App, Lektion 5);;lam-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-kasratan;tanwin;لٍ;lam mit kasratan;2;;Noorani Qaida (App, Lektion 5);;lam-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-dammatan;tanwin;لٌ;lam mit dammatan;2;;Noorani Qaida (App, Lektion 5);;lam-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-sukun-a;sukun;أَلْ;lam mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;lam-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-sukun-i;sukun;إِلْ;lam mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;lam-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-sukun-u;sukun;أُلْ;lam mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;lam-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-shadda-fatha;shadda;أَلَّ;lam mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;lam-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-shadda-kasra;shadda;أَلِّ;lam mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;lam-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-shadda-damma;shadda;أَلُّ;lam mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;lam-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-shadda-fathatan;shadda;أَلًّا;lam mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;lam-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-shadda-kasratan;shadda;أَلٍّ;lam mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;lam-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-shadda-dammatan;shadda;أَلٌّ;lam mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;lam-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-madd-a;madd;لَا;lam lang a;2;;Noorani Qaida (App, Lektion 6);;lam-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+lam-madd-i;madd;لِي;lam lang i;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+lam-madd-u;madd;لُو;lam lang u;2;;Noorani Qaida (App, Lektion 6);;lam-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-fatha;harakat/fatha;مَ;mim mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2a.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+mim-kasra;harakat/kasra;مِ;mim mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2a.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+mim-damma;harakat/damma;مُ;mim mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2026_12_k2l2a.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+mim-fathatan;tanwin;مًا;mim mit fathatan;2;;Noorani Qaida (App, Lektion 5);;mim-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-kasratan;tanwin;مٍ;mim mit kasratan;2;;Noorani Qaida (App, Lektion 5);;mim-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-dammatan;tanwin;مٌ;mim mit dammatan;2;;Noorani Qaida (App, Lektion 5);;mim-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-sukun-a;sukun;أَمْ;mim mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;mim-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-sukun-i;sukun;إِمْ;mim mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;mim-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-sukun-u;sukun;أُمْ;mim mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;mim-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-shadda-fatha;shadda;أَمَّ;mim mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;mim-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-shadda-kasra;shadda;أَمِّ;mim mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;mim-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-shadda-damma;shadda;أَمُّ;mim mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;mim-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-shadda-fathatan;shadda;أَمًّا;mim mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;mim-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-shadda-kasratan;shadda;أَمٍّ;mim mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;mim-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-shadda-dammatan;shadda;أَمٌّ;mim mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;mim-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-madd-a;madd;مَا;mim lang a;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+mim-madd-i;madd;مِي;mim lang i;2;;Noorani Qaida (App, Lektion 6);;mim-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+mim-madd-u;madd;مُو;mim lang u;2;;Noorani Qaida (App, Lektion 6);;mim-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-fatha;harakat/fatha;نَ;nun mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a9.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+nun-kasra;harakat/kasra;نِ;nun mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a9.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+nun-damma;harakat/damma;نُ;nun mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a9.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+nun-fathatan;tanwin;نًا;nun mit fathatan;2;;Noorani Qaida (App, Lektion 5);;nun-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-kasratan;tanwin;نٍ;nun mit kasratan;2;;Noorani Qaida (App, Lektion 5);;nun-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-dammatan;tanwin;نٌ;nun mit dammatan;2;;Noorani Qaida (App, Lektion 5);;nun-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-sukun-a;sukun;أَنْ;nun mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;nun-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-sukun-i;sukun;إِنْ;nun mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;nun-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-sukun-u;sukun;أُنْ;nun mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;nun-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-shadda-fatha;shadda;أَنَّ;nun mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;nun-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-shadda-kasra;shadda;أَنِّ;nun mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;nun-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-shadda-damma;shadda;أَنُّ;nun mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;nun-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-shadda-fathatan;shadda;أَنًّا;nun mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;nun-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-shadda-kasratan;shadda;أَنٍّ;nun mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;nun-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-shadda-dammatan;shadda;أَنٌّ;nun mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;nun-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-madd-a;madd;نَا;nun lang a;2;;Noorani Qaida (App, Lektion 6);;nun-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-madd-i;madd;نِي;nun lang i;2;;Noorani Qaida (App, Lektion 6);;nun-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+nun-madd-u;madd;نُو;nun lang u;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ha-fatha;harakat/fatha;هَ;ha mit fatha;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-004.mp3;ha-fatha.mp3;audio/harakat/fatha;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+ha-kasra;harakat/kasra;هِ;ha mit kasra;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-005.mp3;ha-kasra.mp3;audio/harakat/kasra;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+ha-damma;harakat/damma;هُ;ha mit damma;1;;nooraniqaida.online;https://www.nooraniqaida.online/audio/samples/04-006.mp3;ha-damma.mp3;audio/harakat/damma;vorhanden;nicht_heruntergeladen;online_geprueft;ungeprueft;Hörprobe der Webseite (Lektion 4).
+ha-fathatan;tanwin;هًا;ha mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ha-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-kasratan;tanwin;هٍ;ha mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ha-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-dammatan;tanwin;هٌ;ha mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ha-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-sukun-a;sukun;أَهْ;ha mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ha-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-sukun-i;sukun;إِهْ;ha mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ha-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-sukun-u;sukun;أُهْ;ha mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ha-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-shadda-fatha;shadda;أَهَّ;ha mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ha-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-shadda-kasra;shadda;أَهِّ;ha mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ha-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-shadda-damma;shadda;أَهُّ;ha mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ha-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-shadda-fathatan;shadda;أَهًّا;ha mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ha-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-shadda-kasratan;shadda;أَهٍّ;ha mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ha-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-shadda-dammatan;shadda;أَهٌّ;ha mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ha-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-madd-a;madd;هَا;ha lang a;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+ha-madd-i;madd;هِي;ha lang i;2;;Noorani Qaida (App, Lektion 6);;ha-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ha-madd-u;madd;هُو;ha lang u;2;;Noorani Qaida (App, Lektion 6);;ha-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-fatha;harakat/fatha;وَ;waw mit fatha;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a3.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+waw-kasra;harakat/kasra;وِ;waw mit kasra;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a3.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+waw-damma;harakat/damma;وُ;waw mit damma;1;;quranlesenlernen.de;https://quranlesenlernen.de/media/2020_04_k2-a3.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Abschnitt aus der Silbenreihe; Schnittstellen fachlich prüfen."
+waw-fathatan;tanwin;وًا;waw mit fathatan;2;;Noorani Qaida (App, Lektion 5);;waw-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-kasratan;tanwin;وٍ;waw mit kasratan;2;;Noorani Qaida (App, Lektion 5);;waw-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-dammatan;tanwin;وٌ;waw mit dammatan;2;;Noorani Qaida (App, Lektion 5);;waw-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-sukun-a;sukun;أَوْ;waw mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;waw-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-sukun-i;sukun;إِوْ;waw mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;waw-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-sukun-u;sukun;أُوْ;waw mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;waw-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-shadda-fatha;shadda;أَوَّ;waw mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;waw-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-shadda-kasra;shadda;أَوِّ;waw mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;waw-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-shadda-damma;shadda;أَوُّ;waw mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;waw-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-shadda-fathatan;shadda;أَوًّا;waw mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;waw-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-shadda-kasratan;shadda;أَوٍّ;waw mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;waw-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-shadda-dammatan;shadda;أَوٌّ;waw mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;waw-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-madd-a;madd;وَا;waw lang a;2;;Noorani Qaida (App, Lektion 6);;waw-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+waw-madd-i;madd;وِي;waw lang i;2;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;
+waw-madd-u;madd;وُو;waw lang u;2;;Noorani Qaida (App, Lektion 6);;waw-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-fatha;harakat/fatha;يَ;ya mit fatha;1;;Noorani Qaida (App, Lektion 4);;ya-fatha.mp3;audio/harakat/fatha;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-kasra;harakat/kasra;يِ;ya mit kasra;1;;Noorani Qaida (App, Lektion 4);;ya-kasra.mp3;audio/harakat/kasra;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-damma;harakat/damma;يُ;ya mit damma;1;;Noorani Qaida (App, Lektion 4);;ya-damma.mp3;audio/harakat/damma;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-fathatan;tanwin;يًا;ya mit fathatan;2;;Noorani Qaida (App, Lektion 5);;ya-fathatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-kasratan;tanwin;يٍ;ya mit kasratan;2;;Noorani Qaida (App, Lektion 5);;ya-kasratan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-dammatan;tanwin;يٌ;ya mit dammatan;2;;Noorani Qaida (App, Lektion 5);;ya-dammatan.mp3;audio/tanwin;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-sukun-a;sukun;أَيْ;ya mit Sukun nach fatha;2;;Noorani Qaida (App, Lektion 8);;ya-sukun-a.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-sukun-i;sukun;إِيْ;ya mit Sukun nach kasra;2;;Noorani Qaida (App, Lektion 8);;ya-sukun-i.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-sukun-u;sukun;أُيْ;ya mit Sukun nach damma;2;;Noorani Qaida (App, Lektion 8);;ya-sukun-u.mp3;audio/sukun;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-shadda-fatha;shadda;أَيَّ;ya mit Schadda und fatha;2;;Noorani Qaida (App, Lektion 10);;ya-shadda-fatha.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-shadda-kasra;shadda;أَيِّ;ya mit Schadda und kasra;2;;Noorani Qaida (App, Lektion 10);;ya-shadda-kasra.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-shadda-damma;shadda;أَيُّ;ya mit Schadda und damma;2;;Noorani Qaida (App, Lektion 10);;ya-shadda-damma.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-shadda-fathatan;shadda;أَيًّا;ya mit Schadda und fathatan;2;;Noorani Qaida (App, Lektion 11);;ya-shadda-fathatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-shadda-kasratan;shadda;أَيٍّ;ya mit Schadda und kasratan;2;;Noorani Qaida (App, Lektion 11);;ya-shadda-kasratan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-shadda-dammatan;shadda;أَيٌّ;ya mit Schadda und dammatan;2;;Noorani Qaida (App, Lektion 11);;ya-shadda-dammatan.mp3;audio/shadda;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-madd-a;madd;يَا;ya lang a;2;;Noorani Qaida (App, Lektion 6);;ya-madd-a.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-madd-i;madd;يِي;ya lang i;2;;Noorani Qaida (App, Lektion 6);;ya-madd-i.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+ya-madd-u;madd;يُو;ya lang u;2;;Noorani Qaida (App, Lektion 6);;ya-madd-u.mp3;audio/madd;fehlt;nicht_verfuegbar;ungeprueft;ungeprueft;
+tajwid-makharij;tajwid/makharij;;Artikulationsorte: Hörliste der Sukun-Silben nach Ort (Kehle, Zunge, Lippen, Nase, Mundhöhle);3;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;Keine eigene Aufnahme: Wiedergabeliste aus den Sukun-Silben (sobald diese vorhanden sind). Einteilung fachlich festlegen.
+tajwid-sifat;tajwid/sifat;;Eigenschaften (Hams, Jahr, Isti'la, Istifal usw.): Hörliste der Sukun-Silben nach Eigenschaft;3;;;;;;geteilt;entfaellt;ungeprueft;ungeprueft;Keine eigene Aufnahme: Wiedergabeliste aus den Sukun-Silben (sobald diese vorhanden sind). Einteilung fachlich festlegen.
+tajwid-qalqala-01;tajwid/qalqala;يَلِدْ;Qalqala kubra (am Wortende);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/112_003_002.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-qalqala-02;tajwid/qalqala;ٱلْفَلَقِ;Qalqala kubra (am Wortende);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/113_001_004.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-qalqala-03;tajwid/qalqala;وَتَبَّ;Qalqala kubra mit Schadda;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/111_001_005.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-qalqala-04;tajwid/qalqala;وَٱسْجُدْ;Qalqala sughra (Wortmitte);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/096_019_004.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-qalqala-05;tajwid/qalqala;وَٱقْتَرِب;Qalqala sughra (Wortmitte);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/096_019_005.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-ghunnah-01;tajwid/ghunnah;إِنَّآ;Nun mit Schadda;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/108_001_001.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-ghunnah-02;tajwid/ghunnah;ٱلنَّاسِ;Nun mit Schadda;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/114_001_004.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-ghunnah-03;tajwid/ghunnah;ثُمَّ;Mim mit Schadda;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/102_004_001.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-izhar-01;tajwid/izhar;أَنْعَمْتَ;Izhar (Nun sakinah vor Kehllaut, im Wort);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_007_003.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-izhar-02;tajwid/izhar;عَنْهُ;Izhar (Nun sakinah vor Ha, im Wort);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/111_002_003.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-izhar-03;tajwid/izhar;مِّنْ خَوْفٍۭ;Izhar (Nun sakinah vor Kha, über Wortgrenze);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/106.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-ikhfa-01;tajwid/ikhfa;مِّن جُوعٍۢ;Ikhfa (über Wortgrenze, Jim);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/106.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-ikhfa-02;tajwid/ikhfa;ٱلْإِنسَـٰنَ;Ikhfa (im Wort, Sin);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/103_002_002.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-ikhfa-03;tajwid/ikhfa;وَمِن شَرِّ;Ikhfa (über Wortgrenze, Shin);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/113.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-iqlab-01;tajwid/iqlab;لَيُنۢبَذَنَّ;Iqlab (im Wort);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/104_004_002.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-iqlab-02;tajwid/iqlab;مِنۢ بَعْدِ;Iqlab (über Wortgrenze);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/98.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-idgham-01;tajwid/idgham;فَمَن يَعْمَلْ;Idgham mit Ghunnah (Nun + Ya);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/99.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-idgham-02;tajwid/idgham;وُجُوهٌۭ يَوْمَئِذٍ;Idgham mit Ghunnah (Tanwin + Ya);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/88.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-idgham-03;tajwid/idgham;وَيْلٌۭ لِّكُلِّ;Idgham ohne Ghunnah (Tanwin + Lam);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/104.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-idgham-04;tajwid/idgham;مِّن رَّبِّهِمْ;Idgham ohne Ghunnah (Nun + Ra);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-mim-sakinah-01;tajwid/mim-sakinah;تَرْمِيهِم بِحِجَارَةٍۢ;Ikhfa shafawi (Mim + Ba);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/105.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-mim-sakinah-02;tajwid/mim-sakinah;أَطْعَمَهُم مِّن;Idgham mithlayn (Mim + Mim);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/106.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-mim-sakinah-03;tajwid/mim-sakinah;عَلَيْهِمْ غَيْرِ;Izhar shafawi (Mim + Ghain);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/1.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-madd-01;tajwid/madd;مَـٰلِكِ;Madd tabi'i;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_004_001.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-madd-02;tajwid/madd;جَآءَ;Madd muttasil;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/110_001_002.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-madd-03;tajwid/madd;إِنَّآ أَعْطَيْنَـٰكَ;Madd munfasil;3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/108.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-madd-04;tajwid/madd;ٱلضَّآلِّينَ;Madd lazim;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_007_009.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-madd-05;tajwid/madd;ٱلْعَـٰلَمِينَ;Madd 'arid lissukun;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_002_004.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-madd-06;tajwid/madd;قُرَيْشٍ;Madd lin;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/106_001_002.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-tafkhim-tarqiq-01;tajwid/tafkhim-tarqiq;هُوَ ٱللَّهُ;Lam in «Allah» schwer (nach u);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/112.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-tafkhim-tarqiq-02;tajwid/tafkhim-tarqiq;بِسْمِ ٱللَّهِ;Lam in «Allah» leicht (nach i);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/1.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-tafkhim-tarqiq-03;tajwid/tafkhim-tarqiq;رَبِّ;Ra schwer;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_002_003.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-tafkhim-tarqiq-04;tajwid/tafkhim-tarqiq;فِرْعَوْنَ;Ra leicht (Sukun nach Kasra);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/085_018_001.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-tafkhim-tarqiq-05;tajwid/tafkhim-tarqiq;ٱلصِّرَٰطَ;Schwerer Buchstabe Sad;3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_006_002.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-sonnen-mond-01;tajwid/sonnen-mond;ٱلنَّاسِ;Sonnenbuchstabe (Nun);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/114_001_004.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-sonnen-mond-02;tajwid/sonnen-mond;ٱلْفَلَقِ;Mondbuchstabe (Fa);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/113_001_004.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-sonnen-mond-03;tajwid/sonnen-mond;ٱلْحَمْدُ;Mondbuchstabe (Ha);3;;Quran.com (Wort-Audio);https://audio.qurancdn.com/wbw/001_002_001.mp3;;;geteilt;entfaellt;ungeprueft;ungeprueft;Wort einzeln gesprochen (mit Pause am Ende). Beispiel fachlich bestätigen lassen.
+tajwid-waqf-zeichen-01;tajwid/waqf-zeichen;لَا رَيْبَ ۛ فِيهِ ۛ;Pausenzeichen ۛ (Mu'anaqa);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-waqf-zeichen-02;tajwid/waqf-zeichen;مِّن رَّبِّهِمْ ۖ;Pausenzeichen ۖ (Sila, besser weiterlesen);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-waqf-zeichen-03;tajwid/waqf-zeichen;فَمَا فَوْقَهَا ۚ;Pausenzeichen ۚ (Jaiz, beides erlaubt);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-waqf-zeichen-04;tajwid/waqf-zeichen;عَلَىٰ بَعْضٍ ۘ;Pausenzeichen ۘ (Lazim, Pause nötig);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-waqf-zeichen-05;tajwid/waqf-zeichen;بَلْ ۜ رَانَ;Saktah ۜ (kurzes Innehalten ohne Atem);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/83.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-waqf-zeichen-06;tajwid/waqf-zeichen;مِلَّتَهُمْ ۗ;Pausenzeichen ۗ (Qila);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+tajwid-waqf-zeichen-07;tajwid/waqf-zeichen;رِّزْقًۭا ۙ قَالُوا۟;Pausenzeichen ۙ (La, nicht anhalten);3;;Quran.com (Husary Muallim, Surendatei mit Wort-Zeitmarken);https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;;;vorhanden_ausschnitt;nicht_heruntergeladen;ungeprueft;ungeprueft;"Echte Rezitation, Ausschnitt über Zeitmarken; Schnittstellen und Beispiel fachlich prüfen."
+surah-001;surahs;;Sure 1;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/1.mp3;surah-001.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-002;surahs;;Sure 2;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/2.mp3;surah-002.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-003;surahs;;Sure 3;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/3.mp3;surah-003.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-004;surahs;;Sure 4;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/4.mp3;surah-004.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-005;surahs;;Sure 5;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/5.mp3;surah-005.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-006;surahs;;Sure 6;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/6.mp3;surah-006.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-007;surahs;;Sure 7;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/7.mp3;surah-007.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-008;surahs;;Sure 8;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/8.mp3;surah-008.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-009;surahs;;Sure 9;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/9.mp3;surah-009.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-010;surahs;;Sure 10;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/10.mp3;surah-010.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-011;surahs;;Sure 11;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/11.mp3;surah-011.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-012;surahs;;Sure 12;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/12.mp3;surah-012.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-013;surahs;;Sure 13;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/13.mp3;surah-013.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-014;surahs;;Sure 14;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/14.mp3;surah-014.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-015;surahs;;Sure 15;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/15.mp3;surah-015.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-016;surahs;;Sure 16;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/16.mp3;surah-016.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-017;surahs;;Sure 17;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/17.mp3;surah-017.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-018;surahs;;Sure 18;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/18.mp3;surah-018.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-019;surahs;;Sure 19;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/19.mp3;surah-019.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-020;surahs;;Sure 20;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/20.mp3;surah-020.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-021;surahs;;Sure 21;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/21.mp3;surah-021.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-022;surahs;;Sure 22;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/22.mp3;surah-022.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-023;surahs;;Sure 23;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/23.mp3;surah-023.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-024;surahs;;Sure 24;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/24.mp3;surah-024.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-025;surahs;;Sure 25;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/25.mp3;surah-025.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-026;surahs;;Sure 26;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/26.mp3;surah-026.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-027;surahs;;Sure 27;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/27.mp3;surah-027.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-028;surahs;;Sure 28;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/28.mp3;surah-028.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-029;surahs;;Sure 29;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/29.mp3;surah-029.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-030;surahs;;Sure 30;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/30.mp3;surah-030.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-031;surahs;;Sure 31;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/31.mp3;surah-031.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-032;surahs;;Sure 32;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/32.mp3;surah-032.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-033;surahs;;Sure 33;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/33.mp3;surah-033.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-034;surahs;;Sure 34;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/34.mp3;surah-034.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-035;surahs;;Sure 35;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/35.mp3;surah-035.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-036;surahs;;Sure 36;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/36.mp3;surah-036.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-037;surahs;;Sure 37;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/37.mp3;surah-037.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-038;surahs;;Sure 38;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/38.mp3;surah-038.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-039;surahs;;Sure 39;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/39.mp3;surah-039.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-040;surahs;;Sure 40;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/40.mp3;surah-040.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-041;surahs;;Sure 41;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/41.mp3;surah-041.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-042;surahs;;Sure 42;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/42.mp3;surah-042.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-043;surahs;;Sure 43;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/43.mp3;surah-043.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-044;surahs;;Sure 44;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/44.mp3;surah-044.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-045;surahs;;Sure 45;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/45.mp3;surah-045.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-046;surahs;;Sure 46;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/46.mp3;surah-046.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-047;surahs;;Sure 47;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/47.mp3;surah-047.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-048;surahs;;Sure 48;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/48.mp3;surah-048.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-049;surahs;;Sure 49;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/49.mp3;surah-049.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-050;surahs;;Sure 50;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/50.mp3;surah-050.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-051;surahs;;Sure 51;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/51.mp3;surah-051.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-052;surahs;;Sure 52;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/52.mp3;surah-052.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-053;surahs;;Sure 53;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/53.mp3;surah-053.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-054;surahs;;Sure 54;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/54.mp3;surah-054.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-055;surahs;;Sure 55;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/55.mp3;surah-055.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-056;surahs;;Sure 56;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/56.mp3;surah-056.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-057;surahs;;Sure 57;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/57.mp3;surah-057.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-058;surahs;;Sure 58;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/58.mp3;surah-058.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-059;surahs;;Sure 59;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/59.mp3;surah-059.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-060;surahs;;Sure 60;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/60.mp3;surah-060.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-061;surahs;;Sure 61;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/61.mp3;surah-061.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-062;surahs;;Sure 62;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/62.mp3;surah-062.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-063;surahs;;Sure 63;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/63.mp3;surah-063.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-064;surahs;;Sure 64;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/64.mp3;surah-064.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-065;surahs;;Sure 65;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/65.mp3;surah-065.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-066;surahs;;Sure 66;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/66.mp3;surah-066.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-067;surahs;;Sure 67;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/67.mp3;surah-067.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-068;surahs;;Sure 68;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/68.mp3;surah-068.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-069;surahs;;Sure 69;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/69.mp3;surah-069.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-070;surahs;;Sure 70;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/70.mp3;surah-070.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-071;surahs;;Sure 71;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/71.mp3;surah-071.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-072;surahs;;Sure 72;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/72.mp3;surah-072.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-073;surahs;;Sure 73;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/73.mp3;surah-073.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-074;surahs;;Sure 74;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/74.mp3;surah-074.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-075;surahs;;Sure 75;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/75.mp3;surah-075.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-076;surahs;;Sure 76;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/76.mp3;surah-076.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-077;surahs;;Sure 77;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/77.mp3;surah-077.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-078;surahs;;Sure 78;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/78.mp3;surah-078.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-079;surahs;;Sure 79;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/79.mp3;surah-079.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-080;surahs;;Sure 80;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/80.mp3;surah-080.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-081;surahs;;Sure 81;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/81.mp3;surah-081.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-082;surahs;;Sure 82;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/82.mp3;surah-082.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-083;surahs;;Sure 83;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/83.mp3;surah-083.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-084;surahs;;Sure 84;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/84.mp3;surah-084.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-085;surahs;;Sure 85;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/85.mp3;surah-085.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-086;surahs;;Sure 86;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/86.mp3;surah-086.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-087;surahs;;Sure 87;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/87.mp3;surah-087.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-088;surahs;;Sure 88;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/88.mp3;surah-088.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-089;surahs;;Sure 89;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/89.mp3;surah-089.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-090;surahs;;Sure 90;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/90.mp3;surah-090.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-091;surahs;;Sure 91;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/91.mp3;surah-091.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-092;surahs;;Sure 92;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/92.mp3;surah-092.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-093;surahs;;Sure 93;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/93.mp3;surah-093.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-094;surahs;;Sure 94;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/94.mp3;surah-094.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-095;surahs;;Sure 95;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/95.mp3;surah-095.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-096;surahs;;Sure 96;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/96.mp3;surah-096.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-097;surahs;;Sure 97;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/97.mp3;surah-097.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-098;surahs;;Sure 98;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/98.mp3;surah-098.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-099;surahs;;Sure 99;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/99.mp3;surah-099.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-100;surahs;;Sure 100;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/100.mp3;surah-100.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-101;surahs;;Sure 101;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/101.mp3;surah-101.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-102;surahs;;Sure 102;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/102.mp3;surah-102.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-103;surahs;;Sure 103;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/103.mp3;surah-103.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-104;surahs;;Sure 104;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/104.mp3;surah-104.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-105;surahs;;Sure 105;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/105.mp3;surah-105.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-106;surahs;;Sure 106;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/106.mp3;surah-106.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-107;surahs;;Sure 107;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/107.mp3;surah-107.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-108;surahs;;Sure 108;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/108.mp3;surah-108.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-109;surahs;;Sure 109;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/109.mp3;surah-109.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-110;surahs;;Sure 110;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/110.mp3;surah-110.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-111;surahs;;Sure 111;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/111.mp3;surah-111.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-112;surahs;;Sure 112;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/112.mp3;surah-112.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-113;surahs;;Sure 113;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/113.mp3;surah-113.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;
+surah-114;surahs;;Sure 114;6;;Quran.com / quranicaudio.com;https://download.quranicaudio.com/qdc/khalil_al_husary/muallim/114.mp3;surah-114.mp3;audio/surahs;vorhanden;nicht_heruntergeladen;ungeprueft;ungeprueft;

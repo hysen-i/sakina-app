@@ -1,0 +1,79 @@
+{
+ "kategorien": {
+  "alphabet/final": {
+   "geteilt": 28
+  },
+  "alphabet/initial": {
+   "geteilt": 22
+  },
+  "alphabet/isolated": {
+   "geteilt": 28
+  },
+  "alphabet/medial": {
+   "geteilt": 22
+  },
+  "alphabet/names": {
+   "vorhanden": 36
+  },
+  "alphabet/sounds": {
+   "geteilt": 28
+  },
+  "ayat": {
+   "vorhanden": 6236
+  },
+  "exercises": {
+   "vorhanden": 32
+  },
+  "harakat": {
+   "vorhanden": 22,
+   "vorhanden_ausschnitt": 31,
+   "fehlt": 45
+  },
+  "madd": {
+   "vorhanden": 12,
+   "fehlt": 72,
+   "geteilt": 12
+  },
+  "shadda": {
+   "vorhanden": 1,
+   "fehlt": 162
+  },
+  "special-signs": {
+   "vorhanden": 39
+  },
+  "sukun": {
+   "vorhanden": 1,
+   "fehlt": 81
+  },
+  "surahs": {
+   "vorhanden": 114
+  },
+  "tajwid": {
+   "vorhanden": 10,
+   "geteilt": 25,
+   "vorhanden_ausschnitt": 21
+  },
+  "tanwin": {
+   "vorhanden": 3,
+   "fehlt": 81
+  },
+  "words": {
+   "vorhanden": 3
+  }
+ },
+ "total": {
+  "vorhanden": 6509,
+  "geteilt": 165,
+  "fehlt": 441,
+  "vorhanden_ausschnitt": 52
+ },
+ "eintraege": 7167,
+ "eigene_dateien_benoetigt": 7002,
+ "heruntergeladen": 0,
+ "technisch_geprueft": 159,
+ "fachlich_geprueft": 0,
+ "quran_woerter_zusaetzlich": 77429,
+ "qll_dateien": 139,
+ "nq_proben": 20,
+ "qll_bytes": 8468257
+}
