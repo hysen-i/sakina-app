@@ -265,6 +265,8 @@
   // ---------- Oberflächentexte (eigene Formulierungen, keine Lehrinhalte) ----------
   const UI = {
     sq: {
+      k_title: 'Kursi hap pas hapi', k_home: 'Kursi i plotë nga quranlesenlernen.de: shkronjat, shenjat, leximi, me tinguj dhe ushtrime.', k_sub: 'Puno mësimet me radhë. Çdo tingull mund ta dëgjosh, edhe rrokje për rrokje.', k_de_only: 'Tekstet e këtij kursi ekzistojnë vetëm në gjermanisht. Tingujt dhe figurat vlejnë për të gjitha gjuhët.', k_src: 'Burimi: quranlesenlernen.de (Ferhat Fidan). Vetëm për përdorim privat, ruhet vetëm në këtë pajisje.', k_chapter: 'Kapitulli', k_off: 'Ruaj figurat dhe tingujt për offline (rreth 13 MB)', k_off_part: 'U ruajtën {n} nga {m}. Provo sërish me internet.', k_update: 'Ngarko kursin sërish', k_play: 'Dëgjo', k_single: 'Veç e veç:', k_single_all: 'Një nga një', k_write: 'Ushtro shkrimin', k_solution: 'Trego zgjidhjen', k_quiz: 'Ushtrim dëgjimi', k_quiz_s: 'Dëgjo dhe prek figurën e duhur.', k_quiz_start: 'Fillo ushtrimin', k_q: 'Pyetja {n} nga {m}', k_right: 'Saktë!', k_wrong: 'Jo, kjo nuk është. E sakta është e shënuar.', k_next: 'Vazhdo', k_score: '{n} nga {m} saktë', k_again: 'Edhe një herë',
+      pack_title: 'Emrat e shkronjave nga quranlesenlernen.de', pack_info: 'Faqja i lejon shkarkimet vetëm për përdorim privat. Prandaj tingujt ruhen vetëm në këtë pajisje.', pack_load: 'Shkarko emrat e shkronjave në këtë pajisje', pack_again: 'Shkarko përsëri', pack_loading: 'Duke shkarkuar {n} / {m} …', pack_done: '{n} emra shkronjash u ruajtën në këtë pajisje.', pack_fail: 'Shkarkimi nuk funksionoi. Kontrollo internetin.', pack_credit: 'Emrat e shkronjave: quranlesenlernen.de (Ferhat Fidan), vetëm për përdorim privat.',
       q_name: 'Emri i shkronjës', q_name_s: 'Prek për ta dëgjuar emrin.',
       q_short: 'Me tri zanoret', q_short_s: 'Fet-ha (e), kesra (i), damme (u).',
       q_tanwin: 'Tenvini', q_tanwin_s: 'Dy shenja: lexohet me «n» në fund.',
@@ -325,6 +327,8 @@
       teacher: 'Këshillë nga libri: shqiptimin mësoje edhe te dikush që e njeh mirë.'
     },
     de: {
+      k_title: 'Kurs Schritt für Schritt', k_home: 'Der ganze Kurs von quranlesenlernen.de: Buchstaben, Zeichen, Lesen, mit Ton und Übungen.', k_sub: 'Die Lektionen der Reihe nach durcharbeiten. Jeden Ton kannst du anhören, auch Silbe für Silbe.', k_de_only: 'Die Texte dieses Kurses gibt es nur auf Deutsch. Töne und Bilder gelten für alle Sprachen.', k_src: 'Quelle: quranlesenlernen.de (Ferhat Fidan). Nur für den privaten Gebrauch, nur auf diesem Gerät gespeichert.', k_chapter: 'Kapitel', k_off: 'Bilder und Töne für offline speichern (ca. 13 MB)', k_off_part: '{n} von {m} gespeichert. Mit Internet nochmals versuchen.', k_update: 'Kurs neu laden', k_play: 'Anhören', k_single: 'Einzeln:', k_single_all: 'Einzeln nacheinander', k_write: 'Schreiben üben', k_solution: 'Lösung zeigen', k_quiz: 'Hörübung', k_quiz_s: 'Hör zu und tippe das richtige Bild an.', k_quiz_start: 'Übung starten', k_q: 'Frage {n} von {m}', k_right: 'Richtig!', k_wrong: 'Leider falsch. Das richtige Bild ist markiert.', k_next: 'Weiter', k_score: '{n} von {m} richtig', k_again: 'Nochmals',
+      pack_title: 'Buchstabennamen von quranlesenlernen.de', pack_info: 'Die Seite erlaubt Downloads nur für den privaten Gebrauch. Darum werden die Töne nur auf diesem Gerät gespeichert.', pack_load: 'Buchstabennamen auf dieses Gerät laden', pack_again: 'Erneut laden', pack_loading: 'Lade {n} / {m} …', pack_done: '{n} Buchstabennamen auf diesem Gerät gespeichert.', pack_fail: 'Das Laden hat nicht geklappt. Bitte Internet prüfen.', pack_credit: 'Buchstabennamen: quranlesenlernen.de (Ferhat Fidan), nur für den privaten Gebrauch.',
       q_name: 'Name des Buchstabens', q_name_s: 'Antippen, um den Namen zu hören.',
       q_short: 'Mit den drei Vokalen', q_short_s: 'Fatḥa (a), Kasra (i), Ḍamma (u).',
       q_tanwin: 'Tanwīn', q_tanwin_s: 'Doppelte Zeichen: am Ende wird ein «n» gesprochen.',
@@ -385,6 +389,8 @@
       teacher: 'Tipp aus dem Buch: die Aussprache zusätzlich bei jemandem üben, der sie gut beherrscht.'
     },
     en: {
+      k_title: 'Step-by-step course', k_home: 'The full course from quranlesenlernen.de: letters, signs, reading, with audio and exercises.', k_sub: 'Work through the lessons in order. You can listen to every sound, even syllable by syllable.', k_de_only: 'The texts of this course exist in German only. Sounds and pictures work for every language.', k_src: 'Source: quranlesenlernen.de (Ferhat Fidan). Private use only, stored on this device only.', k_chapter: 'Chapter', k_off: 'Save pictures and sounds for offline use (about 13 MB)', k_off_part: '{n} of {m} saved. Try again with internet.', k_update: 'Reload course', k_play: 'Listen', k_single: 'One by one:', k_single_all: 'Each in turn', k_write: 'Practise writing', k_solution: 'Show solution', k_quiz: 'Listening exercise', k_quiz_s: 'Listen and tap the right picture.', k_quiz_start: 'Start exercise', k_q: 'Question {n} of {m}', k_right: 'Correct!', k_wrong: 'Not quite. The right picture is marked.', k_next: 'Next', k_score: '{n} of {m} correct', k_again: 'Again',
+      pack_title: 'Letter names from quranlesenlernen.de', pack_info: 'The site allows downloads for private use only. So the sounds are stored on this device only.', pack_load: 'Load letter names onto this device', pack_again: 'Load again', pack_loading: 'Loading {n} / {m} …', pack_done: '{n} letter names saved on this device.', pack_fail: 'Loading did not work. Please check the internet connection.', pack_credit: 'Letter names: quranlesenlernen.de (Ferhat Fidan), for private use only.',
       q_name: 'Name of the letter', q_name_s: 'Tap to hear the name.',
       q_short: 'With the three vowels', q_short_s: 'Fatḥa (a), kasra (i), ḍamma (u).',
       q_tanwin: 'Tanwīn', q_tanwin_s: 'Double marks: an «n» is spoken at the end.',
@@ -445,6 +451,8 @@
       teacher: 'Tip from the book: also practise the pronunciation with someone who masters it.'
     },
     ar: {
+      k_title: 'الدورة خطوة بخطوة', k_home: 'الدورة كاملة من quranlesenlernen.de: الحروف والحركات والقراءة مع الصوت والتمارين.', k_sub: 'اعمل على الدروس بالترتيب. يمكنك سماع كل صوت، حتى مقطعًا مقطعًا.', k_de_only: 'نصوص هذه الدورة بالألمانية فقط. الأصوات والصور صالحة لكل اللغات.', k_src: 'المصدر: quranlesenlernen.de (فرحات فيدان). للاستخدام الخاص فقط، ومحفوظ على هذا الجهاز فقط.', k_chapter: 'الفصل', k_off: 'احفظ الصور والأصوات للاستخدام دون إنترنت (نحو 13 م.ب)', k_off_part: 'حُفظ {n} من {m}. حاول مرة أخرى مع الإنترنت.', k_update: 'أعد تحميل الدورة', k_play: 'استمع', k_single: 'مقطعًا مقطعًا:', k_single_all: 'واحدًا بعد واحد', k_write: 'تمرّن على الكتابة', k_solution: 'أظهر الحل', k_quiz: 'تمرين استماع', k_quiz_s: 'استمع ثم اختر الصورة الصحيحة.', k_quiz_start: 'ابدأ التمرين', k_q: 'السؤال {n} من {m}', k_right: 'صحيح!', k_wrong: 'ليس صحيحًا. الصورة الصحيحة معلَّمة.', k_next: 'التالي', k_score: '{n} من {m} صحيح', k_again: 'مرة أخرى',
+      pack_title: 'أسماء الحروف من quranlesenlernen.de', pack_info: 'يسمح الموقع بالتنزيل للاستخدام الخاص فقط، لذلك تُحفظ الأصوات على هذا الجهاز فقط.', pack_load: 'نزّل أسماء الحروف على هذا الجهاز', pack_again: 'نزّل من جديد', pack_loading: 'جارٍ التنزيل {n} / {m} …', pack_done: 'حُفظ {n} من أسماء الحروف على هذا الجهاز.', pack_fail: 'لم ينجح التنزيل. تحقق من الإنترنت.', pack_credit: 'أسماء الحروف: quranlesenlernen.de (فرحات فيدان)، للاستخدام الخاص فقط.',
       q_name: 'اسم الحرف', q_name_s: 'اضغط لسماع الاسم.',
       q_short: 'بالحركات الثلاث', q_short_s: 'الفتحة والكسرة والضمة.',
       q_tanwin: 'التنوين', q_tanwin_s: 'علامتان: يُنطق نون في الآخر.',
@@ -631,7 +639,7 @@
 
   // Wiedergabe-Elemente: {w} = Einzelwort (Wort-Audio), {seg:{s,v,p1,p2}} = Abschnitt aus der Rezitation
   async function playItem(it, run) {
-    if (it.url) return playOnce(it.url, null, null, run);
+    if (it.url) return playOnce(it.url, it.from != null ? it.from : null, it.to != null ? it.to : null, run);
     if (it.w) return playOnce(WBW[0] + it.w.a, null, null, run, WBW[1] + it.w.a);
     const { s, v, p1, p2, rec } = it.seg;
     const tl = await timeline(rec || 12, s);
@@ -927,6 +935,7 @@
     ctx.view.innerHTML = `<div class="lernen">
       <p class="lernen-sub">${E(T('sub'))}</p>
       ${last ? `<a class="lernen-big lernen-cont" href="${E(last.hash)}">${IC_PLAY} ${E(T('continue'))}<small dir="auto">${E(last.label || '')}</small></a>` : ''}
+      <a class="lernen-level lernen-kursbtn" href="#lernen-kurs"><span class="lernen-lvnum">${IC_PLAY}</span><span class="lernen-lvmain"><b>${E(T('k_title'))}</b><small>${E(T('k_home'))}</small></span><span class="lernen-chev">›</span></a>
       <div class="lernen-levels">${[1, 2, 3, 4, 5, 6].map(lv => {
         const [d, m] = levelStats(lv);
         return `<a class="lernen-level" href="#lernen-stufe-${lv}">
@@ -1413,10 +1422,10 @@
   const recKey = t => String(t).normalize('NFC');
   let dbP = null;
   function db() {
-    if (!dbP) dbP = new Promise((res, rej) => { const r = indexedDB.open('sakina-lernen', 1); r.onupgradeneeded = () => r.result.createObjectStore('rec'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }).catch(e => { dbP = null; throw e; });
+    if (!dbP) dbP = new Promise((res, rej) => { const r = indexedDB.open('sakina-lernen', 2); r.onupgradeneeded = () => { const d = r.result; ['rec', 'qll'].forEach(n => { if (!d.objectStoreNames.contains(n)) d.createObjectStore(n); }); }; r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }).catch(e => { dbP = null; throw e; });
     return dbP;
   }
-  async function idb(mode, fn) { const d = await db(); return new Promise((res, rej) => { const tx = d.transaction('rec', mode); const st = tx.objectStore('rec'); const r = fn(st); tx.oncomplete = () => res(r && r.result); tx.onerror = () => rej(tx.error); }); }
+  async function idb(mode, fn, store = 'rec') { const d = await db(); return new Promise((res, rej) => { const tx = d.transaction(store, mode); const st = tx.objectStore(store); const r = fn(st); tx.oncomplete = () => res(r && r.result); tx.onerror = () => rej(tx.error); }); }
   const recGet = k => idb('readonly', s => s.get(recKey(k))).catch(() => null);
   const recPut = (k, blob) => idb('readwrite', s => s.put(blob, recKey(k)));
   const recDel = k => idb('readwrite', s => s.delete(recKey(k)));
@@ -1431,6 +1440,21 @@
     return f ? `modules/${ID}/audio/${f}` : null;
   }
   const recMode = () => !!st('recMode', false);
+  // Töne von quranlesenlernen.de (Ferhat Fidan): laut Impressum Downloads und Kopien nur für privaten, nicht kommerziellen Gebrauch.
+  // Darum keine Dateien im Repo: das Gerät lädt sie auf Knopfdruck selbst und speichert sie nur lokal (wie eine eigene Aufnahme).
+  const QLL = { base: 'https://quranlesenlernen.de/media/', site: 'quranlesenlernen.de', author: 'Ferhat Fidan',
+    names: { 'ا': 'alif', 'ب': 'ba', 'ت': 'ta', 'ث': 'thaa', 'ج': 'jim', 'ح': 'ha', 'خ': 'kha', 'د': 'dal', 'ذ': 'dhal', 'ر': 'ra', 'ز': 'za', 'س': 'sin', 'ش': 'shin', 'ص': 'sad',
+      'ض': 'dad', 'ط': 'taa', 'ظ': 'dhaa', 'ع': 'ayin', 'غ': 'ghayin', 'ف': 'fa', 'ق': 'qaf', 'ك': 'kaf', 'ل': 'lam', 'م': 'mim', 'ن': 'nun', 'ه': 'he', 'و': 'waw', 'ي': 'ya' } };
+  async function loadQLL(msg) {
+    let n = 0; const all = Object.entries(QLL.names);
+    for (const [c, f] of all) {
+      msg.textContent = T('pack_loading').replace('{n}', n).replace('{m}', all.length);
+      try { const r = await fetch(QLL.base + '2020_03_' + f + '.mp3'); if (!r.ok) continue; await recPut(AR_NAME[c], await r.blob()); n++; } catch {}
+    }
+    if (n) sv('packs', Object.assign(st('packs', {}), { qll: Date.now() }));
+    return n;
+  }
+
 
   // Aufnahme starten/stoppen (MediaRecorder, iPhone: audio/mp4)
   let REC = null;
@@ -1471,7 +1495,7 @@
       ${secs.map(s => `<section class="lernen-qsec" data-sec="${s.id}"><h3>${E(T('q_' + s.id))}</h3><p class="lernen-qhint">${E(T('q_' + s.id + '_s'))}</p>
         <div class="lernen-qgrid${s.tiles.length === 1 ? ' one' : ''}" dir="rtl">${s.tiles.map(t => tileHTML(t, tiles.indexOf(t))).join('')}</div></section>`).join('')}
       <div class="lernen-ex"></div>
-      <p class="lernen-qnote">${E(T('q_audio_note'))}</p>
+      <p class="lernen-qnote">${E(T('q_audio_note'))}${st('packs', {}).qll ? ' ' + E(T('pack_credit')) : ''}</p>
       ${extra.map(k => bookHTML(k)).join('')}
       ${controlsHTML(true)}
       <p>${offlineBtn()}</p>
@@ -1481,10 +1505,10 @@
     // Tonquelle je Kachel bestimmen
     const src = tiles.map(() => null);
     const refresh = async i => {
-      const t = tiles[i], u = await tileUrl(t.t), box = els(i); if (!box) return;
-      src[i] = u ? { url: u } : (t.word ? { w: t.word } : null);
-      box.classList.toggle('own', !!u); box.classList.toggle('mute', !src[i]);
-      box.querySelector('.lernen-qsrc').textContent = !u && t.word ? t.word.t : '';
+      const t = tiles[i], u = await tileUrl(t.t), q = u ? null : await qllTile(t.t), box = els(i); if (!box) return;
+      src[i] = u ? { url: u } : q ? q : (t.word ? { w: t.word } : null);
+      box.classList.toggle('own', !!(u || q)); box.classList.toggle('mute', !src[i]);
+      box.querySelector('.lernen-qsrc').textContent = !u && !q && t.word ? t.word.t : '';
       const d = box.querySelector('[data-qd]'); if (d) d.hidden = !(await recGet(t.t));
       const r = box.querySelector('[data-qr]'); if (r && !REC) r.textContent = T(d && !d.hidden ? 'rec_again' : 'rec_start');
     };
@@ -1499,7 +1523,7 @@
       v.querySelector('[data-off]').onclick = async e => saveOffline(e.currentTarget, await itemUrls(tiles.filter(t => t.word).map(t => ({ w: t.word }))));
     });
     const mark = el => { v.querySelectorAll('.lernen-qt.on').forEach(b => b.classList.remove('on')); if (el) { el.classList.add('on'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } };
-    const item = i => src[i] && (src[i].url ? { url: src[i].url } : { w: src[i].w });
+    const item = i => src[i] && (src[i].url ? src[i] : { w: src[i].w });
     v.querySelectorAll('[data-qp]').forEach(b => b.onclick = () => { const i = +b.dataset.qp, it = item(i); if (it) runSeq([it], k => mark(k < 0 ? null : els(i))); });
     bindControls(v, allBtn => {
       if (allBtn.classList.contains('on')) { stopAudio(); return; }
@@ -1526,10 +1550,13 @@
       <span class="lernen-progress"><i style="width:${Math.round((all.length - missing.length) / all.length * 100)}%"></i></span>
       <div class="lernen-recact"><button class="lernen-btn" data-exp>${E(T('rec_export'))}</button>
         <label class="lernen-btn">${E(T('rec_import'))}<input type="file" accept="application/json,.json" data-imp hidden></label></div>
+      <h3>${E(T('pack_title'))}</h3><p class="lernen-khsmall">${E(T('pack_info'))}</p>
+      <button class="lernen-btn" data-pack>${E(T(st('packs', {}).qll ? 'pack_again' : 'pack_load'))}</button>
       <p class="lernen-khsmall" data-msg></p>
       <h3>${E(T('rec_missing'))}</h3>
       <div class="lernen-list">${LETTERS.map((l, li) => { const n = missing.filter(x => x.l === l).length; return `<a class="lernen-row${n ? '' : ' done'}" href="#lernen-l-L${li}"><span class="lernen-check" lang="ar">${n ? l.c : IC_CHECK}</span><b>${E(letterName(l))}</b><small>${n ? E(T('rec_left').replace('{n}', n)) : ''}</small><span class="lernen-chev">›</span></a>`; }).join('')}</div></div>`;
     const msg = v.querySelector('[data-msg]');
+    v.querySelector('[data-pack]').onclick = async e => { e.currentTarget.disabled = true; const n = await loadQLL(msg); msg.textContent = n ? T('pack_done').replace('{n}', n) : T('pack_fail'); setTimeout(() => viewRec(ctx), 1500); };
     v.querySelector('[data-rm]').onchange = e => sv('recMode', e.target.checked);
     v.querySelector('[data-exp]').onclick = async () => {
       const keys = await recKeys(), out = {};
@@ -1547,6 +1574,275 @@
       } catch { msg.textContent = T('rec_bad'); }
     };
   }
+  // ---------- Kurs von quranlesenlernen.de (Ferhat Fidan) ----------
+  // Der Nutzer hat die Erlaubnis des Betreibers für den privaten Gebrauch. Darum steht KEIN Kursinhalt im Repo:
+  // Das Gerät lädt den Kurs (Texte, Bilder, Töne) selbst von quranlesenlernen.de und speichert ihn nur lokal.
+  // Die Kursdaten stecken in der Webseite als JSON.parse('{"t":[…]}'); daraus lesen wir Kapitel, Lektionen und Karten.
+  const KURS = { site: 'https://quranlesenlernen.de', page: 'https://quranlesenlernen.de/kurs' };
+  // nur Vorschau (Artifact ohne Internetzugriff): Kopie im Vorschau-Ordner
+  if (window.PREVIEW_QLL) KURS.site = window.PREVIEW_QLL;
+  const qGet = k => idb('readonly', s => s.get(k), 'qll').catch(() => null);
+  const qPut = (k, v) => idb('readwrite', s => s.put(v, k), 'qll');
+
+  // JS-Zeichenkette in einfachen Anführungszeichen auflösen (ohne eval)
+  function jsUnquote(s) {
+    return s.replace(/\\(x[0-9a-fA-F]{2}|u[0-9a-fA-F]{4}|u\{[0-9a-fA-F]+\}|[\s\S])/g, (m, e) => {
+      if (e[0] === 'x' && e.length === 3) return String.fromCharCode(parseInt(e.slice(1), 16));
+      if (e[0] === 'u' && e[1] === '{') return String.fromCodePoint(parseInt(e.slice(2, -1), 16));
+      if (e[0] === 'u' && e.length === 5) return String.fromCharCode(parseInt(e.slice(1), 16));
+      return { n: '\n', t: '\t', r: '\r', b: '\b', f: '\f', v: '\v', 0: '\0' }[e] || e;
+    });
+  }
+  async function fetchCourse() {
+    if (window.PREVIEW_QLL) { const c = { t: (await (await fetch(KURS.site + '/course.json')).json()).t, at: Date.now() }; await qPut('course', c).catch(() => {}); return c; }
+    const html = await (await fetch(KURS.page, { cache: 'no-store' })).text();
+    const m = html.match(/\/static\/js\/main\.[0-9a-f]+\.js/);
+    if (!m) throw new Error('kein Skript');
+    const js = await (await fetch(KURS.site + m[0])).text();
+    const a = js.indexOf("JSON.parse('{\"t\":[");
+    if (a < 0) throw new Error('keine Kursdaten');
+    const b = js.indexOf("}')", a);
+    const d = JSON.parse(jsUnquote(js.slice(a + 12, b + 1)));
+    if (!d || !Array.isArray(d.t) || !d.t.length) throw new Error('leer');
+    const c = { t: d.t, at: Date.now(), js: m[0] };
+    await qPut('course', c);
+    return c;
+  }
+  let courseMem = null;
+  async function getCourse(force) {
+    if (courseMem && !force) return courseMem;
+    if (!force) { const c = await qGet('course'); if (c) return (courseMem = c); }
+    return (courseMem = await fetchCourse());
+  }
+  const courseMedia = c => { const s = new Set(); const walk = o => { if (typeof o === 'string') { if (o.startsWith('/media/')) s.add(o); } else if (o && typeof o === 'object') for (const k in o) walk(o[k]); }; walk(c.t); return [...s]; };
+
+  // Medien: zuerst vom Gerät (offline gespeichert), sonst direkt von der Seite
+  const mBlobUrl = new Map();
+  async function mediaUrl(src) {
+    if (mBlobUrl.has(src)) return mBlobUrl.get(src);
+    const b = await qGet('m:' + src);
+    if (b) { const u = URL.createObjectURL(b); mBlobUrl.set(src, u); return u; }
+    return KURS.site + src;
+  }
+  async function mediaBuf(src) {
+    const b = await qGet('m:' + src);
+    if (b) return b.arrayBuffer();
+    const r = await fetch(KURS.site + src); if (!r.ok) throw new Error(r.status);
+    return r.arrayBuffer();
+  }
+
+  // ---------- Silben automatisch trennen ----------
+  // Die Aufnahme wird auf dem Gerät analysiert: Wo es still ist, endet eine Silbe. Ergebnis = Start/Ende in ms.
+  let AC = null;
+  const decode = buf => new Promise((res, rej) => {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const p = AC.decodeAudioData(buf, res, rej); if (p && p.then) p.then(res, rej);
+  });
+  function findSegments(ab) {
+    const d = ab.getChannelData(0), sr = ab.sampleRate, win = Math.round(sr * 0.01), n = Math.floor(d.length / win), rms = new Float32Array(n);
+    let peak = 0;
+    for (let i = 0; i < n; i++) { let s = 0; for (let j = i * win, e = j + win; j < e; j++) s += d[j] * d[j]; rms[i] = Math.sqrt(s / win); if (rms[i] > peak) peak = rms[i]; }
+    if (!peak) return [];
+    const thr = Math.max(peak * 0.05, 0.003); // etwa 26 dB unter dem lautesten Teil
+    let runs = [], st0 = -1;
+    for (let i = 0; i <= n; i++) { const on = i < n && rms[i] > thr; if (on && st0 < 0) st0 = i; if (!on && st0 >= 0) { runs.push([st0, i]); st0 = -1; } }
+    const merged = [];
+    for (const r of runs) { const p = merged[merged.length - 1]; if (p && r[0] - p[1] < 15) p[1] = r[1]; else merged.push(r.slice()); } // Pausen unter 150 ms gehören zur Silbe
+    const segs = merged.filter(r => r[1] - r[0] >= 7);
+    const total = n * 10;
+    return segs.map((r, i) => {
+      const prevEnd = i ? segs[i - 1][1] * 10 : 0, nextStart = i < segs.length - 1 ? segs[i + 1][0] * 10 : total;
+      return [Math.max(prevEnd + (r[0] * 10 - prevEnd) / 2, r[0] * 10 - 60), Math.min(r[1] * 10 + 90, r[1] * 10 + (nextStart - r[1] * 10) / 2)].map(Math.round);
+    });
+  }
+  const segMem = new Map();
+  function segmentsOf(src) {
+    if (!segMem.has(src)) segMem.set(src, (async () => {
+      const k = 'seg2:' + src, c = await qGet(k); if (c) return c;
+      const segs = findSegments(await decode(await mediaBuf(src)));
+      await qPut(k, segs).catch(() => {});
+      return segs;
+    })().catch(e => { segMem.delete(src); throw e; }));
+    return segMem.get(src);
+  }
+
+  // Übungsaufnahmen mit bekannten Silben (aus den Bildern des Kurses abgelesen): Datei → Silben in Reihenfolge der Aufnahme
+  const SYL = (() => {
+    const m = {};
+    [['2020_04_k2-a1-1', 'ب'], ['2020_04_k2-a2', 'ت'], ['2020_04_k2-a3', 'و'], ['2020_04_k2-a4', 'ر'], ['2020_04_k2-a5', 'ع'],
+      ['2020_04_k2-a6', 'ظ'], ['2020_04_k2-a7', 'ق'], ['2020_04_k2-a8', 'ص'], ['2020_04_k2-a9', 'ن']]
+      .forEach(([f, c]) => { m['/media/' + f + '.mp3'] = [c + FA, c + KA, c + DA]; });
+    [['2020_04_k2-a19', 'ه', 0], ['2020_04_k2-a20', 'ر', 0], ['2020_04_k2-a21', 'ج', 0], ['2026_12_k2l3a', 'م', 0],
+      ['2020_04_k2-a22', 'و', 1], ['2020_04_k2-a23', 'ل', 1], ['2020_04_k2-a24', 'ش', 1], ['2026_12_k2l3b', 'ف', 1],
+      ['2020_04_k2-a25', 'ح', 2], ['2020_04_k2-a26', 'د', 2], ['2020_04_k2-a27', 'ر', 2], ['2026_12_k2l3c', 'ن', 2]]
+      .forEach(([f, c, v]) => { m['/media/' + f + '.mp3'] = [[c + FA + 'ا', c + KA + 'ي', c + DA + 'و'][v]]; });
+    return m;
+  })();
+  // Kachel-Text → {src, i, n}: welche Silbe welcher Aufnahme
+  const SYL_TILE = (() => { const m = {}; for (const [src, list] of Object.entries(SYL)) list.forEach((t, i) => { m[recKey(t)] = { src, i, n: list.length }; }); return m; })();
+  async function qllTile(t) {
+    const x = SYL_TILE[recKey(t)]; if (!x) return null;
+    try {
+      const url = await mediaUrl(x.src);
+      if (x.n === 1) return { url };
+      const segs = await segmentsOf(x.src);
+      if (segs.length !== x.n) return null;
+      return { url, from: segs[x.i][0], to: segs[x.i][1] };
+    } catch { return null; }
+  }
+
+  // ---------- Ansichten ----------
+  const kDoneId = l => 'k:' + l.slug;
+  const kAll = c => c.t.flatMap((ch, ci) => ch.lessons.map((l, li) => ({ ch, l, ci, li })));
+  const kNote = () => L() === 'de' ? '' : `<p class="lernen-kde">${E(T('k_de_only'))}</p>`;
+  const kCredit = () => `<p class="lernen-src">${E(T('k_src'))}</p>`;
+
+  async function viewKurs(ctx, args) {
+    C = ctx; stopAudio();
+    const v = ctx.view;
+    ctx.setHeader(T('k_title'), args && args.length ? 'lernen-kurs' : 'lernen');
+    v.innerHTML = `<div class="lernen">${loadingHTML()}</div>`;
+    let c;
+    try { c = await getCourse(); }
+    catch { v.innerHTML = `<div class="lernen">${failedHTML()}${kCredit()}</div>`; v.querySelector('[data-retry]').onclick = () => viewKurs(ctx, args); return; }
+    if (args && args.length >= 2) return viewKursLesson(ctx, c, +args[0], +args[1]);
+    const all = kAll(c), done = all.filter(x => isDone(kDoneId(x.l))).length;
+    const next = all.find(x => !isDone(kDoneId(x.l)));
+    v.innerHTML = `<div class="lernen"><p class="lernen-sub">${E(T('k_sub'))}</p>${kNote()}
+      <span class="lernen-progress"><i style="width:${Math.round(done / all.length * 100)}%"></i></span>
+      <p class="lernen-khsmall">${E(T('done_n').replace('{n}', done).replace('{m}', all.length))}</p>
+      ${next ? `<a class="lernen-big lernen-cont" href="#lernen-kurs-${next.ci}-${next.li}">${IC_PLAY} ${E(T('continue'))}<small dir="auto">${E(next.l.title)}</small></a>` : ''}
+      ${c.t.map((ch, ci) => `<section class="lernen-kch"><h3 dir="auto">${E(T('k_chapter'))} ${E(ch.number)}: ${E(ch.title)}</h3>
+        ${ch.intro ? `<p class="lernen-khsmall" dir="auto">${E(ch.intro)}</p>` : ''}
+        <div class="lernen-list">${ch.lessons.map((l, li) => { const d = isDone(kDoneId(l)); return `<a class="lernen-row${d ? ' done' : ''}" href="#lernen-kurs-${ci}-${li}"><span class="lernen-check">${d ? IC_CHECK : li + 1}</span><b dir="auto">${E(l.title)}</b><span class="lernen-chev">›</span></a>`; }).join('')}</div></section>`).join('')}
+      <div class="lernen-recact"><button class="lernen-btn" data-koff>${E(T('k_off'))}</button><button class="lernen-btn ghost" data-kupd>${E(T('k_update'))}</button></div>
+      <p class="lernen-khsmall" data-kmsg></p>
+      ${kCredit()}</div>`;
+    const msg = v.querySelector('[data-kmsg]');
+    v.querySelector('[data-kupd]').onclick = async e => { e.currentTarget.disabled = true; try { await getCourse(true); viewKurs(ctx, []); } catch { msg.textContent = T('failed'); } };
+    v.querySelector('[data-koff]').onclick = async e => {
+      const b = e.currentTarget; b.disabled = true; const list = courseMedia(c); let n = 0, ok = 0;
+      for (const src of list) {
+        msg.textContent = `${T('saving')} ${++n}/${list.length}`;
+        if (await qGet('m:' + src)) { ok++; continue; }
+        try { const r = await fetch(KURS.site + src); if (r.ok) { await qPut('m:' + src, await r.blob()); ok++; } } catch {}
+      }
+      msg.textContent = ok === list.length ? T('offline_ok') : T('k_off_part').replace('{n}', ok).replace('{m}', list.length);
+      b.disabled = false;
+    };
+  }
+
+  function kCardHTML(n, i) {
+    const imgs = n.images || [], audio = n.audio, write = n.write || [];
+    const syl = audio && SYL[audio];
+    return `<div class="lernen-kcard${audio ? ' au' : ''}" data-kc="${i}">
+      ${n.title ? `<h4 dir="auto">${E(n.title)}</h4>` : ''}
+      ${imgs.length ? `<div class="lernen-kimgs${imgs.length > 1 ? ' many' : ''}">${imgs.map(im => `<figure><img data-ksrc="${E(im.src)}" alt="" loading="lazy">${im.caption ? `<figcaption dir="auto">${E(im.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : ''}
+      ${audio ? `<div class="lernen-kplay"><button class="lernen-btn" data-kp="${i}">${IC_PLAY} ${E(T('k_play'))}</button>
+        <div class="lernen-ksegs" dir="rtl" data-ks="${i}"${syl ? ` data-syl="${E(JSON.stringify(syl))}"` : ''}></div></div>` : ''}
+      ${(n.text || []).map(t => String(t).split(' | ').map(p => `<p dir="auto">${E(p)}</p>`).join('')).join('')}
+      ${n.note ? `<p class="lernen-knote" dir="auto">${E(n.note)}</p>` : ''}
+      ${write.length ? `<div class="lernen-kwrite"><small>${E(T('k_write'))}</small><div dir="rtl">${write.map(w => `<span lang="ar">${E(w)}</span>`).join('')}</div>
+        ${write.length > 1 ? `<button class="lernen-btn sm ghost" data-ksol>${E(T('k_solution'))}</button><span class="lernen-ksol" lang="ar" dir="rtl" hidden>${E(write.join(''))}</span>` : ''}</div>` : ''}
+    </div>`;
+  }
+
+  async function viewKursLesson(ctx, c, ci, li) {
+    const v = ctx.view, ch = c.t[ci], l = ch && ch.lessons[li];
+    if (!l) { ctx.go('lernen-kurs'); return; }
+    ctx.setHeader(`${T('k_chapter')} ${ch.number}`, 'lernen-kurs');
+    remember(`#lernen-kurs-${ci}-${li}`, l.title);
+    const all = kAll(c), pos = all.findIndex(x => x.l === l), nx = all[pos + 1], pv = all[pos - 1];
+    const cards = [];
+    const body = l.nodes.map(n => {
+      if (n.type === 'p') return String(n.text || '').split(' | ').map(t => `<p class="lernen-kp" dir="auto">${E(t)}</p>`).join('');
+      if (n.type === 'h') return `<h3 dir="auto">${E(n.text)}</h3>`;
+      if (n.type === 'list') return `<ul class="lernen-kul" dir="auto">${(n.items || []).map(x => `<li>${E(x)}</li>`).join('')}</ul>`;
+      if (n.type === 'img') return `<figure class="lernen-kfig"><img data-ksrc="${E(n.src)}" alt="" loading="lazy">${n.caption ? `<figcaption dir="auto">${E(n.caption)}</figcaption>` : ''}</figure>`;
+      if (n.type === 'card') { cards.push(n); return kCardHTML(n, cards.length - 1); }
+      return '';
+    }).join('');
+    const quizCards = cards.filter(n => n.audio && (n.images || []).length);
+    const id = kDoneId(l), dn = isDone(id);
+    v.innerHTML = `<div class="lernen lernen-kurs">
+      <h2 class="lernen-ktitle" dir="auto">${E(l.title)}</h2>${kNote()}
+      ${cards.some(n => n.audio) ? controlsHTML(true) : ''}
+      ${body}
+      ${quizCards.length >= 2 ? `<section class="lernen-kquiz"><h3>${E(T('k_quiz'))}</h3><p class="lernen-khsmall">${E(T('k_quiz_s'))}</p><div data-quiz><button class="lernen-btn" data-qstart>${E(T('k_quiz_start'))}</button></div></section>` : ''}
+      <div class="lernen-foot">
+        <button class="lernen-big lernen-done${dn ? ' on' : ''}" data-done="${E(id)}">${dn ? IC_CHECK : ''}${E(T(dn ? 'is_done' : 'mark_done'))}</button>
+        ${nx ? `<a class="lernen-big lernen-next" href="#lernen-kurs-${nx.ci}-${nx.li}">${E(T('next'))} ›</a>` : `<a class="lernen-big lernen-next" href="#lernen-kurs">${E(T('k_title'))} ›</a>`}
+      </div>
+      ${pv ? `<p class="lernen-links"><a href="#lernen-kurs-${pv.ci}-${pv.li}">‹ ${E(pv.l.title)}</a></p>` : ''}
+      ${kCredit()}</div>`;
+    bindDone(v);
+    // Bilder (vom Gerät, falls gespeichert)
+    v.querySelectorAll('img[data-ksrc]').forEach(async im => { im.src = await mediaUrl(im.dataset.ksrc); });
+    v.querySelectorAll('[data-ksol]').forEach(b => b.onclick = () => { const s = b.nextElementSibling; s.hidden = !s.hidden; });
+    const cardEl = i => v.querySelector(`[data-kc="${i}"]`);
+    const mark = el => { v.querySelectorAll('.lernen-kcard.on, .lernen-kseg.on').forEach(b => b.classList.remove('on')); if (el) { el.classList.add('on'); el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } };
+    const urlOf = async i => ({ url: await mediaUrl(cards[i].audio) });
+    v.querySelectorAll('[data-kp]').forEach(b => b.onclick = async () => { const i = +b.dataset.kp; runSeq([await urlOf(i)], k => mark(k < 0 ? null : cardEl(i))); });
+    // einzelne Silben: Tasten unter jeder Karte, sobald die Aufnahme getrennt ist
+    v.querySelectorAll('[data-ks]').forEach(async box => {
+      const i = +box.dataset.ks, src = cards[i].audio;
+      let segs; try { segs = await segmentsOf(src); } catch { return; }
+      if (segs.length < 2 || segs.length > 12) return;
+      let syl = null; try { syl = box.dataset.syl ? JSON.parse(box.dataset.syl) : null; } catch {}
+      if (syl && syl.length !== segs.length) syl = null;
+      const url = await mediaUrl(src);
+      box.innerHTML = `<small dir="auto">${E(T('k_single'))}</small>` + segs.map((s, k) => `<button class="lernen-kseg" data-k="${k}">${syl ? `<span lang="ar">${E(syl[k])}</span>` : k + 1}</button>`).join('') +
+        `<button class="lernen-btn sm ghost" data-kall>${E(T('k_single_all'))}</button>`;
+      const btn = k => box.querySelector(`.lernen-kseg[data-k="${k}"]`);
+      const items = segs.map(s => ({ url, from: s[0], to: s[1] }));
+      box.querySelectorAll('.lernen-kseg').forEach(b => b.onclick = () => { const k = +b.dataset.k; runSeq([items[k]], j => mark(j < 0 ? null : btn(k))); });
+      box.querySelector('[data-kall]').onclick = () => runSeq(items, j => mark(j < 0 ? null : btn(j)));
+    });
+    bindControls(v, async allBtn => {
+      if (allBtn.classList.contains('on')) { stopAudio(); return; }
+      const seq = cards.map((n, i) => i).filter(i => cards[i].audio);
+      if (!seq.length) return;
+      const items = await Promise.all(seq.map(urlOf));
+      label(allBtn, true);
+      runSeq(items, k => mark(k < 0 ? null : cardEl(seq[k])), { onStop: () => label(allBtn, false) });
+    });
+    const qz = v.querySelector('[data-quiz]');
+    if (qz) qz.querySelector('[data-qstart]').onclick = () => runQuiz(qz, quizCards, ch);
+  }
+
+  // Hörübung: Aufnahme hören, richtiges Bild antippen (falsche Antworten aus dem gleichen Kapitel)
+  const shuffle = a => { const t = a.slice(); for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
+  const answerImg = n => n.images[n.answer != null ? n.answer : 0].src;
+  function runQuiz(box, cards, ch) {
+    const pool = [...new Set(ch.lessons.flatMap(l => l.nodes).filter(n => n.type === 'card' && n.audio && (n.images || []).length).map(answerImg))];
+    const qs = shuffle(cards).slice(0, 8);
+    let qi = 0, right = 0;
+    const show = async () => {
+      if (qi >= qs.length) {
+        box.innerHTML = `<p class="lernen-khbig">${E(T('k_score').replace('{n}', right).replace('{m}', qs.length))}</p><button class="lernen-btn" data-qstart>${E(T('k_again'))}</button>`;
+        box.querySelector('[data-qstart]').onclick = () => runQuiz(box, cards, ch); return;
+      }
+      const n = qs[qi], ok = answerImg(n);
+      const opts = shuffle([ok, ...shuffle(pool.filter(s => s !== ok)).slice(0, 3)]);
+      box.innerHTML = `<p class="lernen-khsmall">${E(T('k_q').replace('{n}', qi + 1).replace('{m}', qs.length))}</p>
+        <button class="lernen-btn" data-qplay>${IC_PLAY} ${E(T('k_play'))}</button>
+        <div class="lernen-kopts">${opts.map((s, k) => `<button class="lernen-kopt" data-o="${k}"><img data-ksrc="${E(s)}" alt=""></button>`).join('')}</div>
+        <p class="lernen-kres" data-res></p>`;
+      box.querySelectorAll('img[data-ksrc]').forEach(async im => { im.src = await mediaUrl(im.dataset.ksrc); });
+      const play = async () => runSeq([{ url: await mediaUrl(n.audio) }], null, { single: true });
+      box.querySelector('[data-qplay]').onclick = play; play();
+      box.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+        if (box.querySelector('.lernen-kopt.ok')) return;
+        const good = opts[+b.dataset.o] === ok; if (good) right++;
+        box.querySelectorAll('[data-o]').forEach(x => { if (opts[+x.dataset.o] === ok) x.classList.add('ok'); });
+        if (!good) b.classList.add('bad');
+        const res = box.querySelector('[data-res]');
+        res.innerHTML = `${E(T(good ? 'k_right' : 'k_wrong'))} <button class="lernen-btn sm" data-qnext>${E(T('k_next'))} ›</button>`;
+        res.querySelector('[data-qnext]').onclick = () => { qi++; show(); };
+      });
+    };
+    show();
+  }
 
   // ---------- Registrierung ----------
   const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"/><path d="M8 8h6M8 12h4"/><path d="M18 19h2"/></svg>';
@@ -1561,6 +1857,7 @@
       'lernen-aya': (ctx, a) => viewRead(ctx, a, 'aya'),
       'lernen-fluss': (ctx, a) => viewFlow(ctx, a),
       'lernen-aufnahmen': ctx => viewRec(ctx),
+      'lernen-kurs': (ctx, a) => viewKurs(ctx, a),
       'lernen-quellen': ctx => viewSources(ctx)
     },
     menu: [{ route: 'lernen', icon: ICON, label: 'lernen_title' }],
