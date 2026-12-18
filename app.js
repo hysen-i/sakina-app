@@ -50,7 +50,8 @@ const CITIES = [
 // ---------- Zustand ----------
 const store = {
   get(k, d) { try { const v = localStorage.getItem('sakina.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem('sakina.' + k, JSON.stringify(v)); } catch {} }
+  // Speicherfehler (voll, privater Modus) nicht verschlucken: einmal pro Sitzung melden
+  set(k, v) { try { localStorage.setItem('sakina.' + k, JSON.stringify(v)); return true; } catch (e) { console.error(e); if (!store.warned) { store.warned = true; setTimeout(() => { try { alertNote(t('storage_error')); } catch {} }); } return false; } }
 };
 const browserLang = (navigator.language || 'de').slice(0, 2);
 const clampRate = r => Math.min(2, Math.max(0.5, Math.round((+r || 1) * 10) / 10));
@@ -95,7 +96,12 @@ const t = k => { const L = I18N[S.lang] || I18N.de; return k in L ? L[k] : (k in
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const stripTags = s => String(s ?? '').replace(/<sup[^>]*>.*?<\/sup>/g, '').replace(/<[^>]+>/g, '');
 const $ = id => document.getElementById(id);
-const view = $('view');
+// #view bleibt fest (Klick-Delegation). Jede Route zeichnet in ein eigenes, neues Kind-Element (VIEW-Seite):
+// Verspätete Antworten einer verlassenen Route schreiben so nur noch in ein abgehängtes Element.
+const viewRoot = $('view');
+let view = viewRoot;
+let GEN = 0, ROUTE_AC = null, DISPOSE = [];
+const live = g => g === GEN;
 const arNum = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 
 // ---------- Netzwerk mit kleinem Cache ----------
@@ -143,16 +149,23 @@ function mergeI18n(src) {
 }
 const modById = id => MODS.find(m => m.id === id);
 const allWidgets = () => MODS.flatMap(m => (m.widgets || []).map(w => ({ ...w, module: m.id })));
-function makeCtx(mod) {
+function makeCtx(mod, gen) {
   const pre = mod ? mod.id + '.' : '';
+  const mine = gen == null ? null : view; // Seite dieser Route (bleibt nach Wegnavigation abgehängt)
+  const act = () => gen == null || gen === GEN;
   return {
-    get view() { return view; },
+    get view() { return mine || view; },
+    // Lebenszyklus (siehe SCHNITTSTELLE.md): isActive() nach jedem await prüfen; signal für fetch; onDispose für Aufräumen
+    isActive: act,
+    get signal() { return gen == null ? undefined : (act() ? ROUTE_AC.signal : AbortSignal.abort()); },
+    onDispose: fn => { if (act() && gen != null) DISPOSE.push(fn); else if (gen != null) { try { fn(); } catch {} } },
     get lang() { return S.lang; },
     get clang() { return clang(); },
     setClang,
     clangChips,
-    t, esc, setHeader, getJSON, openSheet, closeSheet,
-    go: h => { location.hash = String(h).replace(/^#/, ''); },
+    t, esc, getJSON, openSheet, closeSheet,
+    setHeader: (...a) => { if (act()) setHeader(...a); },
+    go: h => { if (act()) location.hash = String(h).replace(/^#/, ''); },
     store: { get: (k, d) => store.get(pre + k, d), set: (k, v) => store.set(pre + k, v) },
     playUrl: (u, title, sub) => playClip(u, title, sub),
     prayer: {
@@ -258,7 +271,8 @@ function setHeader(title, back) {
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
 }
 const loading = () => { view.innerHTML = `<p class="muted">${esc(t('loading'))}</p>`; };
-const failed = (retry) => {
+const failed = (retry, g) => {
+  if (g != null && !live(g)) return;
   view.innerHTML = `<p class="err">${esc(t('error'))}</p><button class="btn" id="retry">${esc(t('retry'))}</button>`;
   $('retry').onclick = retry;
 };
@@ -301,8 +315,10 @@ function surahRow(c, href = `#surah-${c.id}`, extra = '') {
 async function viewRead() {
   setHeader(t('tab_read'));
   loading();
+  const g = GEN;
   let list;
-  try { list = await chapters(); } catch { return failed(viewRead); }
+  try { list = await chapters(); } catch { return failed(viewRead, g); }
+  if (!live(g)) return;
   const lr = S.lastRead && byId(list, S.lastRead.s);
   view.innerHTML = `
     ${lr ? `<a class="hero cont" href="#surah-${lr.id}-${S.lastRead.v}">
@@ -335,8 +351,10 @@ let readerLoadMore = null, readerSurah = 0;
 async function viewSurah(n, focusVerse) {
   n = Math.min(114, Math.max(1, n | 0));
   loading();
+  const g = GEN;
   let ch;
-  try { ch = byId(await chapters(), n); if (!ch) throw 0; } catch { return failed(() => viewSurah(n, focusVerse)); }
+  try { ch = byId(await chapters(), n); if (!ch) throw 0; } catch { return failed(() => viewSurah(n, focusVerse), g); }
+  if (!live(g)) return;
   setHeader(`${n}. ${ch.name_simple}`, 'read');
   const transIds = S.transIds.length ? S.transIds : [27];
   const tn = trName(ch);
@@ -381,27 +399,33 @@ async function viewSurah(n, focusVerse) {
       const url = versesUrl(n, page);
       let data;
       try { data = await getJSON(url); } catch {
-        if ($('more')) { $('more').innerHTML = `<button class="btn ghost" id="mr">${esc(t('retry'))}</button>`; $('mr').onclick = () => loadPage(); }
-        return;
+        if (live(g) && $('more')) { $('more').innerHTML = `<button class="btn ghost" id="mr">${esc(t('retry'))}</button>`; $('mr').onclick = () => loadPage(); }
+        return false; // Fehler: Aufrufer bricht ab (kein endloses Nachladen)
       }
-      if (readerSurah !== n || !box.isConnected) return;
+      if (readerSurah !== n || !box.isConnected || !live(g)) return false;
       box.insertAdjacentHTML('beforeend', data.verses.map(mushaf ? renderVerseMushaf : renderVerse).join(''));
       data.verses.forEach(v => wordData.set(v.verse_key, v));
       page++;
       done = !data.pagination?.next_page;
       $('more').textContent = done ? '' : t('loading');
       markVerse(false);
+      return true;
     })().finally(() => { busy = null; });
     return busy;
   }
   const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) loadPage(); }, { rootMargin: '600px' });
   io.observe($('more'));
-  await loadPage();
-  if (focusVerse) {
-    let el;
-    while (!(el = $(`v${n}-${focusVerse}`)) && !done && readerSurah === n) await loadPage();
-    if (el) { el.classList.add('hl'); el.scrollIntoView({ block: 'center' }); }
+  DISPOSE.push(() => io.disconnect());
+  const ok = await loadPage();
+  if (!live(g)) return;
+  if (focusVerse && ok !== false) {
+    let el, tries = 0;
+    // höchstens so viele Seiten wie die Sure hat; bei Fehler sofort aufhören (Retry-Knopf bleibt sichtbar)
+    while (!(el = $(`v${n}-${focusVerse}`)) && !done && readerSurah === n && live(g) && tries++ < 8) { if (await loadPage() === false) break; }
+    if (el && live(g)) { el.classList.add('hl'); el.scrollIntoView({ block: 'center' }); }
+    else if (live(g) && done && focusVerse > ch.verses_count && $('more')) $('more').textContent = t('verse_not_found').replace('{n}', ch.verses_count);
   }
+  if (!live(g)) return;
   S.lastRead = { s: n, v: focusVerse || (S.lastRead?.s === n ? S.lastRead.v : 1) }; save('lastRead');
 }
 
@@ -433,7 +457,7 @@ function renderVerseMushaf(v) {
   return `<span class="mv" id="v${s}-${a}">${v.words.map((w, i) => wordBtn(v, w, i)).join('')}</span> `;
 }
 
-view.addEventListener('click', e => {
+viewRoot.addEventListener('click', e => {
   const pv = e.target.closest('[data-play]');
   if (pv) return playVerse(pv.dataset.play);
   const w = e.target.closest('.w[data-k]');
@@ -508,14 +532,19 @@ async function reciters() {
   return recitersCache[l];
 }
 
-let listenCat = null;
+let listenCat = null, ownUrl = null;
 async function viewListen() {
   setHeader(t('reciters'));
   loading();
-  let all;
-  try { all = await reciters(); } catch { return failed(viewListen); }
-  const people = new Set(all.map(r => r.rid)).size;
+  const g = GEN;
+  // Eigene Aufnahmen sind lokal: auch ohne Netz/Rezitatorliste anzeigen (C02)
   const own = await ownRecordings.list().catch(() => []);
+  let all;
+  try { all = await reciters(); } catch { all = null; }
+  if (!live(g)) return;
+  if (!all && !own.length) return failed(viewListen, g);
+  all = all || [];
+  const people = new Set(all.map(r => r.rid)).size;
   if (!listenCat) listenCat = S.favReciters.length ? 'fav' : 'all';
   view.innerHTML = `
     <a class="row hb-link" href="#hoerbuch"><span class="num">${ICON.speaker}</span><span class="main"><span class="t">${esc(t('hb_title'))}</span>
@@ -528,17 +557,20 @@ async function viewListen() {
     <h2>${esc(t('own_recordings'))}</h2>
     <p class="muted">${esc(t('own_hint'))}</p>
     <label class="btn ghost" style="cursor:pointer">${IC('plus')} MP3 <input id="ownFiles" type="file" accept="audio/*" multiple hidden></label>
-    <ul class="list" id="ol" style="margin-top:10px">${own.map(o => `<li><button class="row" data-own="${o.id}"><span class="num">${o.surah || IC('note')}</span>
-      <span class="main"><span class="t">${esc(o.name)}</span></span></button></li>`).join('')}</ul>`;
+    <ul class="list" id="ol" style="margin-top:10px">${own.map(o => `<li class="rrow"><button class="row" data-own="${o.id}"><span class="num">${o.surah || IC('note')}</span>
+      <span class="main"><span class="t">${esc(o.name)}</span></span></button>
+      <button class="icon-btn" data-owndel="${o.id}" aria-label="${esc(t('dl_delete'))}: ${esc(o.name)}">${IC('trash')}</button></li>`).join('')}</ul>`;
   const draw = () => {
     const q = $('q').value.trim().toLowerCase();
-    const hits = all.filter(r => (q || recCats(r).has(listenCat)) && (!q || r.name.toLowerCase().includes(q) || r.moshaf.toLowerCase().includes(q))).slice(0, 400);
-    $('rl').innerHTML = hits.length ? hits.map(r => {
+    const found = all.filter(r => (q || recCats(r).has(listenCat)) && (!q || r.name.toLowerCase().includes(q) || r.moshaf.toLowerCase().includes(q)));
+    const hits = found.slice(0, 400);
+    $('rl').innerHTML = (hits.length ? hits.map(r => {
       const sel = S.reciter && S.reciter.mid === r.mid && S.reciter.rid === r.rid, fav = S.favReciters.includes(recKey(r));
       return `<li class="rrow"><button class="row ${sel ? 'sel' : ''}" data-r="${r.rid}" data-m="${r.mid}"><span class="main"><span class="t">${esc(r.name)}</span>
         <span class="s">${esc(r.moshaf)} · ${r.list.length}/114</span></span>${sel ? IC('check') : ''}</button>
         <button class="star ${fav ? 'on' : ''}" data-fav="${recKey(r)}" aria-label="${esc(t('cat_fav'))}" aria-pressed="${fav}">${IC(fav ? 'starOn' : 'star')}</button></li>`;
-    }).join('') : `<li class="muted">${esc(t(listenCat === 'fav' ? 'fav_empty' : 'no_results'))}</li>`;
+    }).join('') : `<li class="muted">${esc(t(listenCat === 'fav' ? 'fav_empty' : 'no_results'))}</li>`)
+      + (found.length > hits.length ? `<li class="muted">${esc(t('more_results').replace('{n}', found.length - hits.length))}</li>` : '');
   };
   draw();
   $('q').oninput = draw;
@@ -551,11 +583,26 @@ async function viewListen() {
     S.reciter = all.find(x => x.rid == b.dataset.r && x.mid == b.dataset.m); save('reciter');
     location.hash = 'reciter';
   };
-  $('ownFiles').onchange = async e => { await ownRecordings.add([...e.target.files]); viewListen(); };
+  $('ownFiles').onchange = async e => {
+    let r; try { r = await ownRecordings.add([...e.target.files]); } catch { return alertNote(t('storage_error')); }
+    if (!live(g)) return;
+    viewListen();
+    if (r.rejected) alertNote(t('own_rejected').replace('{n}', r.rejected));
+  };
   $('ol').onclick = async e => {
+    const d = e.target.closest('[data-owndel]');
+    if (d) { // Löschen nur nach Bestätigung
+      openSheet(`<p>${esc(t('own_delete_q'))}</p><p class="sheet-actions"><button class="btn" id="ownDelYes">${esc(t('dl_delete'))}</button> <button class="btn ghost" id="ownDelNo">${esc(t('cancel'))}</button></p>`);
+      $('ownDelNo').onclick = closeSheet;
+      $('ownDelYes').onclick = async () => { closeSheet(); try { await ownRecordings.remove(+d.dataset.owndel); } catch { return alertNote(t('storage_error')); } if (live(g)) viewListen(); };
+      return;
+    }
     const b = e.target.closest('[data-own]'); if (!b) return;
-    const o = await ownRecordings.get(+b.dataset.own);
-    playClip(URL.createObjectURL(o.blob), o.name, t('own_recordings'));
+    const o = await ownRecordings.get(+b.dataset.own).catch(() => null);
+    if (!o?.blob) return alertNote(t('storage_error'));
+    if (ownUrl) URL.revokeObjectURL(ownUrl);
+    ownUrl = URL.createObjectURL(o.blob);
+    playClip(ownUrl, o.name, t('own_recordings'));
   };
 }
 
@@ -563,9 +610,11 @@ async function viewReciter() {
   const r = S.reciter;
   if (!r) { location.hash = 'listen'; return; }
   setHeader(r.name, 'listen');
+  const g0 = GEN;
   let list;
-  try { list = await chapters(); } catch { return failed(viewReciter); }
+  try { list = await chapters(); } catch { return failed(viewReciter, g0); }
   const have = PV ? new Set() : await audioKeys();
+  if (!live(g0)) return;
   const url = n => r.server + pad(n) + '.mp3';
   const nHave = r.list.filter(n => have.has(url(n))).length;
   const g = 'rec:' + recKey(r);
@@ -848,7 +897,7 @@ async function startHoerbuch(s, a = 1, lang = clang()) {
   return ttsStep();
 }
 function followSurah(from, to) { // Leser folgt dem Hörbuch in die nächste Sure, wenn er gerade offen ist
-  if (location.hash.startsWith(`#surah-${from}`)) location.hash = `surah-${to}`;
+  if (new RegExp(`^#surah-${from}(-|$)`).test(location.hash)) location.hash = `surah-${to}`; // genau diese Sure (nicht 10–19 bei 1)
 }
 
 // Live-Anzeige des aktuellen Verses (Arabisch + Übersetzung) über dem Player, auf jeder Seite.
@@ -911,7 +960,8 @@ function showPlayer(title, sub) {
 }
 function playUrl(src, title, sub) {
   stopSpeech();
-  audio.src = src; audio.play().catch(() => {});
+  audio.src = src;
+  audio.play().catch(e => { if (e?.name !== 'AbortError' && audio.src === src) { $('pSub').textContent = t('play_failed'); setPP(false); } });
   showPlayer(title, sub);
   if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: sub, album: 'Sakina' });
 }
@@ -988,12 +1038,19 @@ const ownRecordings = (() => {
   });
   const tx = async (mode, fn) => { const db = await open(); return new Promise((res, rej) => {
     const x = db.transaction('own', mode); const st = x.objectStore('own'); const out = fn(st);
-    x.oncomplete = () => res(out.result ?? out); x.onerror = () => rej(x.error); }); };
+    x.oncomplete = () => { db.close(); res(out.result ?? out); }; x.onerror = x.onabort = () => { db.close(); rej(x.error); }; }); };
+  // Nur echte Audiodateien (Typ oder Endung), nicht leer, höchstens 300 MB; Surennummer nur 1–114
+  const okFile = f => f && f.size > 0 && f.size <= 300 * 1024 * 1024 && (/^audio\//.test(f.type) || /\.(mp3|m4a|aac|wav|ogg|opus)$/i.test(f.name));
   return {
-    add: files => tx('readwrite', st => { files.forEach(f => { const m = f.name.match(/^(\d{1,3})/); const s = m && +m[1] <= 114 ? +m[1] : null;
-      st.add({ name: f.name.replace(/\.[^.]+$/, ''), surah: s, blob: f }); }); return {}; }),
+    add: async files => {
+      const good = files.filter(okFile), bad = files.length - good.length;
+      if (good.length) await tx('readwrite', st => { good.forEach(f => { const m = f.name.match(/^(\d{1,3})/); const s = m && +m[1] >= 1 && +m[1] <= 114 ? +m[1] : null;
+        st.add({ name: f.name.replace(/\.[^.]+$/, ''), surah: s, blob: f, added: Date.now() }); }); return {}; });
+      return { added: good.length, rejected: bad };
+    },
     list: () => tx('readonly', st => st.getAll()).then(a => a.map(({ blob, ...r }) => r).sort((a, b) => (a.surah || 999) - (b.surah || 999))),
-    get: id => tx('readonly', st => st.get(id))
+    get: id => tx('readonly', st => st.get(id)),
+    remove: id => tx('readwrite', st => st.delete(id))
   };
 })();
 
@@ -1012,8 +1069,10 @@ const httpsUrl = u => String(u || '').replace(/^http:/, 'https:');
 async function viewDuas() {
   setHeader('Hisn al-Muslim', 'more');
   loading();
+  const g = GEN;
   let list;
-  try { list = await hisnIndex(); } catch { return failed(viewDuas); }
+  try { list = await hisnIndex(); } catch { return failed(viewDuas, g); }
+  if (!live(g)) return;
   view.innerHTML = `
     <p class="note">${esc(t('duas_source'))}</p>
     <input class="search" id="q" type="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}">
@@ -1029,8 +1088,10 @@ async function viewDuas() {
 async function viewDua(id) {
   setHeader('Hisn al-Muslim', 'duas');
   loading();
+  const g = GEN;
   let ch;
-  try { ch = await hisnChapter(id); } catch { return failed(() => viewDua(id)); }
+  try { ch = await hisnChapter(id); } catch { return failed(() => viewDua(id), g); }
+  if (!live(g)) return;
   setHeader(ch.title, 'duas');
   view.innerHTML = ch.items.map((d, i) => `<article class="dua">
       <div class="arabic" lang="ar" dir="rtl">${esc(d.ARABIC_TEXT)}</div>
@@ -1170,7 +1231,9 @@ function drawTimes() {
 async function viewHomeFallback() {
   setHeader('Sakina');
   const { next, time } = nextPrayer();
+  const g = GEN;
   let lr = null; try { lr = S.lastRead && byId(await chapters(), S.lastRead.s); } catch {}
+  if (!live(g)) return;
   view.innerHTML = `
     <a class="hero" href="#prayer"><span>${esc(t('next_prayer'))}</span><span class="big">${esc(t(next))} ${fmtTime(time)}</span></a>
     ${lr ? `<a class="hero cont" href="#surah-${lr.id}-${S.lastRead.v}"><span>${esc(t('last_read'))}</span><span class="big">${esc(lr.name_simple)}</span><span>${esc(t('aya'))} ${S.lastRead.v} ›</span><span class="hero-ar" lang="ar">${esc(lr.name_arabic)}</span></a>` : ''}
@@ -1221,10 +1284,12 @@ const fmtSize = b => {
 const dlMeta = { get: () => store.get('dl', {}), set: v => store.set('dl', v) };
 
 // Gruppen: jede liefert eine Dateiliste {url, cache, size}
-async function dlFiles(g) {
+async function dlFiles(g, signal) {
   const [kind, id] = g.split(':');
   if (kind === 'app' || kind === 'hadith') {
-    const m = await (await fetch('offline-manifest.json', { cache: 'no-store' })).json();
+    const r = await fetch('offline-manifest.json', { cache: 'no-store', signal });
+    if (!r.ok) throw new Error('manifest ' + r.status);
+    const m = await r.json();
     const files = m.files.filter(f => f.g === kind).map(f => ({ url: new URL(f.p, location.href).href, cache: C_FILES, size: f.s }));
     if (kind === 'app') {
       files.push({ url: new URL('./', location.href).href, cache: C_FILES, size: 3000 });
@@ -1282,17 +1347,26 @@ function dlLabel(g) {
 }
 
 // Ablauf: eine Warteschlange, 3 Dateien gleichzeitig, bereits Gespeichertes wird übersprungen
-const DL = { job: null, queue: [] };
+const DL = { job: null, queue: [], running: false };
+// Nur echte, vollständige Antworten zählen. Eine undurchsichtige no-cors-Antwort (Server ohne CORS) kann nicht geprüft werden:
+// Sie wird gespeichert (abspielbar), aber als «nicht prüfbar» gezählt und macht das Paket nicht «vollständig».
 async function fetchForCache(f, signal) {
-  try { const r = await fetch(f.url, { mode: 'cors', signal }); if (r.ok) return r; throw new Error('http ' + r.status); }
-  catch (e) {
-    if (signal.aborted || !f.audio) throw e;
-    return fetch(f.url, { mode: 'no-cors', signal }); // Server ohne CORS: undurchsichtige Antwort, nur abspielbar
+  const to = AbortSignal.any ? AbortSignal.any([signal, AbortSignal.timeout(60000)]) : signal;
+  try {
+    const r = await fetch(f.url, { mode: 'cors', signal: to });
+    if (!r.ok) { const e = new Error('http ' + r.status); e.http = r.status; throw e; }
+    return r;
+  } catch (e) {
+    if (signal.aborted || !f.audio || e.http) throw e; // HTTP-Fehler (403/404/429 …) nie als Erfolg speichern
+    return fetch(f.url, { mode: 'no-cors', signal: to });
   }
 }
+// Gespeicherte Antwort brauchbar? (ok, nicht leer; undurchsichtige Antworten lassen sich nicht prüfen)
+function cachedUsable(r) { return !!r && (r.type === 'opaque' || (r.ok && r.headers.get('content-length') !== '0')); }
 async function runDownload(groups) {
-  if (DL.job) { DL.queue.push(...groups.filter(g => !DL.queue.includes(g) && DL.job.g !== g)); drawDlToast(); return; }
-  DL.queue.push(...groups);
+  if (DL.running) { DL.queue.push(...groups.filter(g => !DL.queue.includes(g) && DL.job?.g !== g)); drawDlToast(); return; }
+  DL.running = true; // sofort sperren (vor jedem await), sonst Doppelstart bei schnellem Doppeltippen
+  DL.queue.push(...groups.filter((g, i, a) => a.indexOf(g) === i));
   if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
   let lock = null; try { lock = await navigator.wakeLock?.request('screen'); } catch {}
   while (DL.queue.length) {
@@ -1301,8 +1375,9 @@ async function runDownload(groups) {
     DL.job = { g, done: 0, total: 0, bytes: 0, failed: 0, ac };
     drawDlToast();
     let files = [];
-    try { files = await dlFiles(g); } catch { DL.job.failed = 1; }
+    try { files = await dlFiles(g, ac.signal); } catch { DL.job.failed = 1; }
     DL.job.total = files.length;
+    let opaque = 0;
     const caches_ = {};
     const open = n => caches_[n] || (caches_[n] = caches.open(n));
     const meta = dlMeta.get(); const m = meta[g] || (meta[g] = { bytes: 0, files: 0 });
@@ -1313,8 +1388,10 @@ async function runDownload(groups) {
         const f = files[i++];
         try {
           const c = await open(f.cache);
-          if (!f.fonts && await c.match(f.url)) { DL.job.done++; continue; }
+          const old = !f.fonts && await c.match(f.url);
+          if (cachedUsable(old)) { if (old.type === 'opaque') opaque++; DL.job.done++; continue; }
           const r = await fetchForCache(f, ac.signal);
+          if (r.type === 'opaque') opaque++;
           let size = +r.headers.get('content-length') || 0;
           if (f.fonts) { // Google-Schriften: CSS und die darin genannten Schriftdateien
             const css = await r.clone().text();
@@ -1331,13 +1408,16 @@ async function runDownload(groups) {
       }
     };
     await Promise.all([worker(), worker(), worker()]);
-    m.complete = !ac.signal.aborted && !full && DL.job.failed === 0 && DL.job.done === files.length;
+    // Vollständig nur, wenn es überhaupt Dateien gab und alle geladen und prüfbar sind (0/0 ist kein Erfolg)
+    m.total = files.length; m.opaque = opaque; m.checked = Date.now();
+    m.complete = !ac.signal.aborted && !full && files.length > 0 && DL.job.failed === 0 && DL.job.done === files.length && opaque === 0;
+    if (!files.length && !ac.signal.aborted) DL.job.failed = Math.max(1, DL.job.failed);
     dlMeta.set(meta);
     if (full) { DL.queue.length = 0; alertNote(t('dl_full')); }
     else if (DL.job.failed && !ac.signal.aborted) alertNote(t('dl_failed').replace('{n}', DL.job.failed) + ' ' + t('dl_retry_hint'));
     if (ac.signal.aborted) DL.queue.length = 0;
   }
-  DL.job = null; drawDlToast();
+  DL.job = null; DL.running = false; drawDlToast();
   try { await lock?.release(); } catch {}
   if (location.hash === '#downloads') viewDownloads(); else if (location.hash === '#reciter') viewReciter();
 }
@@ -1352,11 +1432,34 @@ function drawDlToast() {
     <button class="btn ghost" id="dlStop">${esc(t('dl_cancel'))}</button>`;
   $('dlStop').onclick = () => { DL.queue.length = 0; j.ac.abort(); };
 }
+// Löschen: Dateien, die ein anderes geladenes Paket auch braucht (z. B. ganzer Rezitator und einzelne Sure), bleiben.
+// Kann die Dateiliste eines anderen Pakets nicht ermittelt werden (offline), wird nichts gelöscht.
 async function dlDelete(g) {
-  const files = await dlFiles(g).catch(() => []);
+  const meta = dlMeta.get();
+  const files = await dlFiles(g);
+  const keep = new Set();
+  for (const o of Object.keys(meta)) if (o !== g && meta[o]?.files) for (const f of await dlFiles(o)) keep.add(f.url);
   const cs = {};
-  for (const f of files) { const c = cs[f.cache] || (cs[f.cache] = await caches.open(f.cache)); await c.delete(f.url); }
-  const meta = dlMeta.get(); delete meta[g]; dlMeta.set(meta);
+  for (const f of files) { if (keep.has(f.url)) continue; const c = cs[f.cache] || (cs[f.cache] = await caches.open(f.cache)); await c.delete(f.url); }
+  delete meta[g]; dlMeta.set(meta);
+}
+// Abgleich mit dem tatsächlichen Speicher (z. B. nach Löschung durch das Gerät): «offline» nur, wenn alle Dateien da sind
+async function dlReconcile(meta) {
+  let changed = false; const keyCache = {};
+  for (const g of Object.keys(meta)) {
+    const m = meta[g]; if (!m?.files) continue;
+    let files; try { files = await dlFiles(g); } catch { continue; }
+    const byCache = {};
+    for (const f of files) (byCache[f.cache] = byCache[f.cache] || []).push(f.url);
+    let have = 0;
+    for (const [cn, urls] of Object.entries(byCache)) {
+      const keys = keyCache[cn] || (keyCache[cn] = new Set((await (await caches.open(cn)).keys()).map(r => r.url)));
+      have += urls.filter(u => keys.has(u)).length;
+    }
+    const complete = files.length > 0 && have === files.length && !m.opaque;
+    if (m.have !== have || m.total !== files.length || m.complete !== complete) { m.have = have; m.total = files.length; m.complete = complete; changed = true; }
+  }
+  return changed;
 }
 async function audioKeys() { try { return new Set((await (await caches.open(C_AUDIO)).keys()).map(r => r.url)); } catch { return new Set(); } }
 
@@ -1366,14 +1469,19 @@ async function viewDownloads() {
   const meta = dlMeta.get();
   const sel = new Set(store.get('dlSel', ['app', 'text']));
   let est = {}, persisted = false, quota = null;
+  const g = GEN;
   try { persisted = await navigator.storage?.persisted?.(); quota = await navigator.storage?.estimate?.(); } catch {}
   const all = await reciters().catch(() => []);
+  if (!live(g)) return;
   const recGroups = [...new Set([...S.favReciters, ...(S.reciter ? [recKey(S.reciter)] : []),
     ...Object.keys(meta).filter(k => k.startsWith('rec:')).map(k => k.slice(4))])].map(k => 'rec:' + k);
   const groups = { text: ['app', 'text', 'hadith'], read: Object.keys(READ_RECITERS).map(k => 'read:' + k), rec: recGroups, book: Object.keys(HUMAN).map(k => 'book:' + k) };
+  if (!PV && 'caches' in window) { try { if (await dlReconcile(meta)) dlMeta.set(meta); } catch {} if (!live(g)) return; }
   const row = g => {
     const m = meta[g];
-    const state = m?.complete ? `<span class="ok">${IC('check')} ${esc(t('dl_done'))} · ${fmtSize(m.bytes)}</span>` : m?.files ? `<span>${esc(t('dl_partial_short'))} · ${fmtSize(m.bytes)}</span>` : '';
+    const cnt = m?.total ? ` · ${m.have ?? m.files}/${m.total}` : '';
+    const state = m?.complete ? `<span class="ok">${IC('check')} ${esc(t('dl_done'))} · ${fmtSize(m.bytes)}${cnt}</span>`
+      : m?.files ? `<span>${esc(t('dl_partial_short'))} · ${fmtSize(m.bytes)}${cnt}${m.opaque ? ' · ' + esc(t('dl_unverified').replace('{n}', m.opaque)) : ''}</span>` : '';
     return `<li class="dl-row"><label class="check"><input type="checkbox" data-g="${esc(g)}" ${sel.has(g) ? 'checked' : ''}>
       <span class="main"><span class="t">${esc(dlLabel(g))}</span><span class="s"><span data-size="${esc(g)}">${esc(t('dl_est'))} …</span> ${state}</span></span></label>
       ${m?.files ? `<button class="icon-btn" data-del="${esc(g)}" aria-label="${esc(t('dl_delete'))}">${IC('trash')}</button>` : ''}</li>`;
@@ -1404,7 +1512,9 @@ async function viewDownloads() {
     const el = view.querySelector(`[data-size="${CSS.escape(g)}"]`); if (el) el.textContent = est[g] ? `${t('dl_est')} ${fmtSize(est[g])}` : t('dl_unknown'); };
   view.addEventListener('change', e => { const c = e.target.closest('[data-g]'); if (!c) return;
     c.checked ? sel.add(c.dataset.g) : sel.delete(c.dataset.g); store.set('dlSel', [...sel]); drawSel(); });
-  view.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => { b.disabled = true; await dlDelete(b.dataset.del); viewDownloads(); });
+  view.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => { b.disabled = true;
+    try { await dlDelete(b.dataset.del); } catch { alertNote(t('dl_delete_offline')); }
+    if (live(g)) viewDownloads(); });
   $('persist') && ($('persist').onclick = async () => { await navigator.storage?.persist?.().catch(() => {}); viewDownloads(); });
   $('dlGo').onclick = async () => {
     const list = [...sel].filter(g => !meta[g]?.complete);
@@ -1444,8 +1554,10 @@ async function viewDownloads() {
 async function viewHoerbuch() {
   setHeader(t('hb_title'), 'listen');
   loading();
+  const g = GEN;
   let list;
-  try { list = await chapters(); } catch { return failed(viewHoerbuch); }
+  try { list = await chapters(); } catch { return failed(viewHoerbuch, g); }
+  if (!live(g)) return;
   const l = clang(), id = HB_ID[l], h = HUMAN[id], hum = human(id);
   view.innerHTML = `${clangChips(l)}
     <div class="note hb-info">
@@ -1547,6 +1659,13 @@ function viewSettings() {
 
 // ---------- Router ----------
 function route() {
+  // Lebenszyklus: alte Route beenden (Abbruch laufender Abrufe, Beobachter/Timer aufräumen), neue Seite anlegen
+  GEN++;
+  for (const f of DISPOSE.splice(0)) { try { f(); } catch (e) { console.error(e); } }
+  try { ROUTE_AC?.abort(); } catch {}
+  ROUTE_AC = new AbortController();
+  view = document.createElement('div'); view.className = 'vpage';
+  viewRoot.replaceChildren(view);
   closeSheet();
   if (readerSurah && !location.hash.startsWith('#surah-')) readerSurah = 0;
   let h = location.hash.slice(1);
@@ -1554,12 +1673,12 @@ function route() {
   if (!h || h === 'home') h = 'start';
   const parts = h.split('-');
   window.scrollTo(0, 0);
-  view.onclick = null;
   for (let i = parts.length; i > 0; i--) {
     const r = MROUTES[parts.slice(0, i).join('-')];
     if (r) {
       setHeader(t(r.mod.menu?.[0]?.label || r.mod.id), h === 'start' ? null : 'more');
-      try { return Promise.resolve(r.fn(makeCtx(r.mod), parts.slice(i))).catch(e => { console.error(e); failed(route); }); }
+      const g = GEN;
+      try { return Promise.resolve(r.fn(makeCtx(r.mod, g), parts.slice(i))).catch(e => { console.error(e); failed(route, g); }); }
       catch (e) { console.error(e); return failed(route); }
     }
   }
