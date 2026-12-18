@@ -1,5 +1,5 @@
 // Offline: App-Dateien beim Installieren speichern, Daten beim Abruf merken, heruntergeladene MP3s ausliefern.
-const V = 'sakina-v15';
+const V = 'sakina-v16';
 const KEEP = [V, 'sakina-data', 'sakina-files', 'sakina-audio'];
 const SHELL = ['./', 'index.html', 'styles.css', 'design.css', 'app.js', 'i18n.js', 'duas.js', 'prayer.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon.svg'];
 
@@ -50,7 +50,7 @@ self.addEventListener('fetch', e => {
   const isData = /api\.quran\.com|mp3quran\.net|hisnmuslim\.com|hadeethenc\.com|fonts\.(googleapis|gstatic)\.com/.test(u.host);
   if (u.origin === location.origin) {
     // App-Dateien: zuerst Netz (für Updates), sonst gespeicherte Fassung
-    e.respondWith(fetch(req).then(r => { if (r.ok) put(V, req, r); return r; })
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then(r => { if (r.ok) put(V, req, r); return r; })
       .catch(async () => (await caches.match(req)) || (await caches.match(req, { ignoreSearch: true })) ||
         (req.mode === 'navigate' && await caches.match('index.html', { ignoreSearch: true })) || Response.error()));
   } else if (isData) {
