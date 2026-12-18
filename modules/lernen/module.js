@@ -266,7 +266,7 @@
   const UI = {
     sq: {
       k_title: 'Kursi hap pas hapi', k_home: 'Kursi i plotë nga quranlesenlernen.de: shkronjat, shenjat, leximi, me tinguj dhe ushtrime.', k_sub: 'Puno mësimet me radhë. Çdo tingull mund ta dëgjosh, edhe rrokje për rrokje.', k_de_only: 'Tekstet e këtij kursi ekzistojnë vetëm në gjermanisht. Tingujt dhe figurat vlejnë për të gjitha gjuhët.', k_src: 'Burimi: quranlesenlernen.de (Ferhat Fidan). Vetëm për përdorim privat, ruhet vetëm në këtë pajisje.', k_chapter: 'Kapitulli', k_off: 'Ruaj figurat dhe tingujt për offline (rreth 13 MB)', k_off_part: 'U ruajtën {n} nga {m}. Provo sërish me internet.', k_update: 'Ngarko kursin sërish', k_play: 'Dëgjo', k_single: 'Veç e veç:', k_single_all: 'Një nga një', k_write: 'Ushtro shkrimin', k_solution: 'Trego zgjidhjen', k_quiz: 'Ushtrim dëgjimi', k_quiz_s: 'Dëgjo dhe prek figurën e duhur.', k_quiz_start: 'Fillo ushtrimin', k_q: 'Pyetja {n} nga {m}', k_right: 'Saktë!', k_wrong: 'Jo, kjo nuk është. E sakta është e shënuar.', k_next: 'Vazhdo', k_score: '{n} nga {m} saktë', k_again: 'Edhe një herë',
-      lib_title: 'Biblioteka audio', lib_info: 'Zgjidh skedarët audio nga biblioteka private e Sakinës (p. sh. Noorani Qaida, incizime të mësuesit). Skedarët që përputhen u caktohen pllakave dhe ruhen vetëm në këtë pajisje. Incizimet e tua mbeten siç janë.', lib_pick: 'Zgjidh skedarët audio', lib_done: '{n} skedarë u morën, {s} u kapërcyen (të panjohur ose ka tashmë incizim).', lib_fail: 'Lista e caktimeve nuk u ngarkua.', pack_title: 'Emrat e shkronjave nga quranlesenlernen.de', pack_info: 'Faqja i lejon shkarkimet vetëm për përdorim privat. Prandaj tingujt ruhen vetëm në këtë pajisje.', pack_load: 'Shkarko emrat e shkronjave në këtë pajisje', pack_again: 'Shkarko përsëri', pack_loading: 'Duke shkarkuar {n} / {m} …', pack_done: '{n} emra shkronjash u ruajtën në këtë pajisje.', pack_fail: 'Shkarkimi nuk funksionoi. Kontrollo internetin.', pack_credit: 'Emrat e shkronjave: quranlesenlernen.de (Ferhat Fidan), vetëm për përdorim privat.',
+      lib_title: 'Biblioteka audio', lib_info: 'Zgjidh skedarët audio nga biblioteka private e Sakinës (p. sh. Noorani Qaida, incizime të mësuesit). Skedarët që përputhen u caktohen pllakave dhe ruhen vetëm në këtë pajisje. Incizimet e tua mbeten siç janë.', lib_pick: 'Zgjidh skedarët audio ose paketën ZIP', lib_zip_fail: 'Skedari ZIP nuk mund të lexohej.', lib_done: '{n} skedarë u morën, {s} u kapërcyen (të panjohur ose ka tashmë incizim).', lib_fail: 'Lista e caktimeve nuk u ngarkua.', pack_title: 'Emrat e shkronjave nga quranlesenlernen.de', pack_info: 'Faqja i lejon shkarkimet vetëm për përdorim privat. Prandaj tingujt ruhen vetëm në këtë pajisje.', pack_load: 'Shkarko emrat e shkronjave në këtë pajisje', pack_again: 'Shkarko përsëri', pack_loading: 'Duke shkarkuar {n} / {m} …', pack_done: '{n} emra shkronjash u ruajtën në këtë pajisje.', pack_fail: 'Shkarkimi nuk funksionoi. Kontrollo internetin.', pack_credit: 'Emrat e shkronjave: quranlesenlernen.de (Ferhat Fidan), vetëm për përdorim privat.',
       q_name: 'Emri i shkronjës', q_name_s: 'Prek për ta dëgjuar emrin.',
       q_short: 'Me tri zanoret', q_short_s: 'Fet-ha (e), kesra (i), damme (u).',
       q_tanwin: 'Tenvini', q_tanwin_s: 'Dy shenja: lexohet me «n» në fund.',
@@ -329,7 +329,7 @@
     },
     de: {
       k_title: 'Kurs Schritt für Schritt', k_home: 'Der ganze Kurs von quranlesenlernen.de: Buchstaben, Zeichen, Lesen, mit Ton und Übungen.', k_sub: 'Die Lektionen der Reihe nach durcharbeiten. Jeden Ton kannst du anhören, auch Silbe für Silbe.', k_de_only: 'Die Texte dieses Kurses gibt es nur auf Deutsch. Töne und Bilder gelten für alle Sprachen.', k_src: 'Quelle: quranlesenlernen.de (Ferhat Fidan). Nur für den privaten Gebrauch, nur auf diesem Gerät gespeichert.', k_chapter: 'Kapitel', k_off: 'Bilder und Töne für offline speichern (ca. 13 MB)', k_off_part: '{n} von {m} gespeichert. Mit Internet nochmals versuchen.', k_update: 'Kurs neu laden', k_play: 'Anhören', k_single: 'Einzeln:', k_single_all: 'Einzeln nacheinander', k_write: 'Schreiben üben', k_solution: 'Lösung zeigen', k_quiz: 'Hörübung', k_quiz_s: 'Hör zu und tippe das richtige Bild an.', k_quiz_start: 'Übung starten', k_q: 'Frage {n} von {m}', k_right: 'Richtig!', k_wrong: 'Leider falsch. Das richtige Bild ist markiert.', k_next: 'Weiter', k_score: '{n} von {m} richtig', k_again: 'Nochmals',
-      lib_title: 'Eigene Audio-Bibliothek', lib_info: 'Audiodateien aus der privaten Sakina-Audio-Bibliothek auswählen (z. B. Noorani Qaida, Aufnahmen einer Lehrerin). Passende Dateien werden den Kacheln zugeordnet und nur auf diesem Gerät gespeichert. Eigene Aufnahmen bleiben unverändert.', lib_pick: 'Audiodateien auswählen', lib_done: '{n} Dateien übernommen, {s} übersprungen (unbekannt oder schon eine eigene Aufnahme).', lib_fail: 'Die Zuordnungsliste konnte nicht geladen werden.', pack_title: 'Buchstabennamen von quranlesenlernen.de', pack_info: 'Die Seite erlaubt Downloads nur für den privaten Gebrauch. Darum werden die Töne nur auf diesem Gerät gespeichert.', pack_load: 'Buchstabennamen auf dieses Gerät laden', pack_again: 'Erneut laden', pack_loading: 'Lade {n} / {m} …', pack_done: '{n} Buchstabennamen auf diesem Gerät gespeichert.', pack_fail: 'Das Laden hat nicht geklappt. Bitte Internet prüfen.', pack_credit: 'Buchstabennamen: quranlesenlernen.de (Ferhat Fidan), nur für den privaten Gebrauch.',
+      lib_title: 'Eigene Audio-Bibliothek', lib_info: 'Audiodateien aus der privaten Sakina-Audio-Bibliothek auswählen (z. B. Noorani Qaida, Aufnahmen einer Lehrerin). Passende Dateien werden den Kacheln zugeordnet und nur auf diesem Gerät gespeichert. Eigene Aufnahmen bleiben unverändert.', lib_pick: 'Audiodateien oder ZIP-Paket auswählen', lib_zip_fail: 'Die ZIP-Datei konnte nicht gelesen werden.', lib_done: '{n} Dateien übernommen, {s} übersprungen (unbekannt oder schon eine eigene Aufnahme).', lib_fail: 'Die Zuordnungsliste konnte nicht geladen werden.', pack_title: 'Buchstabennamen von quranlesenlernen.de', pack_info: 'Die Seite erlaubt Downloads nur für den privaten Gebrauch. Darum werden die Töne nur auf diesem Gerät gespeichert.', pack_load: 'Buchstabennamen auf dieses Gerät laden', pack_again: 'Erneut laden', pack_loading: 'Lade {n} / {m} …', pack_done: '{n} Buchstabennamen auf diesem Gerät gespeichert.', pack_fail: 'Das Laden hat nicht geklappt. Bitte Internet prüfen.', pack_credit: 'Buchstabennamen: quranlesenlernen.de (Ferhat Fidan), nur für den privaten Gebrauch.',
       q_name: 'Name des Buchstabens', q_name_s: 'Antippen, um den Namen zu hören.',
       q_short: 'Mit den drei Vokalen', q_short_s: 'Fatḥa (a), Kasra (i), Ḍamma (u).',
       q_tanwin: 'Tanwīn', q_tanwin_s: 'Doppelte Zeichen: am Ende wird ein «n» gesprochen.',
@@ -392,7 +392,7 @@
     },
     en: {
       k_title: 'Step-by-step course', k_home: 'The full course from quranlesenlernen.de: letters, signs, reading, with audio and exercises.', k_sub: 'Work through the lessons in order. You can listen to every sound, even syllable by syllable.', k_de_only: 'The texts of this course exist in German only. Sounds and pictures work for every language.', k_src: 'Source: quranlesenlernen.de (Ferhat Fidan). Private use only, stored on this device only.', k_chapter: 'Chapter', k_off: 'Save pictures and sounds for offline use (about 13 MB)', k_off_part: '{n} of {m} saved. Try again with internet.', k_update: 'Reload course', k_play: 'Listen', k_single: 'One by one:', k_single_all: 'Each in turn', k_write: 'Practise writing', k_solution: 'Show solution', k_quiz: 'Listening exercise', k_quiz_s: 'Listen and tap the right picture.', k_quiz_start: 'Start exercise', k_q: 'Question {n} of {m}', k_right: 'Correct!', k_wrong: 'Not quite. The right picture is marked.', k_next: 'Next', k_score: '{n} of {m} correct', k_again: 'Again',
-      lib_title: 'Own audio library', lib_info: 'Choose audio files from the private Sakina audio library (e.g. Noorani Qaida, a teacher\'s recordings). Matching files are assigned to the tiles and stored on this device only. Your own recordings stay as they are.', lib_pick: 'Choose audio files', lib_done: '{n} files added, {s} skipped (unknown or already recorded).', lib_fail: 'The assignment list could not be loaded.', pack_title: 'Letter names from quranlesenlernen.de', pack_info: 'The site allows downloads for private use only. So the sounds are stored on this device only.', pack_load: 'Load letter names onto this device', pack_again: 'Load again', pack_loading: 'Loading {n} / {m} …', pack_done: '{n} letter names saved on this device.', pack_fail: 'Loading did not work. Please check the internet connection.', pack_credit: 'Letter names: quranlesenlernen.de (Ferhat Fidan), for private use only.',
+      lib_title: 'Own audio library', lib_info: 'Choose audio files from the private Sakina audio library (e.g. Noorani Qaida, a teacher\'s recordings). Matching files are assigned to the tiles and stored on this device only. Your own recordings stay as they are.', lib_pick: 'Choose audio files or a ZIP package', lib_zip_fail: 'The ZIP file could not be read.', lib_done: '{n} files added, {s} skipped (unknown or already recorded).', lib_fail: 'The assignment list could not be loaded.', pack_title: 'Letter names from quranlesenlernen.de', pack_info: 'The site allows downloads for private use only. So the sounds are stored on this device only.', pack_load: 'Load letter names onto this device', pack_again: 'Load again', pack_loading: 'Loading {n} / {m} …', pack_done: '{n} letter names saved on this device.', pack_fail: 'Loading did not work. Please check the internet connection.', pack_credit: 'Letter names: quranlesenlernen.de (Ferhat Fidan), for private use only.',
       q_name: 'Name of the letter', q_name_s: 'Tap to hear the name.',
       q_short: 'With the three vowels', q_short_s: 'Fatḥa (a), kasra (i), ḍamma (u).',
       q_tanwin: 'Tanwīn', q_tanwin_s: 'Double marks: an «n» is spoken at the end.',
@@ -455,7 +455,7 @@
     },
     ar: {
       k_title: 'الدورة خطوة بخطوة', k_home: 'الدورة كاملة من quranlesenlernen.de: الحروف والحركات والقراءة مع الصوت والتمارين.', k_sub: 'اعمل على الدروس بالترتيب. يمكنك سماع كل صوت، حتى مقطعًا مقطعًا.', k_de_only: 'نصوص هذه الدورة بالألمانية فقط. الأصوات والصور صالحة لكل اللغات.', k_src: 'المصدر: quranlesenlernen.de (فرحات فيدان). للاستخدام الخاص فقط، ومحفوظ على هذا الجهاز فقط.', k_chapter: 'الفصل', k_off: 'احفظ الصور والأصوات للاستخدام دون إنترنت (نحو 13 م.ب)', k_off_part: 'حُفظ {n} من {m}. حاول مرة أخرى مع الإنترنت.', k_update: 'أعد تحميل الدورة', k_play: 'استمع', k_single: 'مقطعًا مقطعًا:', k_single_all: 'واحدًا بعد واحد', k_write: 'تمرّن على الكتابة', k_solution: 'أظهر الحل', k_quiz: 'تمرين استماع', k_quiz_s: 'استمع ثم اختر الصورة الصحيحة.', k_quiz_start: 'ابدأ التمرين', k_q: 'السؤال {n} من {m}', k_right: 'صحيح!', k_wrong: 'ليس صحيحًا. الصورة الصحيحة معلَّمة.', k_next: 'التالي', k_score: '{n} من {m} صحيح', k_again: 'مرة أخرى',
-      lib_title: 'مكتبة الصوت الخاصة', lib_info: 'اختر ملفات صوتية من مكتبة سكينة الخاصة (مثل القاعدة النورانية أو تسجيلات المعلّم). تُربط الملفات المطابقة بالبطاقات وتُحفظ على هذا الجهاز فقط. تبقى تسجيلاتك كما هي.', lib_pick: 'اختر الملفات الصوتية', lib_done: 'أُضيف {n} ملفًا، وتُخطّي {s} (غير معروف أو مسجَّل مسبقًا).', lib_fail: 'تعذّر تحميل قائمة الربط.', pack_title: 'أسماء الحروف من quranlesenlernen.de', pack_info: 'يسمح الموقع بالتنزيل للاستخدام الخاص فقط، لذلك تُحفظ الأصوات على هذا الجهاز فقط.', pack_load: 'نزّل أسماء الحروف على هذا الجهاز', pack_again: 'نزّل من جديد', pack_loading: 'جارٍ التنزيل {n} / {m} …', pack_done: 'حُفظ {n} من أسماء الحروف على هذا الجهاز.', pack_fail: 'لم ينجح التنزيل. تحقق من الإنترنت.', pack_credit: 'أسماء الحروف: quranlesenlernen.de (فرحات فيدان)، للاستخدام الخاص فقط.',
+      lib_title: 'مكتبة الصوت الخاصة', lib_info: 'اختر ملفات صوتية من مكتبة سكينة الخاصة (مثل القاعدة النورانية أو تسجيلات المعلّم). تُربط الملفات المطابقة بالبطاقات وتُحفظ على هذا الجهاز فقط. تبقى تسجيلاتك كما هي.', lib_pick: 'اختر الملفات الصوتية أو حزمة ZIP', lib_zip_fail: 'تعذّرت قراءة ملف ZIP.', lib_done: 'أُضيف {n} ملفًا، وتُخطّي {s} (غير معروف أو مسجَّل مسبقًا).', lib_fail: 'تعذّر تحميل قائمة الربط.', pack_title: 'أسماء الحروف من quranlesenlernen.de', pack_info: 'يسمح الموقع بالتنزيل للاستخدام الخاص فقط، لذلك تُحفظ الأصوات على هذا الجهاز فقط.', pack_load: 'نزّل أسماء الحروف على هذا الجهاز', pack_again: 'نزّل من جديد', pack_loading: 'جارٍ التنزيل {n} / {m} …', pack_done: 'حُفظ {n} من أسماء الحروف على هذا الجهاز.', pack_fail: 'لم ينجح التنزيل. تحقق من الإنترنت.', pack_credit: 'أسماء الحروف: quranlesenlernen.de (فرحات فيدان)، للاستخدام الخاص فقط.',
       q_name: 'اسم الحرف', q_name_s: 'اضغط لسماع الاسم.',
       q_short: 'بالحركات الثلاث', q_short_s: 'الفتحة والكسرة والضمة.',
       q_tanwin: 'التنوين', q_tanwin_s: 'علامتان: يُنطق نون في الآخر.',
@@ -1462,8 +1462,39 @@
 
   // Eigene Audio-Bibliothek (audio-bibliothek/README.md): Dateien vom Gerät den Kacheln zuordnen, gespeichert wie eigene Aufnahmen.
   // Die Zuordnung Dateiname → Kachel steht in kacheln.json (nur Metadaten). Vorhandene eigene Aufnahmen werden nicht überschrieben.
+  // ZIP-Paket (z. B. sakina-audio.zip mit allen Kacheldateien) im Browser entpacken: «stored» und «deflate», ohne Fremdbibliothek.
+  // Nur der Dateiname zählt (Ordner im ZIP werden ignoriert), macOS-Beifang (__MACOSX, ._) wird übersprungen.
+  async function unzipAudio(zf) {
+    const buf = await zf.arrayBuffer(), dv = new DataView(buf), u8 = new Uint8Array(buf), out = [];
+    let e = -1; for (let i = buf.byteLength - 22; i >= Math.max(0, buf.byteLength - 65557); i--) if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }
+    if (e < 0) throw new Error('zip');
+    const cnt = dv.getUint16(e + 10, true); let p = dv.getUint32(e + 16, true);
+    const dec = new TextDecoder();
+    for (let j = 0; j < cnt; j++) {
+      if (dv.getUint32(p, true) !== 0x02014b50) throw new Error('zip');
+      const meth = dv.getUint16(p + 10, true), csz = dv.getUint32(p + 20, true), nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), lo = dv.getUint32(p + 42, true);
+      const full = dec.decode(u8.subarray(p + 46, p + 46 + nl)); p += 46 + nl + xl + cl;
+      const name = full.split('/').pop();
+      if (!name || full.startsWith('__MACOSX/') || name.startsWith('._') || !/\.(mp3|m4a|wav|ogg)$/i.test(name)) continue;
+      const d0 = lo + 30 + dv.getUint16(lo + 26, true) + dv.getUint16(lo + 28, true), raw = u8.slice(d0, d0 + csz);
+      let blob;
+      if (meth === 0) blob = new Blob([raw]);
+      else if (meth === 8 && typeof DecompressionStream !== 'undefined') blob = await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob();
+      else continue;
+      const type = /\.m4a$/i.test(name) ? 'audio/mp4' : /\.wav$/i.test(name) ? 'audio/wav' : /\.ogg$/i.test(name) ? 'audio/ogg' : 'audio/mpeg';
+      out.push(new File([blob], name, { type }));
+    }
+    return out;
+  }
+
   async function importLib(files, msg) {
     let map; try { map = await (await fetch(`modules/${ID}/audio-bibliothek/kacheln.json`)).json(); } catch { msg.textContent = T('lib_fail'); return null; }
+    const list = [];
+    for (const f of files) {
+      if (!/\.zip$/i.test(f.name) && f.type !== 'application/zip') { list.push(f); continue; }
+      try { list.push(...await unzipAudio(f)); } catch { msg.textContent = T('lib_zip_fail'); return null; }
+    }
+    files = list;
     let n = 0, s = 0, i = 0;
     for (const f of files) {
       msg.textContent = T('pack_loading').replace('{n}', ++i).replace('{m}', files.length);
@@ -1617,7 +1648,7 @@
       <h3>${E(T('pack_title'))}</h3><p class="lernen-khsmall">${E(T('pack_info'))}</p>
       <button class="lernen-btn" data-pack>${E(T(st('packs', {}).qll ? 'pack_again' : 'pack_load'))}</button>
       <h3>${E(T('lib_title'))}</h3><p class="lernen-khsmall">${E(T('lib_info'))}</p>
-      <label class="lernen-btn">${E(T('lib_pick'))}<input type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg" data-lib hidden></label>
+      <label class="lernen-btn">${E(T('lib_pick'))}<input type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.zip,application/zip" data-lib hidden></label>
       <p class="lernen-khsmall" data-msg></p>
       <h3>${E(T('rec_missing'))}</h3>
       <div class="lernen-list">${LETTERS.map((l, li) => { const n = missing.filter(x => x.l === l).length; return `<a class="lernen-row${n ? '' : ' done'}" href="#lernen-l-L${li}"><span class="lernen-check" lang="ar">${n ? l.c : IC_CHECK}</span><b>${E(letterName(l))}</b><small>${n ? E(T('rec_left').replace('{n}', n)) : ''}</small><span class="lernen-chev">›</span></a>`; }).join('')}</div></div>`;
